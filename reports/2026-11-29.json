@@ -1,0 +1,299 @@
+{
+ "title": "Report automatico notizie e aggiornamenti AI",
+ "date": "2026-11-29",
+ "generated_at": "2026-11-29T03:49:26.908661+00:00",
+ "reading_minutes": 3,
+ "in_breve": [
+  "Higgsfield lancia MAGI-2, nuovo modello video: Coco mostra uno spot completo e i costi, con sconti Black Friday fino al 75%.",
+  "Su GitHub last30days-skill (76.923 stelle, MIT) cerca un tema su più piattaforme negli ultimi 30 giorni e scrive un riassunto con fonti.",
+  "Simon Willison: le illustrazioni generate come codice (SVG, HTML, shader) sono modificabili e spesso più utili delle immagini dei modelli di immagini."
+ ],
+ "picks": {
+  "short": {
+   "item_id": "2026-11-29-03",
+   "score": 8,
+   "hook": "Questa skill ricerca per te un tema negli ultimi 30 giorni, con le fonti.",
+   "why": "Gratis (MIT), 76.923 stelle, in trend su GitHub. Si installa con un comando e il risultato si vede subito: riassunto con fonti. Ottimo per la parola chiave nei commenti.",
+   "title": "last30days-skill: ricerca su un tema negli ultimi 30 giorni",
+   "badge": "dal_repo",
+   "section": "virali"
+  }
+ },
+ "sections": [
+  {
+   "id": "claude",
+   "title": "Universo Claude",
+   "items": []
+  },
+  {
+   "id": "higgsfield",
+   "title": "Higgsfield",
+   "items": [
+    {
+     "id": "2026-11-29-01",
+     "subsection": "",
+     "subsection_label": "",
+     "title": "Higgsfield MAGI-2: tutorial per uno spot video AI completo",
+     "summary": "Coco mostra come creare da zero uno spot per un matcha latte con MAGI-2, il nuovo modello video di Higgsfield: logo, prodotto, personaggio, voce e tre scene. Alla fine dichiara quanto è costato l'intero spot.",
+     "key_points": [
+      "Logo e prodotto creati prima con Seedream 5.5",
+      "Voce generata con Text to Speech; scene composte in Cinema Studio",
+      "Il video mostra costi base e spesa finale (cifre non nel testo)",
+      "Link con sconto Black Friday fino al 75% sui piani"
+     ],
+     "why": "Ti dà un flusso completo da replicare per uno spot di un cliente e da trasformare in contenuto video.",
+     "badge": "da_verificare",
+     "badge_note": "Una sola fonte non ufficiale (il creator Coco); il link con sconto è un affiliato e i costi non sono verificati.",
+     "importance": 1,
+     "primary_url": "https://www.youtube.com/watch?v=JE-6merankE",
+     "sources": [
+      {
+       "name": "YouTube · Coco",
+       "title": "Da oggi puoi creare video AI realistici per pochi centesimi: tutorial del nuovo modello MAGI-2",
+       "url": "https://www.youtube.com/watch?v=JE-6merankE",
+       "official": false,
+       "kind": "video",
+       "item_id": "d78cc940781d",
+       "meta": {
+        "creator": "Coco",
+        "duration": null
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "elevenlabs",
+   "title": "ElevenLabs",
+   "items": []
+  },
+  {
+   "id": "creators",
+   "title": "Dai creator che seguo",
+   "items": [
+    {
+     "id": "2026-11-29-02",
+     "subsection": "Riccardo Belli Contarini",
+     "subsection_label": "Riccardo Belli Contarini",
+     "title": "9 mod per Claude Code per risparmiare token e lavorare di notte",
+     "summary": "Riccardo Belli Contarini presenta 9 mod, plugin per Claude Code che cambiano come lavora e come appare, scelte tra le oltre 9000 disponibili. Secondo lui servono a ridurre il consumo di token e a rendere il lavoro più efficiente.",
+     "key_points": [
+      "Effort Optimizer sceglie in automatico l'effort per ogni prompt",
+      "Cash Clock tiene calda la cache per non pagare due volte",
+      "Notte: Claude lavora di notte con tetto di quota impostato",
+      "Censura automatica di nomi, email e importi durante lo screen share"
+     ],
+     "why": "Puoi provare subito queste mod nel tuo uso quotidiano di Claude Code e farne un contenuto o una routine SEO per clienti.",
+     "badge": "da_verificare",
+     "badge_note": "Una sola fonte non ufficiale (video del creator, con corso a pagamento in promozione); funzioni non provate.",
+     "importance": 2,
+     "primary_url": "https://www.youtube.com/watch?v=C1FAEDyw1rQ",
+     "sources": [
+      {
+       "name": "YouTube · Riccardo Belli Contarini",
+       "title": "Usa Queste 9 Mods su Claude e NON Raggiungerai MAI Più il Limite di Token",
+       "url": "https://www.youtube.com/watch?v=C1FAEDyw1rQ",
+       "official": false,
+       "kind": "video",
+       "item_id": "dd456e456cdd",
+       "meta": {
+        "creator": "Riccardo Belli Contarini",
+        "duration": null
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github",
+   "title": "GitHub: repo e skill per la mia agenzia",
+   "items": [
+    {
+     "id": "2026-11-29-05",
+     "subsection": "social",
+     "subsection_label": "Social e contenuti (IG, TikTok, FB, YouTube, LinkedIn)",
+     "title": "LumReels: da testo a video verticale 9:16 in oltre 100 stili",
+     "summary": "Repo open source che trasforma un testo in un video verticale 1080×1920 con musica e voce inglese o vietnamita. L'AI scrive una scena HTML/SVG/WebGL per ogni contenuto, e c'è un'interfaccia per agenti AI via MCP, CLI e REST.",
+     "key_points": [
+      "Più di 100 stili, ognuno descritto da un file di testo",
+      "Voci locali Kokoro (inglese) e VieNeu (vietnamita)",
+      "Fino a 12 stili in una volta, un video per stile",
+      "Richiede Node 22+; licenza MIT dichiarata nel README"
+     ],
+     "why": "Spunto per automatizzare Reels e Shorts faceless per i clienti, collegando un agente via MCP.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle e date verificate su GitHub (99 stelle, repo creato il 27/11); le funzioni sono dichiarate dagli autori, non provate.",
+     "importance": 3,
+     "primary_url": "https://github.com/lumtekvn/lumreels",
+     "sources": [
+      {
+       "name": "GitHub",
+       "title": "lumtekvn/lumreels",
+       "url": "https://github.com/lumtekvn/lumreels",
+       "official": false,
+       "kind": "repo",
+       "item_id": "7353ba431521",
+       "meta": {
+        "stars": 99,
+        "stars_verified": true,
+        "license": "NOASSERTION"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-11-29-06",
+     "subsection": "curatori",
+     "subsection_label": "Dai curatori (Hacker News, Simon Willison)",
+     "title": "Simon Willison: illustrazioni AI da codice meglio delle immagini dei modelli",
+     "summary": "Willison sostiene che i nuovi LLM di fine 2026 sono bravi nel design 2D e 3D tramite codice. Le immagini in SVG sono modificabili senza i problemi di iterazione dei modelli che producono bitmap.",
+     "key_points": [
+      "Esempio: poster SVG sul kakapo creato in AI Studio con Gemini 4 Neon",
+      "Funziona anche con HTML/CSS, Canvas, script Blender, shader WebGPU, PDF",
+      "I modelli bitmap hanno glitch nei dettagli e testo incoerente"
+     ],
+     "why": "Utile per creare grafiche e caroselli modificabili per i clienti con Claude Code, senza rifare tutto a ogni correzione.",
+     "badge": "da_verificare",
+     "badge_note": "Una sola fonte non ufficiale (blog di Simon Willison); è un'opinione basata su un suo test.",
+     "importance": 3,
+     "primary_url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+     "sources": [
+      {
+       "name": "Simon Willison",
+       "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+       "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+       "official": false,
+       "kind": "article",
+       "item_id": "8b6b82f76dc9",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "virali",
+   "title": "Da provare: repo, skill e tool virali (idee per gli Shorts)",
+   "items": [
+    {
+     "id": "2026-11-29-03",
+     "subsection": "skill",
+     "subsection_label": "Skill e plugin per Claude",
+     "title": "last30days-skill: ricerca su un tema negli ultimi 30 giorni",
+     "summary": "Skill per agenti AI che cerca un argomento su Reddit, X, YouTube, Hacker News e web negli ultimi 30 giorni e scrive un riassunto con fonti citate. Il repo ha 76.923 stelle ed è in GitHub Trending.",
+     "key_points": [
+      "Cosa fa: ricerca multi-fonte con riassunto e fonti citate",
+      "Come si prova: /plugin marketplace add mvanhorn/last30days-skill, poi /plugin install last30days",
+      "Altri agenti: npx skills add mvanhorn/last30days-skill -g",
+      "Costo: gratis (MIT); X, TikTok e ricerca web richiedono chiavi"
+     ],
+     "why": "Piacerà a chi cerca ricerche rapide su un tema: la usi per preparare contenuti o analisi di mercato per i clienti.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle, date e licenza MIT verificate su GitHub; le funzioni sono dichiarate dagli autori, non ancora provate.",
+     "importance": 2,
+     "short_hook": "Questa skill ricerca per te qualsiasi tema online. Gratis.",
+     "primary_url": "https://github.com/mvanhorn/last30days-skill",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "last30days-skill",
+       "url": "https://github.com/mvanhorn/last30days-skill",
+       "official": false,
+       "kind": "repo",
+       "item_id": "768cda9a02e7",
+       "meta": {
+        "stars": 76923,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-11-29-04",
+     "subsection": "app",
+     "subsection_label": "App e tool AI",
+     "title": "airoom: control room open source per più agenti Claude Code",
+     "summary": "Una control room open source per gestire più agenti Claude Code da un unico posto. È l'8° tra i lanci AI nella classifica Product Hunt del 28/11.",
+     "key_points": [
+      "Come si prova: vai su airoom.dev e segui le istruzioni (non verificate)",
+      "Costo: non indicato (open source)",
+      "Posizione Product Hunt dalla ricerca web, da verificare"
+     ],
+     "why": "Se usi più agenti Claude Code in parallelo, ti aiuta a gestirli e può diventare un contenuto sul tuo flusso di lavoro.",
+     "badge": "da_verificare",
+     "badge_note": "Una sola fonte non ufficiale (ricerca web); posizione su Product Hunt e istruzioni non verificate.",
+     "importance": 2,
+     "short_hook": "Gestisci tanti agenti Claude Code da un solo posto.",
+     "primary_url": "https://airoom.dev",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "airoom",
+       "url": "https://airoom.dev",
+       "official": false,
+       "kind": "tool",
+       "item_id": "1c5f8e10155f",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "collected": 17,
+  "stories": 6,
+  "discarded": 11,
+  "dropped_broken_links": [],
+  "source_errors": [],
+  "window_hours": 26,
+  "model": "sonnet",
+  "checks": {
+   "links_tested": 6,
+   "links_ok": 6,
+   "links_unverifiable": 0,
+   "repos_verified": 2,
+   "badges": {
+    "da_verificare": 4,
+    "dal_repo": 2
+   },
+   "write_attempts": 1
+  },
+  "claude": {
+   "selezione": {
+    "secs": 4.1,
+    "turns": 2,
+    "input_tokens": 14417,
+    "cache_read_tokens": 0,
+    "output_tokens": 478,
+    "equivalent_api_usd": 0.062444
+   },
+   "scrittura": {
+    "secs": 16.7,
+    "turns": 2,
+    "input_tokens": 14705,
+    "cache_read_tokens": 0,
+    "output_tokens": 2476,
+    "equivalent_api_usd": 0.083576,
+    "attempts": 1
+   },
+   "scelte": {
+    "secs": 6.8,
+    "turns": 2,
+    "input_tokens": 13419,
+    "cache_read_tokens": 0,
+    "output_tokens": 744,
+    "equivalent_api_usd": 0.061112
+   }
+  }
+ }
+}
