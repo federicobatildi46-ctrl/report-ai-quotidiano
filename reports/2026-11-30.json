@@ -1,0 +1,339 @@
+{
+ "title": "Report automatico notizie e aggiornamenti AI",
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30T04:20:17.151185+00:00",
+ "reading_minutes": 3,
+ "in_breve": [
+  "Skillland valuta gratis le skill per agenti (SKILL.md) prima dell'installazione: qualità e sicurezza, validatore MIT senza registrazione.",
+  "Riccardo Belli Contarini mostra tre mod di Claude Code e la skill Humanizer per togliere il tono da AI ai testi.",
+  "Ratchet e nonhuman: due repo GitHub MIT per far rispettare regole agli agenti e ridurre i token consumati."
+ ],
+ "picks": {
+  "short": {
+   "item_id": "2026-11-30-01",
+   "score": 8,
+   "hook": "Prima di installare una skill per Claude, dalle un voto: gratis, in 10 secondi.",
+   "why": "Gratis, senza registrazione, risultato visibile subito (un voto) e fact check confermato. Si presta alla CTA con il link nei commenti.",
+   "title": "Skillland: un voto gratuito alle skill per agenti prima di installarle",
+   "badge": "confermata",
+   "section": "virali"
+  }
+ },
+ "sections": [
+  {
+   "id": "claude",
+   "title": "Universo Claude",
+   "items": []
+  },
+  {
+   "id": "higgsfield",
+   "title": "Higgsfield",
+   "items": []
+  },
+  {
+   "id": "elevenlabs",
+   "title": "ElevenLabs",
+   "items": []
+  },
+  {
+   "id": "creators",
+   "title": "Dai creator che seguo",
+   "items": [
+    {
+     "id": "2026-11-30-02",
+     "subsection": "Riccardo Belli Contarini",
+     "subsection_label": "Riccardo Belli Contarini",
+     "title": "Tre mod di Claude Code: Effort Optimizer, Brain-Dump e /notte",
+     "summary": "Riccardo Belli Contarini mostra in uno Short tre delle nove mod di Claude Code che usa davvero. Cambiano l'aspetto e il modo di lavorare dello strumento. Le altre sei e lo zip sono nel video completo.",
+     "key_points": [
+      "Mod mostrate: Effort Optimizer, Brain-Dump e /notte.",
+      "Le altre sei mod e lo zip sono nel video lungo."
+     ],
+     "why": "Dato che usi Claude Code ogni giorno, puoi prendere spunti per personalizzarlo e poi proporli ai clienti.",
+     "badge": "da_verificare",
+     "badge_note": "Una sola fonte non ufficiale (il creator): le mod sono descritte da lui, non provate.",
+     "importance": 2,
+     "primary_url": "https://www.youtube.com/shorts/QByW2yAjldg",
+     "sources": [
+      {
+       "name": "YouTube · Riccardo Belli Contarini",
+       "title": "Le mod di Claude Code che uso davvero: Effort Optimizer, Brain-Dump e /notte #Shorts",
+       "url": "https://www.youtube.com/shorts/QByW2yAjldg",
+       "official": false,
+       "kind": "short",
+       "item_id": "80bc12487c0b",
+       "meta": {
+        "creator": "Riccardo Belli Contarini",
+        "duration": null
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-11-30-03",
+     "subsection": "Riccardo Belli Contarini",
+     "subsection_label": "Riccardo Belli Contarini",
+     "title": "Humanizer: una skill per far scrivere Claude meno come un'AI",
+     "summary": "Secondo Riccardo Belli Contarini si fa leggere a Claude la pagina di Wikipedia sui segni della scrittura AI. Poi con skill creator si costruisce la skill Humanizer, richiamata con /humanizer prima di ogni testo.",
+     "key_points": [
+      "Passo 1: Claude legge la pagina Wikipedia sui segni della scrittura AI.",
+      "Passo 2: con skill creator crei la skill Humanizer.",
+      "Uso: richiami /humanizer prima di scrivere ogni testo."
+     ],
+     "why": "Ti serve per rendere più naturali post e caroselli, tuoi e dei clienti, e per farci un contenuto.",
+     "badge": "da_verificare",
+     "badge_note": "Una sola fonte non ufficiale (il creator): il metodo è descritto da lui, risultati non verificati.",
+     "importance": 2,
+     "primary_url": "https://www.youtube.com/shorts/unV07GSTmL0",
+     "sources": [
+      {
+       "name": "YouTube · Riccardo Belli Contarini",
+       "title": "Humanizer: la skill che fa smettere Claude di scrivere come un'AI #Shorts",
+       "url": "https://www.youtube.com/shorts/unV07GSTmL0",
+       "official": false,
+       "kind": "short",
+       "item_id": "1bd21258fa6d",
+       "meta": {
+        "creator": "Riccardo Belli Contarini",
+        "duration": null
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github",
+   "title": "GitHub: repo e skill per la mia agenzia",
+   "items": [
+    {
+     "id": "2026-11-30-04",
+     "subsection": "claude",
+     "subsection_label": "Skill e tool per Claude",
+     "title": "Ratchet: regole di CLAUDE.md e SKILL.md applicate in modo deterministico",
+     "summary": "Ratchet è un binario Rust che trasforma le regole di CLAUDE.md, AGENTS.md e SKILL.md in controlli deterministici. Blocca i comandi vietati prima che vengano eseguiti, senza usare LLM.",
+     "key_points": [
+      "Binario Rust da circa 5 MB, offline, senza chiavi API.",
+      "Controllo dichiarato: circa 1,8 ms; lint in circa 36 ms su 35k file.",
+      "Funziona con 9 harness di coding agent, Git pre-commit e CI."
+     ],
+     "why": "Puoi usarlo per far rispettare le regole degli agenti dei clienti e per farci un contenuto su Claude Code.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle (122) e licenza MIT verificate su GitHub; funzioni e tempi dichiarati dagli autori, non provati.",
+     "importance": 3,
+     "primary_url": "https://github.com/itsthecsguy/ratchet",
+     "sources": [
+      {
+       "name": "GitHub",
+       "title": "itsthecsguy/ratchet",
+       "url": "https://github.com/itsthecsguy/ratchet",
+       "official": false,
+       "kind": "repo",
+       "item_id": "c03789f425eb",
+       "meta": {
+        "stars": 122,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-11-30-05",
+     "subsection": "claude",
+     "subsection_label": "Skill e tool per Claude",
+     "title": "nonhuman: una skill per ridurre i token degli agenti di coding",
+     "summary": "nonhuman è una skill da circa 700 token per qualsiasi agente di coding. Gli autori dichiarano -18% di costo fatturato su 16 task SWE-Bench Pro, con lo stesso tasso di risoluzione.",
+     "key_points": [
+      "Dichiarato -18% su Claude Opus 5.5 e -23% su Gemini 4 Neon XHigh.",
+      "Risolti 16/16 task in entrambi i test.",
+      "Regole: meno chiamate, output ridotto, diff minimi."
+     ],
+     "why": "Se usi Claude Code ogni giorno, potresti risparmiare token: provala prima di proporla ai clienti.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle (103) e licenza MIT verificate su GitHub; i risultati dei benchmark sono dichiarati dagli autori, non riprodotti.",
+     "importance": 3,
+     "primary_url": "https://github.com/nagisanzenin/nonhuman",
+     "sources": [
+      {
+       "name": "GitHub",
+       "title": "nagisanzenin/nonhuman",
+       "url": "https://github.com/nagisanzenin/nonhuman",
+       "official": false,
+       "kind": "repo",
+       "item_id": "ae4576d6b000",
+       "meta": {
+        "stars": 103,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-11-30-06",
+     "subsection": "curatori",
+     "subsection_label": "Dai curatori (Hacker News, Simon Willison)",
+     "title": "Simon Willison da Lenny: con i coding agent cambia il lavoro dell'ingegnere",
+     "summary": "Simon Willison racconta nel podcast di Lenny Rachitsky come i coding agent hanno cambiato l'ingegneria del software in dodici mesi. Dice che a svanire è soprattutto la scrittura manuale del codice, mentre restano le competenze di progettazione.",
+     "key_points": [
+      "Registrato il 16 novembre; è la sua seconda apparizione.",
+      "Tra i temi: prompt injection, previsioni 2027, agenti e agency.",
+      "Secondo lui il 50% degli ingegneri scrive il 95% del codice con l'AI."
+     ],
+     "why": "Ti dà argomenti per spiegare ai clienti perché serve ancora competenza tecnica anche con l'AI.",
+     "badge": "da_verificare",
+     "badge_note": "Una sola fonte non ufficiale (il blog di Willison): sono sue opinioni, non fatti verificati.",
+     "importance": 3,
+     "primary_url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+     "sources": [
+      {
+       "name": "Simon Willison",
+       "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+       "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+       "official": false,
+       "kind": "article",
+       "item_id": "c14e84e29b08",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "virali",
+   "title": "Da provare: repo, skill e tool virali (idee per gli Shorts)",
+   "items": [
+    {
+     "id": "2026-11-30-01",
+     "subsection": "skill",
+     "subsection_label": "Skill e plugin per Claude",
+     "title": "Skillland: un voto gratuito alle skill per agenti prima di installarle",
+     "summary": "Skillland controlla qualità e sicurezza dei file SKILL.md per Claude Code, Codex e Cursor e dà un voto. Ha valutato 4.462 skill popolari. Lo provi incollando la tua skill nel sito, senza registrazione.",
+     "key_points": [
+      "Cosa fa: dà un voto a qualità e sicurezza di una skill.",
+      "Come si prova: incolli SKILL.md sul sito, oppure `skillland check ./my-skill`.",
+      "Plugin: `npx skills add skillland-io/skills`, poi `/skillland-fix` per correggere.",
+      "Costo: gratis, validatore open source MIT; repo con 156 stelle su GitHub."
+     ],
+     "why": "Puoi controllare le skill che userai per i clienti prima di installarle e farne un contenuto del tipo «ho dato un voto alle mie skill».",
+     "badge": "confermata",
+     "badge_note": "Stelle e licenza MIT verificate su GitHub; funzioni e i 4.462 voti sono dichiarati dagli autori, non provati. Il piazzamento su Product Hunt (#2, 189 punti, HuntMonitor) viene dalla ricerca web.",
+     "importance": 1,
+     "short_hook": "Questo strumento gratis dà un voto alle tue skill AI.",
+     "primary_url": "https://skillland.io/",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "Skillland",
+       "url": "https://skillland.io/",
+       "official": false,
+       "kind": "tool",
+       "item_id": "de849464c42c",
+       "meta": {},
+       "link": "ok"
+      },
+      {
+       "name": "GitHub",
+       "title": "skillland-io/skills",
+       "url": "https://github.com/skillland-io/skills",
+       "official": false,
+       "kind": "repo",
+       "item_id": "ec2240052d89",
+       "meta": {
+        "stars": 156,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-11-30-07",
+     "subsection": "app",
+     "subsection_label": "App e tool AI",
+     "title": "Voice Cursor: app vocale che scrive e prepara email da rivedere",
+     "summary": "Voice Cursor trasforma la voce in testo formattato. Con Action Mode esegue compiti nelle app collegate, per esempio prepara email da rivedere prima dell'invio.",
+     "key_points": [
+      "Cosa fa: detti e il testo viene scritto e formattato.",
+      "Come si prova: voicecursor.ai, App Store o Google Play.",
+      "Costo: freemium, piano gratuito indicato; i piani a pagamento non sono indicati.",
+      "Sul sito è indicato anche un server MCP."
+     ],
+     "why": "Ti serve come spunto per agenti vocali e flussi di lavoro con voce e MCP, anche per i clienti.",
+     "badge": "da_verificare",
+     "badge_note": "Una sola fonte non ufficiale (ricerca web): funzioni non provate. #1 su Product Hunt il 29/11 con 274 punti secondo HuntMonitor, dato da verificare.",
+     "importance": 3,
+     "short_hook": "Parli e questa app scrive le tue email.",
+     "primary_url": "https://voicecursor.ai",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "Voice Cursor",
+       "url": "https://voicecursor.ai",
+       "official": false,
+       "kind": "tool",
+       "item_id": "3917452bef2e",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "collected": 14,
+  "stories": 7,
+  "discarded": 6,
+  "dropped_broken_links": [],
+  "source_errors": [],
+  "window_hours": 27,
+  "model": "sonnet",
+  "checks": {
+   "links_tested": 8,
+   "links_ok": 8,
+   "links_unverifiable": 0,
+   "repos_verified": 3,
+   "badges": {
+    "da_verificare": 4,
+    "dal_repo": 2,
+    "confermata": 1
+   },
+   "write_attempts": 1
+  },
+  "claude": {
+   "selezione": {
+    "secs": 4.8,
+    "turns": 2,
+    "input_tokens": 13964,
+    "cache_read_tokens": 0,
+    "output_tokens": 564,
+    "equivalent_api_usd": 0.061492000000000005
+   },
+   "scrittura": {
+    "secs": 18.0,
+    "turns": 2,
+    "input_tokens": 16656,
+    "cache_read_tokens": 0,
+    "output_tokens": 2803,
+    "equivalent_api_usd": 0.09465,
+    "attempts": 1
+   },
+   "scelte": {
+    "secs": 6.3,
+    "turns": 2,
+    "input_tokens": 13679,
+    "cache_read_tokens": 0,
+    "output_tokens": 696,
+    "equivalent_api_usd": 0.061672
+   }
+  }
+ }
+}
