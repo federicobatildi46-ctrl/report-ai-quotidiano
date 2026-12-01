@@ -1,0 +1,461 @@
+{
+ "title": "Report automatico notizie e aggiornamenti AI",
+ "date": "2026-12-01",
+ "generated_at": "2026-12-01T05:38:46.570845+00:00",
+ "reading_minutes": 5,
+ "in_breve": [
+  "Claude Projects in beta per Team ed Enterprise: un coordinatore crea thread paralleli; su Team si attiva di default dal 9 dicembre.",
+  "Claude Code v2.1.333 porta il supporto a REVIEW.md in /code-review e molte nuove API per i mod.",
+  "Su Claude API ritirato Sonnet 4.5 e rimossa la fast mode per Opus 4.8: serve migrare a Sonnet 5.5 e Opus 5.5."
+ ],
+ "picks": {
+  "linkedin": {
+   "item_id": "2026-12-01-02",
+   "score": 6,
+   "hook": "Un assistente AI che fa tutto in una sola chat non scala. Il lavoro di uno studio si smista, come fa un buon coordinatore.",
+   "why": "Ufficiale e concreto: coordinatore e thread paralleli ricalcano come uno studio da 10-20 persone smista il lavoro. Permette un sistema su misura.",
+   "target": "titolari di piccole attività con 10-20 persone che smistano il lavoro a mano",
+   "pain": "Il titolare perde ore a smistare richieste tra persone e strumenti, e il lavoro resta in coda.",
+   "angle": "Il problema è smistare ogni giorno richieste di clienti e collaboratori. Anthropic lancia progetti con un coordinatore che le divide in thread paralleli: la stessa logica può diventare un sistema su misura per il tuo studio.",
+   "caveat": "",
+   "alternatives": [
+    {
+     "item_id": "2026-12-01-04",
+     "reason": "Agente vocale al telefono: tema concreto per PMI, ma più tecnico.",
+     "title": "ElevenLabs: tre modi per collegare un agente vocale a un numero di telefono"
+    },
+    {
+     "item_id": "2026-12-01-05",
+     "reason": "Memoria aziendale per agenti: interessante, ma fonte unica da verificare.",
+     "title": "Nick Saraev trasforma il suo \"second brain\" aziendale in un prompt da copiare"
+    }
+   ],
+   "title": "Claude Projects in beta per Team ed Enterprise, con coordinatore e thread paralleli",
+   "badge": "ufficiale",
+   "section": "claude"
+  },
+  "short": {
+   "item_id": "2026-12-01-07",
+   "score": 7,
+   "hook": "Questo tool gratis smette di far sembrare i tuoi siti fatti dall'AI.",
+   "why": "Si prova subito con un comando gratuito (MIT), il prima/dopo visivo è immediato e invita a chiedere il link.",
+   "title": "unprompted: skill anti-slop per far disegnare siti meno generici agli agenti AI",
+   "badge": "dal_repo",
+   "section": "virali"
+  }
+ },
+ "sections": [
+  {
+   "id": "claude",
+   "title": "Universo Claude",
+   "items": [
+    {
+     "id": "2026-12-01-02",
+     "subsection": "chat",
+     "subsection_label": "Chat (app claude.ai)",
+     "title": "Claude Projects in beta per Team ed Enterprise, con coordinatore e thread paralleli",
+     "summary": "I nuovi progetti hanno una chat principale, il coordinatore, che smista ogni richiesta in thread separati eseguiti in parallelo. I thread ereditano istruzioni del progetto e, nel cloud, la memoria. Funziona su web, desktop e mobile.",
+     "key_points": [
+      "Per le organizzazioni Team eleggibili si attiva di default dal 9 dicembre, salvo \"Keep disabled\".",
+      "Su Enterprise resta spento finché un Owner non lo attiva in Organization settings.",
+      "I progetti esistenti diventano \"classic\"; l'upgrade è facoltativo e archivia l'originale.",
+      "Consumano i limiti del piano più in fretta di una singola chat."
+     ],
+     "why": "Puoi provare il modello coordinatore più thread per organizzare il lavoro di un cliente (sito, FAQ, email) e farci un contenuto.",
+     "badge": "ufficiale",
+     "badge_note": "Annuncio su Claude.com e nelle release notes ufficiali dell'app e della Platform.",
+     "importance": 1,
+     "primary_url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+     "sources": [
+      {
+       "name": "Claude.com",
+       "title": "Claude projects now in beta on Team and Enterprise plans",
+       "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+       "official": true,
+       "kind": "article",
+       "item_id": "3d409542028f",
+       "meta": {},
+       "link": "ok"
+      },
+      {
+       "name": "Release notes app Claude",
+       "title": "Claude app — release notes — November 30, 2026",
+       "url": "https://support.claude.com/en/articles/12138966-release-notes#h_9d45d7ad69",
+       "official": true,
+       "kind": "changelog",
+       "item_id": "610cabcb854a",
+       "meta": {},
+       "link": "ok"
+      },
+      {
+       "name": "Release notes Claude Platform",
+       "title": "Claude Platform — release notes — November 30, 2026",
+       "url": "https://platform.claude.com/docs/en/release-notes/overview#november-30-2026",
+       "official": true,
+       "kind": "changelog",
+       "item_id": "654e06fada54",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-01-01",
+     "subsection": "code",
+     "subsection_label": "Claude Code",
+     "title": "Claude Code v2.1.333: REVIEW.md in /code-review e nuove API per i mod",
+     "summary": "La release aggiunge il supporto a REVIEW.md in /code-review: le revisioni locali seguono il REVIEW.md nella radice del ramo predefinito. Claude può fermare un singolo agente di un workflow mentre gli altri continuano. Gran parte delle novità riguarda le API per i mod.",
+     "key_points": [
+      "/code-review locale segue il REVIEW.md del ramo predefinito del repository.",
+      "Il gateway restituisce error_code spend_limit_reached nel 429 al limite di spesa.",
+      "Nuova scheda Built-in in /plugin, con i plugin integrati divisi per gruppo.",
+      "Nuova variabile CLAUDE_CODE_DISABLE_POWERSHELL_PARSER_OVERLAP=1 per il parser PowerShell."
+     ],
+     "why": "REVIEW.md ti permette di definire regole di revisione del codice riutilizzabili per ogni repo di un cliente.",
+     "badge": "ufficiale",
+     "badge_note": "Note di rilascio ufficiali di Claude Code su GitHub (anthropics).",
+     "importance": 2,
+     "primary_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+     "sources": [
+      {
+       "name": "Claude Code (release)",
+       "title": "v2.1.333",
+       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+       "official": true,
+       "kind": "release",
+       "item_id": "2fb179cdfeee",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-01-09",
+     "subsection": "ecosistema",
+     "subsection_label": "Ecosistema a 360° — modelli, API, SDK, azienda",
+     "title": "Claude Mythos 5.2 disponibile in AWS GovCloud per i difensori cyber del settore pubblico USA",
+     "summary": "Team di sicurezza pubblici USA verificati possono usare Mythos 5.2, Opus 5.5 e Sonnet 5.5 via Amazon Bedrock in AWS GovCloud (US). È la prima regione dove Mythos può gestire carichi soggetti a ITAR.",
+     "key_points": [
+      "Accesso solo tramite il Cyber Verification Program, non tutti i richiedenti saranno ammessi.",
+      "Organizzazioni del programma precedente dichiarano almeno 129.000 vulnerabilità verificate tra aprile e luglio 2026.",
+      "Anthropic indica nella validazione il nuovo collo di bottiglia."
+     ],
+     "why": "Non ti riguarda direttamente, ma mostra dove vanno i modelli per la sicurezza e può dare spunti per contenuti.",
+     "badge": "ufficiale",
+     "badge_note": "Annuncio su Claude.com, ripreso anche su Hacker News.",
+     "importance": 3,
+     "primary_url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+     "sources": [
+      {
+       "name": "Claude.com",
+       "title": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud",
+       "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+       "official": true,
+       "kind": "article",
+       "item_id": "74bd35bb1a96",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "higgsfield",
+   "title": "Higgsfield",
+   "items": [
+    {
+     "id": "2026-12-01-03",
+     "subsection": "",
+     "subsection_label": "",
+     "title": "Seed Audio 1.5 di ByteDance arriva su Higgsfield",
+     "summary": "Il modello audio crea una scena sonora completa con dialoghi, musica, ambiente ed effetti in una sola generazione. Rispetto alla 1.0 accetta un video in ingresso e separa le tracce da mixare in un editor, secondo ByteDance.",
+     "key_points": [
+      "Riferimenti: fino a 6 voci o file audio e 1 video, richiamati con @.",
+      "Output: 1-4 varianti in MP3, WAV od Opus, da 8 a 48 kHz.",
+      "Voce: velocità fino a 2x, intonazione fino a +12, volume fino a 200%.",
+      "Translate: doppiaggio con sincronizzazione labiale in 18 lingue."
+     ],
+     "why": "Ti serve per dare audio e doppiaggio ai video dei clienti e per i tuoi Shorts, anche in più lingue.",
+     "badge": "ufficiale",
+     "badge_note": "Changelog ufficiale di Higgsfield; le capacità del modello sono dichiarate da ByteDance.",
+     "importance": 2,
+     "primary_url": "https://higgsfield.ai/creator-hub/changelog#seed-audio-1-5-title",
+     "sources": [
+      {
+       "name": "Higgsfield What's new",
+       "title": "Seed Audio 1.5",
+       "url": "https://higgsfield.ai/creator-hub/changelog#seed-audio-1-5-title",
+       "official": true,
+       "kind": "changelog",
+       "item_id": "0aea316ae75f",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "elevenlabs",
+   "title": "ElevenLabs",
+   "items": [
+    {
+     "id": "2026-12-01-04",
+     "subsection": "",
+     "subsection_label": "",
+     "title": "ElevenLabs: tre modi per collegare un agente vocale a un numero di telefono",
+     "summary": "La guida confronta importazione Twilio nativa, endpoint register call e SIP trunking. Il primo è il più rapido e non richiede codice, il secondo dà pieno controllo agli sviluppatori, il terzo collega PBX o carrier esistenti.",
+     "key_points": [
+      "Twilio nativo: chiamate in entrata e uscita, trasferimenti a umano warm e cold.",
+      "Register call: via webhook lato server, ma senza trasferimenti a un umano.",
+      "SIP trunking: trasferimenti cold e cifratura TLS per la segnalazione e SRTP per l'audio."
+     ],
+     "why": "Ti dice quale collegamento scegliere quando proporrai un agente vocale telefonico a un cliente, in base alla sua telefonia.",
+     "badge": "ufficiale",
+     "badge_note": "Articolo sul blog ufficiale di ElevenLabs.",
+     "importance": 2,
+     "primary_url": "https://elevenlabs.io/blog/connect-an-ai-phone-agent",
+     "sources": [
+      {
+       "name": "Blog ElevenLabs",
+       "title": "How to connect an AI phone agent to a phone number: Twilio, SIP trunk, or register call",
+       "url": "https://elevenlabs.io/blog/connect-an-ai-phone-agent",
+       "official": true,
+       "kind": "article",
+       "item_id": "3916ce0df5da",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "creators",
+   "title": "Dai creator che seguo",
+   "items": [
+    {
+     "id": "2026-12-01-05",
+     "subsection": "Nick Saraev",
+     "subsection_label": "Nick Saraev",
+     "title": "Nick Saraev trasforma il suo \"second brain\" aziendale in un prompt da copiare",
+     "summary": "Secondo Saraev, il sistema raccoglie email, sessioni Claude, trascrizioni e Git tramite connettori. Per la ricerca usa BM25 in testo semplice, senza embedding. Dice di averlo installato incollando il prompt in un agente in 3-4 minuti. Dati non verificati.",
+     "key_points": [
+      "Dichiara che BM25 ha battuto ogni setup RAG fatto per clienti, riducendo tempi e costi.",
+      "Pesa di più i dati recenti e penalizza quelli vecchi di due anni.",
+      "Un modello economico scrive riassunti e \"atomi\": errori, fix, comandi, decisioni.",
+      "Uno script di controllo verifica che i connettori non smettano di alimentare il sistema."
+     ],
+     "why": "È un'architettura di memoria per agenti che puoi studiare e adattare a un cliente, o raccontare in un contenuto.",
+     "badge": "da_verificare",
+     "badge_note": "Una sola fonte non ufficiale (post LinkedIn del creator); i risultati sono dichiarati da lui.",
+     "importance": 2,
+     "primary_url": "https://www.linkedin.com/posts/nick-saraev_i-turned-the-second-brain-that-runs-my-business-activity-7533175600698691584-SL5z",
+     "sources": [
+      {
+       "name": "LinkedIn · Nick Saraev",
+       "title": "Nick Saraev: I turned the second brain that runs my business into one copy paste prompt. Down…",
+       "url": "https://www.linkedin.com/posts/nick-saraev_i-turned-the-second-brain-that-runs-my-business-activity-7533175600698691584-SL5z",
+       "official": false,
+       "kind": "post",
+       "item_id": "55a8e2112061",
+       "meta": {
+        "creator": "Nick Saraev"
+       },
+       "link": "non_verificabile"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-01-06",
+     "subsection": "Riccardo Belli Contarini",
+     "subsection_label": "Riccardo Belli Contarini",
+     "title": "Cinque connettori per Claude: Perplexity, Firecrawl, PostHog, Playwright, Composio",
+     "summary": "Riccardo Belli Contarini presenta in uno Short cinque connettori per Claude Code. Perplexity serve per le ricerche, Firecrawl per leggere i siti, PostHog per bug e clienti persi, Playwright per il browser e Composio per collegare le app.",
+     "key_points": [
+      "Nella sua guida c'è un prompt che li installa tutti insieme in Claude Code."
+     ],
+     "why": "È una lista pronta di strumenti da testare per automazioni e agenti dei clienti e da raccontare in un contenuto.",
+     "badge": "da_verificare",
+     "badge_note": "Solo uno Short del creator, fonte non ufficiale; funzioni non provate.",
+     "importance": 3,
+     "primary_url": "https://www.youtube.com/shorts/tZz7V1Z0YEc",
+     "sources": [
+      {
+       "name": "YouTube · Riccardo Belli Contarini",
+       "title": "5 connettori per Claude: Perplexity, Firecrawl, PostHog, Playwright, Composio #Shorts",
+       "url": "https://www.youtube.com/shorts/tZz7V1Z0YEc",
+       "official": false,
+       "kind": "short",
+       "item_id": "6d244e6f53ad",
+       "meta": {
+        "creator": "Riccardo Belli Contarini",
+        "duration": null
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github",
+   "title": "GitHub: repo e skill per la mia agenzia",
+   "items": [
+    {
+     "id": "2026-12-01-10",
+     "subsection": "claude",
+     "subsection_label": "Skill e tool per Claude",
+     "title": "claude-ready: una skill che prepara CLAUDE.md, regole e permessi in un repo",
+     "summary": "La skill /claude-ready analizza un repository e crea un CLAUDE.md snello, regole per percorso in .claude/rules/ e permessi e hook in settings.json. Prima fa una passata in sola lettura, poi pone 3-5 domande.",
+     "key_points": [
+      "Installazione globale, per repo o con symlink, tramite scripts/install.sh.",
+      "Richiede Claude Code v2.1+; jq solo se usi gli hook.",
+      "Unisce le modifiche ai file esistenti invece di sovrascriverli."
+     ],
+     "why": "Ti fa risparmiare tempo nel configurare Claude Code su ogni progetto cliente e offre spunti per un tutorial.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle (116) e licenza MIT verificate su GitHub; le funzioni sono dichiarate dall'autore, non provate.",
+     "importance": 3,
+     "primary_url": "https://github.com/shifulegend/claude-ready",
+     "sources": [
+      {
+       "name": "GitHub",
+       "title": "shifulegend/claude-ready",
+       "url": "https://github.com/shifulegend/claude-ready",
+       "official": false,
+       "kind": "repo",
+       "item_id": "054298610e77",
+       "meta": {
+        "stars": 116,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "virali",
+   "title": "Da provare: repo, skill e tool virali (idee per gli Shorts)",
+   "items": [
+    {
+     "id": "2026-12-01-07",
+     "subsection": "skill",
+     "subsection_label": "Skill e plugin per Claude",
+     "title": "unprompted: skill anti-slop per far disegnare siti meno generici agli agenti AI",
+     "summary": "È una skill con regole, token di design e un linter UI per agenti di codice. Vuole evitare i tipici gradienti neon e le card identiche generate dall'AI. Il repository è nuovo e popolare, ma funzioni e risultati sono dichiarati dagli autori.",
+     "key_points": [
+      "Cosa fa: 40 regole anti-slop, 6 archetipi di design e uno scanner a 22 regole.",
+      "Come si prova: da terminale con npx github:mocasus/unprompted.",
+      "Costo: gratuito, licenza MIT, richiede Node.js 20+.",
+      "Include un server MCP con 4 strumenti e una GitHub Action."
+     ],
+     "why": "Puoi usarla per far uscire siti per clienti meno \"fatti dall'AI\" e farne uno Short con prima e dopo.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle (470), data e licenza MIT verificate su GitHub; le funzioni sono dichiarate dagli autori, non provate.",
+     "importance": 2,
+     "short_hook": "Questa skill toglie lo stile \"fatto dall'AI\" dai tuoi siti. Gratis.",
+     "primary_url": "https://github.com/mocasus/unprompted",
+     "sources": [
+      {
+       "name": "GitHub",
+       "title": "mocasus/unprompted",
+       "url": "https://github.com/mocasus/unprompted",
+       "official": false,
+       "kind": "repo",
+       "item_id": "85bd00a789ee",
+       "meta": {
+        "stars": 470,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-01-08",
+     "subsection": "app",
+     "subsection_label": "App e tool AI",
+     "title": "Episode: landing page e annunci da un URL o da Figma, con test A/B",
+     "summary": "Episode trasforma un URL, un file Figma, un export di Claude Design o un prompt in landing page e annunci modificabili. Poi li testa con A/B test su visitatori reali. Secondo la ricerca web è #2 su Product Hunt.",
+     "key_points": [
+      "Come si prova: registrati col piano gratuito e importa un URL, un file Figma o una pagina Claude.",
+      "Costo: freemium, con sconto 20% per 3 mesi.",
+      "Popolarità: #2 su Product Hunt il 30/11/2026 (punteggio 261), dato dalla ricerca web."
+     ],
+     "why": "Può accelerare landing page e ads per i clienti dell'agenzia, ed è un buon soggetto per uno Short.",
+     "badge": "da_verificare",
+     "badge_note": "Una sola fonte non ufficiale (ricerca web); il piazzamento su Product Hunt non è verificato.",
+     "importance": 2,
+     "short_hook": "Questo tool crea landing page e annunci e li testa da solo.",
+     "primary_url": "https://www.useepisode.com/",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "Episode",
+       "url": "https://www.useepisode.com/",
+       "official": false,
+       "kind": "tool",
+       "item_id": "8b57eefa12ec",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "collected": 28,
+  "stories": 10,
+  "discarded": 15,
+  "dropped_broken_links": [],
+  "source_errors": [],
+  "window_hours": 28,
+  "model": "sonnet",
+  "checks": {
+   "links_tested": 12,
+   "links_ok": 11,
+   "links_unverifiable": 1,
+   "repos_verified": 2,
+   "badges": {
+    "ufficiale": 5,
+    "da_verificare": 3,
+    "dal_repo": 2
+   },
+   "write_attempts": 1
+  },
+  "claude": {
+   "selezione": {
+    "secs": 6.2,
+    "turns": 2,
+    "input_tokens": 15885,
+    "cache_read_tokens": 0,
+    "output_tokens": 795,
+    "equivalent_api_usd": 0.07148600000000001
+   },
+   "scrittura": {
+    "secs": 28.0,
+    "turns": 2,
+    "input_tokens": 21264,
+    "cache_read_tokens": 0,
+    "output_tokens": 4182,
+    "equivalent_api_usd": 0.12687199999999998,
+    "attempts": 1
+   },
+   "scelte": {
+    "secs": 15.7,
+    "turns": 5,
+    "input_tokens": 17720,
+    "cache_read_tokens": 47478,
+    "output_tokens": 2407,
+    "equivalent_api_usd": 0.09968179999999999
+   }
+  }
+ }
+}
