@@ -1,0 +1,34 @@
+{
+ "punteggio": 7,
+ "giudizio": "Il punto più forte è la chiusura per il titolare, con tre passi da fare domani, parola chiave e una tesi già in apertura. Il più debole è l'assenza di un prima/dopo vissuto da te: l'unico passaggio personale è un'intenzione di test in fondo (se hai un episodio vero sullo smistamento delle richieste, aggiungilo, e pubblica con immagine o carosello).",
+ "variante_esperimento": "B",
+ "modifiche": [
+  {
+   "cosa": "Hook riscritto come presa di posizione rivolta a chi guida uno studio, senza il termine «non scala».",
+   "perche": "La variante B richiede un hook contrarian. La tesi diventa comprensibile a un lettore non tecnico e parla subito del suo lavoro.",
+   "evidenza": "Hook contrarian: indice mediano 1,27 su 10 post dei competitor, contro 0,96 degli hook 'notizia' su 17. Pubblico: scegliere angoli per titolari e manager di PMI (oggi 18% decisori, 44% in PMI)."
+  },
+  {
+   "cosa": "La frase in prima persona sul test da fare sale subito dopo l'esempio e i limiti, prima del blocco sui costi.",
+   "perche": "Mette te dentro la notizia a metà post e dichiara con onestà che la prova deve ancora arrivare, senza inventare esperienze.",
+   "evidenza": "Tuoi post con storia personale: indice 3,2, 2,4, 1,2. Competitor: storie personali con indice mediano 2,17 su 8 post, contro circa 1 per notizie e strumenti."
+  },
+  {
+   "cosa": "La chiusura pratica ora si apre con una domanda precisa da farsi domani, seguita dagli stessi tre passi.",
+   "perche": "Il titolare capisce cosa fare prima di scegliere qualsiasi strumento e ha un'azione che può iniziare subito.",
+   "evidenza": "Il post con indice più alto dei competitor (7,77, Andrea Belli Contarini su Salesforce) chiude con una domanda concreta da fare al fornitore."
+  },
+  {
+   "cosa": "CTA più esplicita: lo schema arriva in DM e serve a vedere da quali richieste partire nel proprio studio. Il passaggio al sistema su misura è detto in modo diretto.",
+   "perche": "Collega la risorsa gratuita al problema del lettore e apre una conversazione privata, il passo più vicino a un cliente.",
+   "evidenza": "I post più vicini all'obiettivo clienti mostrano un metodo e chiudono con un invito alla call o una risorsa in regalo: CTA in DM o parola chiave."
+  }
+ ],
+ "versione_ottimizzata": "Nel tuo studio una chat AI che fa tutto in un unico filo ti lascia il lavoro più pesante: smistare. 🤓\nTi serve un coordinatore che prende le richieste e le divide.\n\nPensa alla tua mattina: un cliente chiede una modifica al sito, un collaboratore vuole una risposta, arriva un'email da girare a qualcuno.\n\nE chi fa il vigile urbano? Tu.\n\nOra Anthropic ha portato in beta, sui piani Team ed Enterprise di Claude, i nuovi Projects. Funzionano così:\n\n→ Coordinatore: una chat principale dove butti dentro le richieste.\n→ Thread: ogni richiesta diventa un filone separato, e i filoni lavorano in parallelo.\n→ Contesto: ognuno parte dalle istruzioni del progetto. Quelli nel cloud usano anche la memoria e vanno avanti a computer chiuso.\n\nUn esempio di Anthropic? Prepari un lancio e in thread separati nascono la pagina, le domande frequenti e l'email di annuncio.\n\nTutto qua? No.\n\n⚠️ I limiti, amico: i nuovi progetti per ora non si condividono con i colleghi. E consumano il tuo piano più in fretta di una chat normale.\n\nIo questa novità la devo ancora provare. La prima cosa che testerò: un cliente tipo, con sito, domande frequenti ed email nello stesso progetto.\n\nPer lo smistamento di tutto lo studio serve un sistema su misura, costruito sulla stessa logica. ⚙️\n\nSe guidi uno studio o un'agenzia con 10-20 persone, guarda se ti ritrovi:\n\n→ Email: circa il 28% della settimana va a gestirle (stima McKinsey su chi lavora molto di scambi e informazioni).\n→ Caccia alle informazioni: quasi 1 ora su 5 va a cercare dati o il collega giusto (stessa analisi).\n→ Tu che chiedi \"a che punto siamo?\": 3-5 ore a settimana, stimo.\n\nCon un coordinatore costruito sui tuoi flussi puoi puntare a recuperare 3-6 ore a settimana solo per te, circa 12-24 al mese. 🚀\n\nSono stime indicative: solo un'analisi del tuo caso toglie ogni dubbio.\n\nCosa fare domani? 🛠️\n\nPrima di scegliere lo strumento, chiediti: chi smista le richieste nel mio studio, e con quale regola?\n\n1️⃣ Segna le prossime 20 richieste che ti arrivano.\n2️⃣ Accanto scrivi chi le deve gestire e con quale regola.\n3️⃣ Cerchia quelle che si ripetono: da lì si parte.\n\nSe la regola ce l'hai solo in testa, nessun agente la può indovinare.\n\nL'AI smista, tu decidi. Human in the loop, sempre. E se avanza un'ora, amico, il chiringuito aspetta. 🍹\n\nCommenta \"SMISTA\" e ti mando gratis in DM uno schema di una pagina per mappare le richieste del tuo studio e vedere da dove partire 👇\n\n#IntelligenzaArtificiale #AgentiAI #ClaudeCode #Automazione #PMI",
+ "hook_alternativi": [
+  "Il primo agente AI che serve al tuo studio è quello che smista le richieste. 🤓\nScrivere testi può venire dopo: oggi il vigile urbano sei ancora tu.",
+  "Se ogni richiesta del tuo studio passa dalla tua testa, un'altra chat AI aggiunge solo una finestra aperta. 🤓\nParti dalle regole di smistamento."
+ ],
+ "creato": "2026-12-01T14:54:51+00:00",
+ "playbook_del": "2026-11-26"
+}
