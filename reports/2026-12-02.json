@@ -1,0 +1,452 @@
+{
+ "title": "Report automatico notizie e aggiornamenti AI",
+ "date": "2026-12-02",
+ "generated_at": "2026-12-02T04:47:40.191205+00:00",
+ "reading_minutes": 5,
+ "in_breve": [
+  "Claude Managed Agents arriva in beta su Amazon Bedrock: AWS lo gestisce, fattura l'uso e controlla gli accessi con IAM.",
+  "Uno studio di Requesty sostiene che il 23,1% della spesa Claude nei coding agent va nel ricostruire cache scadute (TTL di 5 minuti).",
+  "Claude Code v2.1.334 aggiunge ricerca nel selettore modelli, supporto REVIEW.md per cartella in /code-review e molte correzioni."
+ ],
+ "picks": {
+  "linkedin": {
+   "item_id": "2026-12-02-04",
+   "score": 6,
+   "hook": "Prima di automatizzare i social con l'AI, devi fare una cosa a mano. Chi salta questo passo automatizza solo il caos.",
+   "why": "Parla di tempo perso sui social, ha numeri concreti e un consiglio pratico. Il fact check è debole: sono dati dichiarati dal creator.",
+   "target": "liberi professionisti e titolari di piccole attività che non hanno tempo per i social",
+   "pain": "Dedichi ore ai contenuti social senza un metodo e senza clienti che arrivano.",
+   "angle": "Parti dal tempo che i social portano via a chi lavora da solo. Poi il caso di Beggiato: un account gestito quasi tutto con AI, secondo i suoi dati. Il consiglio è mappare il processo a mano prima di costruire un sistema su misura.",
+   "caveat": "Dati (4.000 follower, 400.000 views in 14 giorni) dichiarati dal creator, con una sola fonte non ufficiale. Presentali come \"dice di aver ottenuto\" e non promettere gli stessi risultati.",
+   "alternatives": [
+    {
+     "item_id": "2026-12-02-08",
+     "reason": "Fonte ufficiale; trascrizione di riunioni utile a studi professionali, ma è un lancio di prodotto.",
+     "title": "Nothing Ear (note) usa ElevenLabs Scribe v3 per trascrivere le registrazioni"
+    },
+    {
+     "item_id": "2026-12-02-07",
+     "reason": "Costi concreti, ma tecnico e da verificare: poco adatto a non tecnici.",
+     "title": "Cache Claude da 5 minuti contro GPT da 30: quanto costano le pause"
+    }
+   ],
+   "title": "Giovanni Beggiato: sistema con Claude Code per reel Instagram",
+   "badge": "da_verificare",
+   "section": "creators"
+  },
+  "short": {
+   "item_id": "2026-12-02-05",
+   "score": 8,
+   "hook": "Questa skill gratis trasforma qualsiasi idea in un video di carta pop-up.",
+   "why": "Effetto wow visivo immediato, gratis (MIT) e si prova con un solo comando. Il pubblico commenterà per avere il link.",
+   "title": "papercraft: skill per grafiche e video in stile pop-up di carta",
+   "badge": "dal_repo",
+   "section": "virali"
+  }
+ },
+ "sections": [
+  {
+   "id": "claude",
+   "title": "Universo Claude",
+   "items": [
+    {
+     "id": "2026-12-02-02",
+     "subsection": "ecosistema",
+     "subsection_label": "Ecosistema a 360° — modelli, API, SDK, azienda",
+     "title": "Claude Managed Agents in beta su Amazon Bedrock",
+     "summary": "Anthropic ha lanciato in beta Claude Managed Agents su Amazon Bedrock. Lo gestisce AWS, che fattura anche l'uso, mentre l'accesso è controllato con AWS IAM.",
+     "key_points": [
+      "Beta, non ancora disponibilità generale.",
+      "Gestione e fatturazione a carico di AWS.",
+      "Accesso controllato con AWS IAM."
+     ],
+     "why": "Se un cliente lavora già su AWS, puoi proporgli agenti Claude senza un contratto o una fatturazione separata con Anthropic.",
+     "badge": "ufficiale",
+     "badge_note": "Annuncio nelle release notes ufficiali di Claude Platform.",
+     "importance": 1,
+     "primary_url": "https://platform.claude.com/docs/en/release-notes/overview#december-1-2026",
+     "sources": [
+      {
+       "name": "Release notes Claude Platform",
+       "title": "Claude Platform — release notes — December 1, 2026",
+       "url": "https://platform.claude.com/docs/en/release-notes/overview#december-1-2026",
+       "official": true,
+       "kind": "changelog",
+       "item_id": "5f07e03162d7",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-02-01",
+     "subsection": "code",
+     "subsection_label": "Claude Code",
+     "title": "Claude Code v2.1.334: ricerca in /model, REVIEW.md per cartella e molti fix",
+     "summary": "Nuova release di Claude Code. Il selettore /model ha una casella di ricerca quando i modelli sono più di 25, e /code-review segue anche i file REVIEW.md nelle cartelle sopra una modifica committata. Corretti diversi bug su worktree, plugin e compattazione.",
+     "key_points": [
+      "/config mostra una riga Auto-compact window per cambiare la dimensione impostata da /autocompact.",
+      "Windows su Arm: aggiunti /desktop e claude --desktop.",
+      "Gateway: claude gateway --config <file> --check config verifica la configurazione senza avviarlo.",
+      "Corretto il bug per cui, con thinking disattivato su certi modelli, le richieste fallivano."
+     ],
+     "why": "Il REVIEW.md per cartella ti permette di dare regole di revisione diverse per ogni parte di un progetto cliente usando Claude Code ogni giorno.",
+     "badge": "ufficiale",
+     "badge_note": "Note di rilascio ufficiali nel repo anthropics/claude-code.",
+     "importance": 2,
+     "primary_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
+     "sources": [
+      {
+       "name": "Claude Code (release)",
+       "title": "v2.1.334",
+       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
+       "official": true,
+       "kind": "release",
+       "item_id": "54ad5fffac41",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-02-03",
+     "subsection": "ecosistema",
+     "subsection_label": "Ecosistema a 360° — modelli, API, SDK, azienda",
+     "title": "Skill claude-api aggiornata: Fable 5.2, API 2026-10-21 e nuove guide",
+     "summary": "Il repo ufficiale anthropics/skills aggiorna la skill claude-api. Ora copre Claude Fable 5.2 e Claude Mythos 5.2, la versione API 2026-10-21 e indica i Managed Agents come scelta predefinita per i nuovi agenti.",
+     "key_points": [
+      "Nuove guide: message threads, OpenTelemetry, ottimizzazione della latenza e Claude Models su Google Cloud.",
+      "Il probe di latenza segnala ogni richiesta rinviata.",
+      "Contenuti allineati alla documentazione pubblica."
+     ],
+     "why": "Tenere aggiornata questa skill in Claude Code ti dà indicazioni corrette sulle API quando costruisci agenti per i clienti.",
+     "badge": "ufficiale",
+     "badge_note": "Commit nel repo ufficiale anthropics/skills.",
+     "importance": 2,
+     "primary_url": "https://github.com/anthropics/skills/commit/6e83444ffacecd38b93d1be8381967de84a427f6",
+     "sources": [
+      {
+       "name": "anthropics/skills",
+       "title": "Update claude-api skill: Claude Fable 5.2, API version 2026-10-21, an…",
+       "url": "https://github.com/anthropics/skills/commit/6e83444ffacecd38b93d1be8381967de84a427f6",
+       "official": true,
+       "kind": "commit",
+       "item_id": "606d0aeba8f8",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-02-06",
+     "subsection": "chat",
+     "subsection_label": "Chat (app claude.ai)",
+     "title": "App Claude: Apple Watch vocale e tempo d'uso nel recap mensile",
+     "summary": "Ora puoi parlare con Claude dall'Apple Watch, su tutti i piani. Il recap mensile in Impostazioni mostra anche una stima del tempo passato con Claude, dal 22 novembre 2026.",
+     "key_points": [
+      "Apple Watch: disattivato di default sui piani Enterprise.",
+      "Non disponibile in Claude for Intune né per alcune organizzazioni."
+     ],
+     "why": "Utile per prendere appunti vocali veloci; per ora è una novità d'uso personale più che da proporre ai clienti.",
+     "badge": "ufficiale",
+     "badge_note": "Release notes ufficiali dell'app Claude.",
+     "importance": 3,
+     "primary_url": "https://support.claude.com/en/articles/12138966-release-notes#h_9e1d18f3fa",
+     "sources": [
+      {
+       "name": "Release notes app Claude",
+       "title": "Claude app — release notes — December 1, 2026",
+       "url": "https://support.claude.com/en/articles/12138966-release-notes#h_9e1d18f3fa",
+       "official": true,
+       "kind": "changelog",
+       "item_id": "39509815cc58",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-02-07",
+     "subsection": "ecosistema",
+     "subsection_label": "Ecosistema a 360° — modelli, API, SDK, azienda",
+     "title": "Cache Claude da 5 minuti contro GPT da 30: quanto costano le pause",
+     "summary": "Requesty analizza 30 giorni di traffico di coding agent: il 23,1% della spesa Claude va a ricostruire cache scadute, contro il 9,3% su GPT. La differenza dipende dal TTL predefinito: 5 minuti per Claude, 30 per GPT.",
+     "key_points": [
+      "Pause tra 5 e 30 minuti: Claude perde il 15,2% della spesa, GPT lo 0,8%.",
+      "Una pausa di 8 minuti su 210.000 token Opus 5.5: lettura da $0,04 a scrittura da $1,05.",
+      "Opzione 1 ora su Claude con scrittura a 2,0x; Claude Code la usa solo nel 2%-10% dei casi."
+     ],
+     "why": "Se usi Claude Code ogni giorno o costruisci agenti per clienti, sapere come funziona la cache ti aiuta a ridurre i costi.",
+     "badge": "da_verificare",
+     "badge_note": "Una sola fonte non ufficiale (analisi di Requesty su Hacker News): dati propri non verificati.",
+     "importance": 3,
+     "primary_url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+     "sources": [
+      {
+       "name": "Hacker News",
+       "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+       "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+       "official": false,
+       "kind": "article",
+       "item_id": "453612b50120",
+       "meta": {
+        "points": 355,
+        "comments": "https://news.ycombinator.com/item?id=50717029"
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "higgsfield",
+   "title": "Higgsfield",
+   "items": []
+  },
+  {
+   "id": "elevenlabs",
+   "title": "ElevenLabs",
+   "items": [
+    {
+     "id": "2026-12-02-08",
+     "subsection": "",
+     "subsection_label": "",
+     "title": "Nothing Ear (note) usa ElevenLabs Scribe v3 per trascrivere le registrazioni",
+     "summary": "Nothing lancia Ear (note), auricolari con registratore AI. Ogni registrazione viene trascritta nel cloud da ElevenLabs Scribe v3, con separazione dei parlanti. Il lancio è l'8 dicembre.",
+     "key_points": [
+      "Registrazione con un pulsante; microfono nella custodia fino a 16 piedi.",
+      "L'app Essential crea trascrizioni, riassunti e prossimi passi.",
+      "Scribe v3 è usabile nei propri prodotti tramite ElevenAPI."
+     ],
+     "why": "Mostra un caso d'uso reale di speech-to-text con separazione dei parlanti, utile per agenti vocali e verbali di riunione per clienti.",
+     "badge": "ufficiale",
+     "badge_note": "Annuncio dal blog ufficiale di ElevenLabs.",
+     "importance": 3,
+     "primary_url": "https://elevenlabs.io/blog/nothing-ear-note",
+     "sources": [
+      {
+       "name": "Blog ElevenLabs",
+       "title": "Nothing’s new Ear (note) uses ElevenLabs Scribe v3 to transcribe recordings",
+       "url": "https://elevenlabs.io/blog/nothing-ear-note",
+       "official": true,
+       "kind": "article",
+       "item_id": "9bf896316457",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "creators",
+   "title": "Dai creator che seguo",
+   "items": [
+    {
+     "id": "2026-12-02-04",
+     "subsection": "Giovanni Beggiato",
+     "subsection_label": "Giovanni Beggiato",
+     "title": "Giovanni Beggiato: sistema con Claude Code per reel Instagram",
+     "summary": "Il creator racconta di aver portato un account Instagram a oltre 4.000 follower e 400.000 views in 14 giorni, gestito quasi tutto con AI. Mostra funnel con keyword e ManyChat, e produzione automatizzata con skill. Sono dati dichiarati da lui.",
+     "key_points": [
+      "Funnel: reel, commento con keyword, ManyChat, follower e community.",
+      "Skill per pulizia voce, montaggio, sottotitoli e calendario.",
+      "Programmazione su Meta Business Suite.",
+      "Consiglia di mappare il processo a mano prima di automatizzarlo."
+     ],
+     "why": "È un modello replicabile per offrire a un cliente un servizio di social automatizzato e per farci un contenuto.",
+     "badge": "da_verificare",
+     "badge_note": "Una sola fonte non ufficiale: i numeri di follower e views sono dichiarati dal creator.",
+     "importance": 2,
+     "primary_url": "https://www.youtube.com/watch?v=kUHo9zynsWQ",
+     "sources": [
+      {
+       "name": "YouTube · Giovanni Beggiato",
+       "title": "Il mio sistema con Claude per fare reel virali su Instagram",
+       "url": "https://www.youtube.com/watch?v=kUHo9zynsWQ",
+       "official": false,
+       "kind": "video",
+       "item_id": "00771c3f6a18",
+       "meta": {
+        "creator": "Giovanni Beggiato",
+        "duration": null
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github",
+   "title": "GitHub: repo e skill per la mia agenzia",
+   "items": [
+    {
+     "id": "2026-12-02-09",
+     "subsection": "agenti",
+     "subsection_label": "Agenti AI e agenti vocali",
+     "title": "24-7-ai-orchestrator: blueprint per un laboratorio AI ibrido con Claude Code",
+     "summary": "Repo che descrive come far lavorare una sessione Claude Code come ingegnere capo, con AI cloud e modelli locali su macchine proprie. Nulla viene unito senza due revisioni e test completi locali.",
+     "key_points": [
+      "Una revisione da una famiglia di AI diversa dal costruttore.",
+      "Esempio con due Mac Studio e quattro DGX Spark; funziona anche con un solo Mac.",
+      "Si controlla da telefono."
+     ],
+     "why": "Idea per studiare come orchestrare agenti 24/7 e, in prospettiva, automazioni nel cloud per i clienti.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle (75), data e licenza MIT verificate su GitHub; il funzionamento è dichiarato dall'autore.",
+     "importance": 3,
+     "primary_url": "https://github.com/SashaMIT/24-7-ai-orchestrator",
+     "sources": [
+      {
+       "name": "GitHub",
+       "title": "SashaMIT/24-7-ai-orchestrator",
+       "url": "https://github.com/SashaMIT/24-7-ai-orchestrator",
+       "official": false,
+       "kind": "repo",
+       "item_id": "dcab509efb45",
+       "meta": {
+        "stars": 75,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-02-10",
+     "subsection": "claude",
+     "subsection_label": "Skill e tool per Claude",
+     "title": "make-the-film: skill per cortometraggi con immagine e suono sincronizzati",
+     "summary": "Skill di 57 righe per agenti di coding che realizzano corti e motion piece da un brief aperto, con renderer in codice e audio sintetizzato sullo stesso clock, senza modelli di generazione video.",
+     "key_points": [
+      "Installazione: npx skills add JamesDimachkie/make-the-film.",
+      "Funziona con Claude Code, Codex, Cursor, Gemini CLI e altri.",
+      "Processo in passi: prova prima il dubbio più grande, poi workprint."
+     ],
+     "why": "Spunto per contenuti video animati fatti in codice e per capire come strutturare skill con un processo chiaro.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle (235), data e licenza Apache-2.0 verificate su GitHub; le funzioni sono dichiarate dall'autore.",
+     "importance": 3,
+     "primary_url": "https://github.com/JamesDimachkie/make-the-film",
+     "sources": [
+      {
+       "name": "GitHub",
+       "title": "JamesDimachkie/make-the-film",
+       "url": "https://github.com/JamesDimachkie/make-the-film",
+       "official": false,
+       "kind": "repo",
+       "item_id": "1a5ab06c91f3",
+       "meta": {
+        "stars": 235,
+        "stars_verified": true,
+        "license": "Apache-2.0"
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "virali",
+   "title": "Da provare: repo, skill e tool virali (idee per gli Shorts)",
+   "items": [
+    {
+     "id": "2026-12-02-05",
+     "subsection": "skill",
+     "subsection_label": "Skill e plugin per Claude",
+     "title": "papercraft: skill per grafiche e video in stile pop-up di carta",
+     "summary": "Skill per agenti AI che crea giochi, pagine web, animazioni e video verticali in stile pop-up di carta. Esporta immagini e clip MP4 in 16:9, 9:16 e 4K.",
+     "key_points": [
+      "Cosa fa: pagine, animazioni e video con pezzi di cartoncino, ombre morbide e tilt-shift.",
+      "Come si prova: npx skills add xikhar/papercraft, poi chiedi uno stile carta all'agente.",
+      "Costo: gratis, licenza MIT.",
+      "Per esportare i video servono Playwright con Chrome e ffmpeg."
+     ],
+     "why": "Piacerà a chi cerca contenuti visivi diversi: puoi usarla per Reel verticali o landing page originali per un cliente.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle (2.447), data di creazione e licenza MIT verificate su GitHub; le funzioni sono dichiarate dagli autori, non provate.",
+     "importance": 2,
+     "short_hook": "Questa skill trasforma una landing page in un libro pop-up. Gratis.",
+     "primary_url": "https://github.com/xikhar/papercraft",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "papercraft",
+       "url": "https://github.com/xikhar/papercraft",
+       "official": false,
+       "kind": "repo",
+       "item_id": "51b66f41561e",
+       "meta": {
+        "stars": 2447,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "collected": 26,
+  "stories": 10,
+  "discarded": 16,
+  "dropped_broken_links": [],
+  "source_errors": [
+   {
+    "source": "linkedin-creators",
+    "section": "creators",
+    "new": 0,
+    "baseline": false,
+    "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://api.apify.com/v2/acts/harvestapi~linkedin-profile-posts/run-sync-get-dataset-items?timeout=240'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+    "secs": 0.8
+   }
+  ],
+  "window_hours": 26,
+  "model": "sonnet",
+  "checks": {
+   "links_tested": 10,
+   "links_ok": 10,
+   "links_unverifiable": 0,
+   "repos_verified": 3,
+   "badges": {
+    "ufficiale": 5,
+    "da_verificare": 2,
+    "dal_repo": 3
+   },
+   "write_attempts": 1
+  },
+  "claude": {
+   "selezione": {
+    "secs": 6.0,
+    "turns": 2,
+    "input_tokens": 15268,
+    "cache_read_tokens": 0,
+    "output_tokens": 755,
+    "equivalent_api_usd": 0.068618
+   },
+   "scrittura": {
+    "secs": 24.5,
+    "turns": 2,
+    "input_tokens": 17998,
+    "cache_read_tokens": 0,
+    "output_tokens": 3761,
+    "equivalent_api_usd": 0.109598,
+    "attempts": 1
+   },
+   "scelte": {
+    "secs": 11.7,
+    "turns": 2,
+    "input_tokens": 14599,
+    "cache_read_tokens": 0,
+    "output_tokens": 1363,
+    "equivalent_api_usd": 0.072022
+   }
+  }
+ }
+}
