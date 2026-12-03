@@ -1,0 +1,358 @@
+{
+ "title": "Report automatico notizie e aggiornamenti AI",
+ "date": "2026-12-03",
+ "generated_at": "2026-12-03T04:03:21.172721+00:00",
+ "reading_minutes": 4,
+ "in_breve": [
+  "Claude Code v2.1.335 aggiunge `claude mcp add --web`, l'hook Interrupt, `/claude-api harness-audit` e il supporto Linux desktop.",
+  "Anthropic porta Claude Managed Agents su Amazon Bedrock (public preview) e Claude on premises con AWS AI Factories.",
+  "Obsidian-skills (55.893 stelle, licenza MIT) insegna a un agente AI a lavorare con le note Obsidian ed è in tendenza su GitHub."
+ ],
+ "picks": {
+  "short": {
+   "item_id": "2026-12-03-04",
+   "score": 7,
+   "hook": "Questo repo insegna a Claude a lavorare con tutte le tue note.",
+   "why": "Repo gratuito, MIT, 55.893 stelle e in tendenza: facile da provare e da commentare per avere il link. Serve un vault Obsidian.",
+   "title": "obsidian-skills: le skill ufficiali di Obsidian per agenti AI",
+   "badge": "dal_repo",
+   "section": "virali"
+  }
+ },
+ "sections": [
+  {
+   "id": "claude",
+   "title": "Universo Claude",
+   "items": [
+    {
+     "id": "2026-12-03-01",
+     "subsection": "code",
+     "subsection_label": "Claude Code",
+     "title": "Claude Code v2.1.335: mcp add --web, hook Interrupt e harness-audit",
+     "summary": "Il nuovo rilascio di Claude Code permette di aggiungere un server MCP remoto come connettore claude.ai dal terminale, sui piani a pagamento. Arrivano anche l'hook Interrupt, il completamento con Tab e `/claude-api harness-audit`, che cerca codice di agenti scritto per modelli più vecchi.",
+     "key_points": [
+      "`claude mcp add --web` aggiunge un server MCP remoto come connettore claude.ai, solo su piani a pagamento.",
+      "`/claude-api harness-audit` propone correzioni sotto forma di diff per il codice agente vecchio.",
+      "Nuovo evento hook `Interrupt`: dice se a fermare il turno è stata una persona, un'altra sessione o il sistema.",
+      "Aggiunti `/desktop` su Linux, `/access` e click sui percorsi dei file per vederli accanto alla chat."
+     ],
+     "why": "Uso Claude Code ogni giorno: `mcp add --web` e gli hook Interrupt sono utili per costruire automazioni e agenti per i clienti dell'agenzia.",
+     "badge": "ufficiale",
+     "badge_note": "Note di rilascio ufficiali di Claude Code (repo github.com/anthropics).",
+     "importance": 1,
+     "primary_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+     "sources": [
+      {
+       "name": "Claude Code (release)",
+       "title": "v2.1.335",
+       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+       "official": true,
+       "kind": "release",
+       "item_id": "cbe1b6cc130f",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-03-02",
+     "subsection": "ecosistema",
+     "subsection_label": "Ecosistema a 360° — modelli, API, SDK, azienda",
+     "title": "Claude Managed Agents su Amazon Bedrock e Claude on premises con AWS AI Factories",
+     "summary": "Anthropic annuncia a re:Invent due novità su AWS. Claude Managed Agents per Amazon Bedrock è in public preview: agenti che lavorano per ore, con AWS che gestisce il servizio. Claude via AWS AI Factories porta i modelli nel data center del cliente.",
+     "key_points": [
+      "Managed Agents su Bedrock è in public preview; usa IAM e CloudTrail, e gli strumenti girano nel tuo account AWS.",
+      "Gli agenti usano sandbox AgentCore Runtime (un container per sessione) e file da S3.",
+      "AI Factories: inferenza interamente nel data center del cliente, con modelli Opus, Sonnet e Haiku; Fable varia per area geografica.",
+      "Enterprise Frontier Safeguards è in beta pubblica e non copre ancora le sessioni di Managed Agents."
+     ],
+     "why": "Sono soluzioni per grandi aziende regolamentate, ma ti mostrano come si vendono agenti AI a clienti con vincoli su privacy e dati.",
+     "badge": "ufficiale",
+     "badge_note": "Tre articoli ufficiali su claude.com del 2 dicembre 2026.",
+     "importance": 2,
+     "primary_url": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock",
+     "sources": [
+      {
+       "name": "Claude.com",
+       "title": "Claude Managed Agents for Amazon Bedrock",
+       "url": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock",
+       "official": true,
+       "kind": "article",
+       "item_id": "dad086d7c4cb",
+       "meta": {},
+       "link": "ok"
+      },
+      {
+       "name": "Claude.com",
+       "title": "New ways to build with Claude on AWS",
+       "url": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
+       "official": true,
+       "kind": "article",
+       "item_id": "a2b2889f3a29",
+       "meta": {},
+       "link": "ok"
+      },
+      {
+       "name": "Claude.com",
+       "title": "Run Claude on premises via AWS AI Factories",
+       "url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+       "official": true,
+       "kind": "article",
+       "item_id": "4715764458e0",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-03-03",
+     "subsection": "chat",
+     "subsection_label": "Chat (app claude.ai)",
+     "title": "Claude \"Install as app\": trasforma un artefatto in un programma",
+     "summary": "Secondo un breve video di Riccardo Belli Contarini, la funzione Install as app di Claude trasforma un artefatto in un programma con finestra e icona proprie, su Mac e Windows. È in beta su tutti i piani. Al momento c'è una sola fonte non ufficiale.",
+     "key_points": [
+      "Funziona su Mac e Windows.",
+      "È in beta su tutti i piani.",
+      "Il programma si descrive a Claude e diventa un'app con icona."
+     ],
+     "why": "Potrebbe servirti per consegnare a un cliente piccoli strumenti su misura come app, e per farci un contenuto, ma conviene prima provarla.",
+     "badge": "da_verificare",
+     "badge_note": "Una sola fonte non ufficiale (Riccardo Belli Contarini, short YouTube), senza conferma di Anthropic.",
+     "importance": 2,
+     "primary_url": "https://www.youtube.com/shorts/5mgRuAU_Szw",
+     "sources": [
+      {
+       "name": "YouTube · Riccardo Belli Contarini",
+       "title": "Claude Install as app: descrivi un programma e lo installi #Shorts",
+       "url": "https://www.youtube.com/shorts/5mgRuAU_Szw",
+       "official": false,
+       "kind": "short",
+       "item_id": "846e9925cada",
+       "meta": {
+        "creator": "Riccardo Belli Contarini",
+        "duration": null
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-03-06",
+     "subsection": "ecosistema",
+     "subsection_label": "Ecosistema a 360° — modelli, API, SDK, azienda",
+     "title": "Anthropic: trovare bug logici con agenti LLM semplici",
+     "summary": "Un articolo di Anthropic valuta metodi basati su LLM per scoprire bug logici, che gli strumenti classici non rilevano. La tecnica più semplice, una revisione agentica del codice con Claude Code, ha dato i risultati migliori.",
+     "key_points": [
+      "Benchmark di 21 bug storici in SQLite, zstd, brotli e image-png.",
+      "Claude Code senza suggerimenti ha ritrovato 11 bug su 21; fuzzing e esecuzione simbolica nessuno.",
+      "Testati anche 4 programmi, tra cui macOS, eBPF e il compilatore Rust."
+     ],
+     "why": "Dà un metodo concreto, la revisione agentica del codice, che potresti proporre a clienti con siti o software su misura.",
+     "badge": "ufficiale",
+     "badge_note": "Articolo pubblicato da Anthropic; i risultati sono quelli dichiarati dai suoi ricercatori.",
+     "importance": 3,
+     "primary_url": "https://www.anthropic.com/research/finding-logic-bugs",
+     "sources": [
+      {
+       "name": "Anthropic",
+       "title": "Finding logic bugs without general-purpose bug oracles",
+       "url": "https://www.anthropic.com/research/finding-logic-bugs",
+       "official": true,
+       "kind": "article",
+       "item_id": "55ebc65a7a44",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "higgsfield",
+   "title": "Higgsfield",
+   "items": []
+  },
+  {
+   "id": "elevenlabs",
+   "title": "ElevenLabs",
+   "items": []
+  },
+  {
+   "id": "creators",
+   "title": "Dai creator che seguo",
+   "items": []
+  },
+  {
+   "id": "github",
+   "title": "GitHub: repo e skill per la mia agenzia",
+   "items": [
+    {
+     "id": "2026-12-03-05",
+     "subsection": "agenti",
+     "subsection_label": "Agenti AI e agenti vocali",
+     "title": "ZapFlow OS: CRM open source su WhatsApp con agenti IA",
+     "summary": "ZapFlow è un progetto open source brasiliano che trasforma WhatsApp in un CRM, con funnel Kanban, Pix, agenda e agenti IA (Claude, GPT, Gemini). Gira sul tuo PC o su un VPS. Il repo è nato il 2 dicembre.",
+     "key_points": [
+      "275 stelle e licenza MIT, verificate su GitHub.",
+      "Richiede Node 22.13+; si installa con `instalar.sh` o `instalar.ps1` e poi `npm start`.",
+      "Il README dichiara una correzione di sicurezza del 2/12: rotte API in maiuscolo rispondevano senza login.",
+      "Documentazione in portoghese; il README elenca un \"pedaggio\" di follow sui social prima dell'installazione."
+     ],
+     "why": "Può essere un esempio di CRM con agenti su WhatsApp da studiare per le automazioni dei clienti, ma è un progetto appena nato.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle, data e licenza verificate su GitHub; le funzioni sono dichiarate dall'autore, non provate.",
+     "importance": 2,
+     "primary_url": "https://github.com/matheusmongarde/zapflow",
+     "sources": [
+      {
+       "name": "GitHub",
+       "title": "matheusmongarde/zapflow",
+       "url": "https://github.com/matheusmongarde/zapflow",
+       "official": false,
+       "kind": "repo",
+       "item_id": "7aecc702789b",
+       "meta": {
+        "stars": 275,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-03-07",
+     "subsection": "agenti",
+     "subsection_label": "Agenti AI e agenti vocali",
+     "title": "Forma: motore 3D in Rust per agenti AI, alternativa a Blender headless",
+     "summary": "Forma è un motore di modellazione 3D scritto in Rust, con CLI, WASM e server MCP, pensato per agenti AI. Secondo gli autori sostituisce Blender headless con un binario di circa 1,7 MB.",
+     "key_points": [
+      "1.348 stelle, licenza GPL-3.0, repo creato il 2/12 (dati GitHub).",
+      "Gli autori dichiarano avvio 77–89 volte più veloce di Blender e 3,49 volte meno token.",
+      "Si prova con `npx -y forma-3d eval --strict` (via WASM).",
+      "Esporta in glb, obj, stl, step, 3mf, svg e png."
+     ],
+     "why": "È un esempio di strumento con server MCP per agenti, utile come spunto per automazioni o contenuti, anche se il 3D non è un tuo servizio.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle e licenza verificate su GitHub; i benchmark sono dichiarati dagli autori e non verificati.",
+     "importance": 3,
+     "primary_url": "https://github.com/wrong-nebula/forma",
+     "sources": [
+      {
+       "name": "GitHub",
+       "title": "wrong-nebula/forma",
+       "url": "https://github.com/wrong-nebula/forma",
+       "official": false,
+       "kind": "repo",
+       "item_id": "23be98c8bac1",
+       "meta": {
+        "stars": 1348,
+        "stars_verified": true,
+        "license": "GPL-3.0"
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "virali",
+   "title": "Da provare: repo, skill e tool virali (idee per gli Shorts)",
+   "items": [
+    {
+     "id": "2026-12-03-04",
+     "subsection": "skill",
+     "subsection_label": "Skill e plugin per Claude",
+     "title": "obsidian-skills: le skill ufficiali di Obsidian per agenti AI",
+     "summary": "Obsidian-skills è un repo con skill ufficiali che insegnano a un agente AI, come Claude Code, a lavorare con le tue note: Markdown, Bases e JSON Canvas. Su GitHub ha 55.893 stelle ed è in tendenza questa settimana.",
+     "key_points": [
+      "Cosa fa: permette a un agente di lavorare con note Markdown, Bases e JSON Canvas.",
+      "Come si prova: apri il repo e segui il README per installare le skill nel tuo agente; serve un vault Obsidian.",
+      "Costo: gratis (non verificato nel dettaglio); licenza MIT.",
+      "Secondo lo snapshot gitstock, +2.082 stelle in una settimana (dato da verificare)."
+     ],
+     "why": "Piacerà a chi organizza appunti e contenuti con Obsidian: puoi usarlo per un sistema di note con Claude Code per i clienti e farci uno Short.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle e licenza verificate su GitHub; le funzioni sono dichiarate dal repo, non ancora provate, e il trend viene da una ricerca web.",
+     "importance": 2,
+     "short_hook": "Questo repo insegna a Claude a usare le tue note Obsidian. Gratis.",
+     "primary_url": "https://github.com/obsidianmd/obsidian-skills",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "obsidian-skills",
+       "url": "https://github.com/obsidianmd/obsidian-skills",
+       "official": false,
+       "kind": "repo",
+       "item_id": "45deff37c381",
+       "meta": {
+        "stars": 55893,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "collected": 30,
+  "stories": 7,
+  "discarded": 21,
+  "dropped_broken_links": [],
+  "source_errors": [
+   {
+    "source": "linkedin-creators",
+    "section": "creators",
+    "new": 0,
+    "baseline": false,
+    "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://api.apify.com/v2/acts/harvestapi~linkedin-profile-posts/run-sync-get-dataset-items?timeout=240'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+    "secs": 1.1
+   }
+  ],
+  "window_hours": 26,
+  "model": "sonnet",
+  "checks": {
+   "links_tested": 9,
+   "links_ok": 9,
+   "links_unverifiable": 0,
+   "repos_verified": 3,
+   "badges": {
+    "ufficiale": 3,
+    "da_verificare": 1,
+    "dal_repo": 3
+   },
+   "write_attempts": 1
+  },
+  "claude": {
+   "selezione": {
+    "secs": 4.4,
+    "turns": 2,
+    "input_tokens": 15827,
+    "cache_read_tokens": 0,
+    "output_tokens": 561,
+    "equivalent_api_usd": 0.06891399999999999
+   },
+   "scrittura": {
+    "secs": 21.0,
+    "turns": 2,
+    "input_tokens": 19577,
+    "cache_read_tokens": 0,
+    "output_tokens": 3192,
+    "equivalent_api_usd": 0.11022399999999999,
+    "attempts": 1
+   },
+   "scelte": {
+    "secs": 6.3,
+    "turns": 2,
+    "input_tokens": 14088,
+    "cache_read_tokens": 0,
+    "output_tokens": 685,
+    "equivalent_api_usd": 0.063198
+   }
+  }
+ }
+}
