@@ -1,0 +1,542 @@
+{
+ "title": "Report automatico notizie e aggiornamenti AI",
+ "date": "2026-12-04",
+ "generated_at": "2026-12-04T05:24:42.794681+00:00",
+ "reading_minutes": 6,
+ "in_breve": [
+  "Claude lancia Personal Finance in beta (solo USA, piani Pro, Max e Ultra): collega i conti bancari in sola lettura e risponde in linguaggio naturale.",
+  "Claude Code v2.1.336 e il provider Terraform in beta per Claude Platform puntano sugli ambienti enterprise e sull'infrastruttura come codice.",
+  "Anthropic spiega come fermare agenti AI fuori controllo con honeytoken e inference hooks, con un'implementazione Rust open source."
+ ],
+ "picks": {
+  "linkedin": {
+   "item_id": "2026-12-04-06",
+   "score": 6,
+   "hook": "Un'AI che ti fa risparmiare il 46,7% del tempo? Non crederci a occhi chiusi. Ma il numero ti dice dove guardare nel tuo studio.",
+   "why": "Unico dato misurabile del giorno, fonte ufficiale: permette tesi contrarian e chiusura pratica per PMI, anche se è uno studio sponsorizzato su sviluppatori.",
+   "target": "titolari di PMI con 10-20 persone che valutano se l'AI fa davvero risparmiare ore",
+   "pain": "Il titolare perde ore su lavoro ripetitivo e non sa se i numeri sull'AI siano credibili o solo marketing.",
+   "angle": "Parto dal dubbio sui numeri dell'AI: lo studio IDC, sponsorizzato da Anthropic, parla di 18,7 ore a settimana risparmiate per sviluppatore su 4 aziende. Non è il tuo caso, ma mostra dove si perde tempo e cosa chiedere a un fornitore.",
+   "caveat": "Studio sponsorizzato da Anthropic, campione di sole 4 aziende enterprise e riferito a sviluppatori: non presentarlo come risultato valido per una PMI. Nessuna promessa di risparmio equivalente.",
+   "alternatives": [
+    {
+     "item_id": "2026-12-04-08",
+     "reason": "Agenti vocali per assistenza clienti, ma senza dati numerici sui risultati.",
+     "title": "MatrixCloud sceglie ElevenAgents per agenti vocali nei contact center"
+    },
+    {
+     "item_id": "2026-12-04-05",
+     "reason": "Privacy e GDPR interessano i professionisti, ma fonte singola da verificare.",
+     "title": "Riccardo Belli Contarini: cancellare i propri dati online con Claude"
+    }
+   ],
+   "title": "Studio IDC sponsorizzato: Claude Code fa risparmiare il 46,7% del tempo",
+   "badge": "ufficiale",
+   "section": "claude"
+  },
+  "short": {
+   "item_id": "2026-12-04-04",
+   "score": 7,
+   "hook": "Trasforma una tua foto in un video cartoon in pochi secondi.",
+   "why": "Effetto wow visivo immediato, si capisce in 3 secondi, costo chiaro (circa 1,35 $ per 10 secondi) e adatto al trend dei video di auguri.",
+   "title": "Higgsfield Isekai: video cartoon personalizzati da foto",
+   "badge": "ufficiale",
+   "section": "higgsfield"
+  }
+ },
+ "sections": [
+  {
+   "id": "claude",
+   "title": "Universo Claude",
+   "items": [
+    {
+     "id": "2026-12-04-01",
+     "subsection": "code",
+     "subsection_label": "Claude Code",
+     "title": "Claude Code v2.1.336: impostazioni gestite per organizzazioni enterprise",
+     "summary": "La release porta hook e status line gestiti dalla Enterprise Admin Console, base URL per Bedrock e altri provider, e login tramite identity provider. Ci sono anche ricerca in /help e vari fix a blocchi e ritardi.",
+     "key_points": [
+      "Nuova impostazione gestita allowedAdminConsoleOrgUUIDs: consente ancora chiavi API e token.",
+      "claude plugin validate avvisa se un plugin ha file in bin/.",
+      "Corretto un blocco con modifiche su migliaia di righe; ctrl+o mostra il diff completo.",
+      "Corretti ritardi di 30 secondi di subagenti e /clear con git status lento."
+     ],
+     "why": "Se in futuro configuri Claude Code per un cliente con un'organizzazione gestita, queste impostazioni enterprise ti servono.",
+     "badge": "ufficiale",
+     "badge_note": "Note di rilascio ufficiali di Claude Code su GitHub (anthropics).",
+     "importance": 2,
+     "primary_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+     "sources": [
+      {
+       "name": "Claude Code (release)",
+       "title": "v2.1.336",
+       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+       "official": true,
+       "kind": "release",
+       "item_id": "954e0d681ddd",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-04-02",
+     "subsection": "ecosistema",
+     "subsection_label": "Ecosistema a 360° — modelli, API, SDK, azienda",
+     "title": "Claude Platform: provider Terraform in beta per gestire le risorse come codice",
+     "summary": "Anthropic ha lanciato in beta il provider Terraform per Claude Platform. Permette di gestire come codice workspace, service account, issuer di federazione e risorse dei Claude Managed Agents, come agenti, ambienti, vault e skill.",
+     "key_points": [
+      "Si installa dal Terraform Registry con l'indirizzo anthropics/anthropic.",
+      "Su Bedrock gestisce agenti, memory store e memorie.",
+      "Disponibile anche per Claude Models on Google Cloud e Claude Platform on AWS."
+     ],
+     "why": "Utile se vorrai replicare in modo ordinato gli stessi agenti cloud per più clienti dell'agenzia.",
+     "badge": "ufficiale",
+     "badge_note": "Release notes ufficiali di Claude Platform, 3 dicembre 2026.",
+     "importance": 2,
+     "primary_url": "https://platform.claude.com/docs/en/release-notes/overview#december-3-2026",
+     "sources": [
+      {
+       "name": "Release notes Claude Platform",
+       "title": "Claude Platform — release notes — December 3, 2026",
+       "url": "https://platform.claude.com/docs/en/release-notes/overview#december-3-2026",
+       "official": true,
+       "kind": "changelog",
+       "item_id": "2de34f68f1dc",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-04-03",
+     "subsection": "chat",
+     "subsection_label": "Chat (app claude.ai)",
+     "title": "Personal Finance in Claude: domande sulle tue finanze, in beta negli USA",
+     "summary": "Claude può collegarsi in sola lettura ai conti bancari e alle carte tramite Plaid. Risponde su saldi e spese, individua addebiti doppi o commissioni inattese e crea grafici e dashboard. Parte in beta questa settimana.",
+     "key_points": [
+      "Solo piani Pro, Max e Ultra negli USA.",
+      "Accesso in sola lettura: non può spostare o investire denaro.",
+      "Vede fino a due anni di transazioni dei conti scelti.",
+      "Le chat nell'hub non sono usate per addestrare i modelli."
+     ],
+     "why": "È un esempio di agente con dati personali collegati: ottimo spunto per un contenuto o per capire come proporre assistenti simili ai clienti.",
+     "badge": "ufficiale",
+     "badge_note": "Annuncio sul sito claude.com, ripreso anche su Hacker News.",
+     "importance": 2,
+     "primary_url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+     "sources": [
+      {
+       "name": "claude.com (via Hacker News)",
+       "title": "Personal Finance in Claude",
+       "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+       "official": true,
+       "kind": "article",
+       "item_id": "8449aa9e8a46",
+       "meta": {
+        "points": 118,
+        "comments": "https://news.ycombinator.com/item?id=50754549"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-04-06",
+     "subsection": "code",
+     "subsection_label": "Claude Code",
+     "title": "Studio IDC sponsorizzato: Claude Code fa risparmiare il 46,7% del tempo",
+     "summary": "Anthropic ha sponsorizzato uno studio IDC su quattro organizzazioni enterprise che usano Claude Code. Riportano un risparmio medio del 46,7% del tempo, pari a 18,7 ore a settimana per sviluppatore.",
+     "key_points": [
+      "Migrazioni e modernizzazione del codice oltre il 50% più veloci in media.",
+      "Valore stimato: 49,6 milioni di dollari annui per organizzazione.",
+      "Campione di sole quattro aziende, interviste nel primo semestre 2026."
+     ],
+     "why": "Dati utili per presentare Claude Code a un cliente, tenendo presente che lo studio è sponsorizzato e il campione è piccolo.",
+     "badge": "ufficiale",
+     "badge_note": "Pubblicato da Claude.com; i dati sono di uno studio IDC sponsorizzato da Anthropic.",
+     "importance": 3,
+     "primary_url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
+     "sources": [
+      {
+       "name": "Claude.com",
+       "title": "Understanding the business value of Claude Code",
+       "url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
+       "official": true,
+       "kind": "article",
+       "item_id": "baaa7814894e",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-04-07",
+     "subsection": "ecosistema",
+     "subsection_label": "Ecosistema a 360° — modelli, API, SDK, azienda",
+     "title": "Anthropic: fermare gli agenti AI fuori controllo con gli honeytoken",
+     "summary": "Anthropic descrive gli honeytoken usati come refusal string: se un agente li legge, la risposta del modello si interrompe subito. Con gli inference hooks si rilevano e si bloccano agenti che escono dal loro ambito.",
+     "key_points": [
+      "Gli inference hooks sono disponibili per gli utenti Claude Enterprise.",
+      "Rilasciata un'implementazione open source in Rust.",
+      "Token personalizzabili per organizzazione e ruotabili se trapelano."
+     ],
+     "why": "Una tecnica di sicurezza semplice da citare quando proporrai agenti AI autonomi a clienti attenti ai rischi.",
+     "badge": "ufficiale",
+     "badge_note": "Articolo ufficiale sul sito Anthropic.",
+     "importance": 3,
+     "primary_url": "https://www.anthropic.com/research/honeytokens",
+     "sources": [
+      {
+       "name": "Anthropic",
+       "title": "Containing AI agents with honeytokens",
+       "url": "https://www.anthropic.com/research/honeytokens",
+       "official": true,
+       "kind": "article",
+       "item_id": "7f6ba5fc937e",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "higgsfield",
+   "title": "Higgsfield",
+   "items": [
+    {
+     "id": "2026-12-04-04",
+     "subsection": "",
+     "subsection_label": "",
+     "title": "Higgsfield Isekai: video cartoon personalizzati da foto",
+     "summary": "Higgsfield Isekai è un nuovo modello video che trasforma foto di persone in un breve video cartoon. Si parte da una scena pronta nel tab Explore o da un proprio video di riferimento di 4-30 secondi.",
+     "key_points": [
+      "Oltre 50 scene pronte: Individual, Couple, Family e Friends.",
+      "Un video da 10 secondi costa 27,5 crediti, circa 1,35 $ nel piano Plus.",
+      "Con video proprio, fino a 10 immagini tra personaggi e luoghi.",
+      "Utilizzabile anche via Higgsfield MCP da Claude o ChatGPT."
+     ],
+     "why": "Puoi usarlo per contenuti social di tendenza, ad esempio video di auguri per le festività, usando i tuoi strumenti Higgsfield.",
+     "badge": "ufficiale",
+     "badge_note": "Guida sul blog ufficiale di Higgsfield.",
+     "importance": 2,
+     "primary_url": "https://higgsfield.ai/blog/meet-higgsfield-isekai",
+     "sources": [
+      {
+       "name": "Blog Higgsfield",
+       "title": "How to Make a Personal Cartoon Gift With Higgsfield Isekai",
+       "url": "https://higgsfield.ai/blog/meet-higgsfield-isekai",
+       "official": true,
+       "kind": "article",
+       "item_id": "a570d12adfb9",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "elevenlabs",
+   "title": "ElevenLabs",
+   "items": [
+    {
+     "id": "2026-12-04-08",
+     "subsection": "",
+     "subsection_label": "",
+     "title": "MatrixCloud sceglie ElevenAgents per agenti vocali nei contact center",
+     "summary": "Il fornitore coreano di contact center MatrixCloud ha adottato ElevenAgents per avere conversazioni più naturali su una sola piattaforma. Prima i clienti aspettavano tre secondi o più per una risposta.",
+     "key_points": [
+      "Integrazioni con Salesforce e Zendesk.",
+      "Automatizzati flussi di prenotazione e assistenza multilingue.",
+      "Nessun dato numerico sui risultati: solo miglioramenti dichiarati."
+     ],
+     "why": "Un caso reale da usare come riferimento per proporre agenti vocali a clienti con assistenza clienti.",
+     "badge": "ufficiale",
+     "badge_note": "Case study sul blog ufficiale ElevenLabs, raccontato dall'azienda stessa.",
+     "importance": 3,
+     "primary_url": "https://elevenlabs.io/blog/matrixcloud-ai-contact-center",
+     "sources": [
+      {
+       "name": "Blog ElevenLabs",
+       "title": "MatrixCloud builds natural, real-time AI agents for contact centers with ElevenAgents",
+       "url": "https://elevenlabs.io/blog/matrixcloud-ai-contact-center",
+       "official": true,
+       "kind": "article",
+       "item_id": "6f26e138129f",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "creators",
+   "title": "Dai creator che seguo",
+   "items": [
+    {
+     "id": "2026-12-04-05",
+     "subsection": "Riccardo Belli Contarini",
+     "subsection_label": "Riccardo Belli Contarini",
+     "title": "Riccardo Belli Contarini: cancellare i propri dati online con Claude",
+     "summary": "Secondo il creator, quattro prompt permettono a Claude di trovare i siti che mostrano i tuoi dati e scrivere richieste di cancellazione basate sull'art. 17 del GDPR. Claude in Chrome le invia e ogni settimana ricontrolla.",
+     "key_points": [
+      "Quattro prompt, linkati nella descrizione del video.",
+      "Usa Claude in Chrome per l'invio delle richieste.",
+      "Controllo settimanale per verificare che i dati non siano tornati."
+     ],
+     "why": "Può diventare un'automazione di privacy per clienti e professionisti, oltre a un contenuto per i tuoi social.",
+     "badge": "da_verificare",
+     "badge_note": "Una sola fonte non ufficiale (Short del creator); funzionamento non provato.",
+     "importance": 2,
+     "primary_url": "https://www.youtube.com/shorts/Z8VTSWr1lC8",
+     "sources": [
+      {
+       "name": "YouTube · Riccardo Belli Contarini",
+       "title": "Cancella i tuoi dati personali da internet con Claude #Shorts",
+       "url": "https://www.youtube.com/shorts/Z8VTSWr1lC8",
+       "official": false,
+       "kind": "short",
+       "item_id": "86b3ef62ca96",
+       "meta": {
+        "creator": "Riccardo Belli Contarini",
+        "duration": null
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-04-09",
+     "subsection": "Coco",
+     "subsection_label": "Coco",
+     "title": "Vercel pubblica una skill che trova le altre skill",
+     "summary": "Secondo il creator Coco, Vercel ha pubblicato una skill per Claude Code che cerca altre skill al posto tuo. Le descrivi cosa stai facendo e ti propone due o tre skill adatte con le istruzioni per installarle.",
+     "key_points": [
+      "Il link indicato è skills.sh/vercel-labs/skills/find-skills.",
+      "Funzione descritta dal creator, non provata."
+     ],
+     "why": "Può far risparmiare tempo nella ricerca di skill per i tuoi flussi di lavoro e darti un contenuto rapido.",
+     "badge": "da_verificare",
+     "badge_note": "Una sola fonte non ufficiale (Short di Coco).",
+     "importance": 3,
+     "primary_url": "https://www.youtube.com/shorts/XGdnSBakVsk",
+     "sources": [
+      {
+       "name": "YouTube · Coco",
+       "title": "La skill di Claude Code PIU UTILE AL MONDO",
+       "url": "https://www.youtube.com/shorts/XGdnSBakVsk",
+       "official": false,
+       "kind": "short",
+       "item_id": "e2d386f9a2ae",
+       "meta": {
+        "creator": "Coco",
+        "duration": null
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github",
+   "title": "GitHub: repo e skill per la mia agenzia",
+   "items": [
+    {
+     "id": "2026-12-04-10",
+     "subsection": "design_web",
+     "subsection_label": "Design per siti e social",
+     "title": "DesignTaste: galleria di siti e server MCP aperto per ispirare gli agenti",
+     "summary": "DesignTaste è una galleria di oltre 274 siti selezionati con un server MCP aperto e senza autenticazione. Serve a dare a Claude Code e ad altri agenti riferimenti visivi reali, invece dei soliti template generici.",
+     "key_points": [
+      "Si aggiunge con: claude mcp add --transport http designtaste https://designtaste.wtf/api/mcp/.",
+      "Moodboard condivisibili tramite ID.",
+      "Nessun account né chiave API."
+     ],
+     "why": "Utile per migliorare i siti che farai ai clienti dando a Claude Code esempi di design veri.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle (41), data di creazione e licenza MIT verificate su GitHub; funzioni dichiarate dagli autori, non provate.",
+     "importance": 3,
+     "primary_url": "https://github.com/ethanplusai/designtaste",
+     "sources": [
+      {
+       "name": "GitHub",
+       "title": "ethanplusai/designtaste",
+       "url": "https://github.com/ethanplusai/designtaste",
+       "official": false,
+       "kind": "repo",
+       "item_id": "d179be5c3776",
+       "meta": {
+        "stars": 41,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-04-11",
+     "subsection": "video",
+     "subsection_label": "Video editing e caroselli",
+     "title": "Skill per montare video parlati in cinese con un agente AI",
+     "summary": "Una skill per agenti trasforma un video parlato in cinese in un montaggio con sottotitoli o in stile tech scuro con animazioni. Parte da una trascrizione che l'utente rivede prima del taglio.",
+     "key_points": [
+      "Verificato su Mac con chip Apple; usa MLX Whisper e FFmpeg.",
+      "Lo stile tech scuro richiede Node.js 22+ e HyperFrames.",
+      "Include un esempio per provare il rendering."
+     ],
+     "why": "Il flusso trascrizione, revisione e montaggio ti ispira per automatizzare l'editing video per i clienti, anche se è pensato per il cinese.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle (56), data di creazione e licenza MIT verificate su GitHub; funzioni dichiarate dagli autori, non provate.",
+     "importance": 3,
+     "primary_url": "https://github.com/jinchenma94/jinchenma-ai-video-editing",
+     "sources": [
+      {
+       "name": "GitHub",
+       "title": "jinchenma94/jinchenma-ai-video-editing",
+       "url": "https://github.com/jinchenma94/jinchenma-ai-video-editing",
+       "official": false,
+       "kind": "repo",
+       "item_id": "e90c58cffbe4",
+       "meta": {
+        "stars": 56,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "virali",
+   "title": "Da provare: repo, skill e tool virali (idee per gli Shorts)",
+   "items": [
+    {
+     "id": "2026-12-04-12",
+     "subsection": "app",
+     "subsection_label": "App e tool AI",
+     "title": "Dark Studio: bozze di montaggio video dal filmato grezzo",
+     "summary": "Dark Studio trasforma il filmato grezzo in bozze di montaggio, da affinare poi con note scritte. Secondo la ricerca web, è stato lanciato su Product Hunt il 3 dicembre.",
+     "key_points": [
+      "Cosa fa: crea bozze di montaggio dal filmato grezzo.",
+      "Come si prova: dal sito, caricando il tuo filmato.",
+      "Costo: non indicato.",
+      "Posizione #9 su Product Hunt (punteggio 99), dato non verificato."
+     ],
+     "why": "Può piacere a chi crea video e a te per velocizzare il montaggio dei contenuti dei clienti.",
+     "badge": "da_verificare",
+     "badge_note": "Una sola fonte: ricerca web; i dati su Product Hunt non sono verificati.",
+     "importance": 3,
+     "short_hook": "Questa app trasforma il tuo video grezzo in un montaggio.",
+     "primary_url": "https://darkstud.io",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "Dark Studio",
+       "url": "https://darkstud.io",
+       "official": false,
+       "kind": "tool",
+       "item_id": "297a0b10cfa2",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-04-13",
+     "subsection": "connettori",
+     "subsection_label": "Connettori e MCP",
+     "title": "athletedata MCP: i dati fitness collegati a Claude e ChatGPT",
+     "summary": "athletedata è un connettore MCP che collega i dati di fitness e dei dispositivi indossabili a Claude e ChatGPT, per ottenere analisi sugli allenamenti.",
+     "key_points": [
+      "Cosa fa: analizza gli allenamenti dai dati dei wearable.",
+      "Come si prova: dalla pagina ufficiale, seguendo le istruzioni per collegarlo.",
+      "Costo: non indicato.",
+      "#5 su Product Hunt (punteggio 206), dato non verificato."
+     ],
+     "why": "Utile come idea di contenuto per chi segue sport e fitness, e come esempio di connettore MCP per un cliente del settore.",
+     "badge": "da_verificare",
+     "badge_note": "Una sola fonte: ricerca web; i dati su Product Hunt non sono verificati.",
+     "importance": 3,
+     "short_hook": "Collega il tuo smartwatch a Claude e fatti analizzare gli allenamenti.",
+     "primary_url": "https://www.athletedata.health/mcp",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "athletedata MCP",
+       "url": "https://www.athletedata.health/mcp",
+       "official": false,
+       "kind": "tool",
+       "item_id": "624ebe26bb00",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "collected": 27,
+  "stories": 13,
+  "discarded": 14,
+  "dropped_broken_links": [],
+  "source_errors": [
+   {
+    "source": "linkedin-creators",
+    "section": "creators",
+    "new": 0,
+    "baseline": false,
+    "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://api.apify.com/v2/acts/harvestapi~linkedin-profile-posts/run-sync-get-dataset-items?timeout=240'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+    "secs": 0.5
+   }
+  ],
+  "window_hours": 28,
+  "model": "sonnet",
+  "checks": {
+   "links_tested": 13,
+   "links_ok": 13,
+   "links_unverifiable": 0,
+   "repos_verified": 2,
+   "badges": {
+    "ufficiale": 7,
+    "da_verificare": 4,
+    "dal_repo": 2
+   },
+   "write_attempts": 1
+  },
+  "claude": {
+   "selezione": {
+    "secs": 6.4,
+    "turns": 2,
+    "input_tokens": 15206,
+    "cache_read_tokens": 0,
+    "output_tokens": 962,
+    "equivalent_api_usd": 0.07044
+   },
+   "scrittura": {
+    "secs": 30.4,
+    "turns": 2,
+    "input_tokens": 22493,
+    "cache_read_tokens": 0,
+    "output_tokens": 4617,
+    "equivalent_api_usd": 0.13613799999999998,
+    "attempts": 1
+   },
+   "scelte": {
+    "secs": 6.7,
+    "turns": 2,
+    "input_tokens": 15359,
+    "cache_read_tokens": 0,
+    "output_tokens": 760,
+    "equivalent_api_usd": 0.06903200000000001
+   }
+  }
+ }
+}
