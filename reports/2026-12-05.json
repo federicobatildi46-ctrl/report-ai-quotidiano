@@ -1,0 +1,445 @@
+{
+ "title": "Report automatico notizie e aggiornamenti AI",
+ "date": "2026-12-05",
+ "generated_at": "2026-12-05T04:30:28.948944+00:00",
+ "reading_minutes": 4,
+ "in_breve": [
+  "ElevenLabs lancia l'API image e video: una sola chiamata esegue intere pipeline creative (immagini, video, voce, musica, lip sync) costruite in Flows, da piano Pro in su.",
+  "OpenWorker di Andrew Ng, collega AI open source con app desktop (licenza MIT), è in tendenza su GitHub con circa 20,5k stelle verificate.",
+  "Claude Code v2.1.337 aggiunge /plugin install da indirizzo git e l'esecuzione in background delle skill, con molte correzioni."
+ ],
+ "picks": {
+  "linkedin": {
+   "item_id": "2026-12-05-01",
+   "score": 6,
+   "hook": "Un video di prodotto non dovrebbe costarti una giornata di montaggio. Il vero spreco è rifarlo da zero ogni volta che esce un nuovo articolo.",
+   "why": "Ufficiale, concreto: un template creativo riusabile via API riduce ore di lavoro ripetitivo per e-commerce e agenzie. Adatto al pilastro 'Sistemi AI che ho costruito'.",
+   "target": "titolari di e-commerce e agenzie con 10-20 persone che producono video a mano",
+   "pain": "Ogni nuovo prodotto o articolo richiede ore di montaggio ripetitivo tra clip, voce e musica, o costi di freelance a ogni giro.",
+   "angle": "Il problema è rifare lo stesso video a mano ogni volta. ElevenLabs ora permette di richiamare via API una pipeline completa con una sola chiamata. Un sistema su misura costruisce il template una volta e lo rilancia con nuovi input.",
+   "caveat": "",
+   "alternatives": [
+    {
+     "item_id": "2026-12-05-05",
+     "reason": "Video prodotto per e-commerce con Claude Code, ma fonte unica da verificare.",
+     "title": "10 video di vendita animati con Claude Code e HyperFrames"
+    },
+    {
+     "item_id": "2026-12-05-09",
+     "reason": "Agenti vocali con certificazioni dichiarate, ma ambito fintech troppo specifico.",
+     "title": "ElevenLabs: guida ai voice agent nel fintech lungo il ciclo cliente"
+    }
+   ],
+   "title": "ElevenLabs: l'API image e video esegue intere pipeline creative con una chiamata",
+   "badge": "ufficiale",
+   "section": "elevenlabs"
+  },
+  "short": {
+   "item_id": "2026-12-05-02",
+   "score": 8,
+   "hook": "Un collega AI gratis che lavora sui tuoi file, ed è open source.",
+   "why": "OpenWorker di Andrew Ng: gratis, licenza MIT, si prova subito scaricando l'app. Nome forte, utile a chi lavora e spinge a commentare per il link.",
+   "title": "OpenWorker di Andrew Ng: collega di lavoro AI open source per desktop",
+   "badge": "dal_repo",
+   "section": "virali"
+  }
+ },
+ "sections": [
+  {
+   "id": "claude",
+   "title": "Universo Claude",
+   "items": [
+    {
+     "id": "2026-12-05-03",
+     "subsection": "code",
+     "subsection_label": "Claude Code",
+     "title": "Claude Code v2.1.337: /plugin install da git, skill in background e molti fix",
+     "summary": "La release aggiunge l'installazione di plugin da un indirizzo git direttamente nel terminale. Le skill in esecuzione possono andare in background in Desktop, cloud e Remote Control. Include molte correzioni a sessioni, /diff e dettatura vocale.",
+     "key_points": [
+      "/plugin install accetta git@, https:// o owner/repo",
+      "\"Run in background\" per le skill; background: false lo disattiva",
+      "Corretta una regressione di 2.1.333 su --allowedTools e --tools",
+      "Aggiunto built_in ai dettagli MCP ricevuti dagli hook"
+     ],
+     "why": "Installare plugin da repo e lanciare skill in background semplifica le routine che userai con i clienti.",
+     "badge": "ufficiale",
+     "badge_note": "Note di rilascio ufficiali nel repo Claude Code di Anthropic.",
+     "importance": 2,
+     "primary_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+     "sources": [
+      {
+       "name": "Claude Code (release)",
+       "title": "v2.1.337",
+       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+       "official": true,
+       "kind": "release",
+       "item_id": "5652edbc90c4",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-05-04",
+     "subsection": "ecosistema",
+     "subsection_label": "Ecosistema a 360° — modelli, API, SDK, azienda",
+     "title": "Claude Platform: controlli sui file in beta per Enterprise",
+     "summary": "I File checks per gli Inference hooks sono in beta per le organizzazioni Claude Enterprise. Un server di sicurezza AI può consentire o negare alcuni file caricati dai membri su claude.ai prima che vengano salvati.",
+     "key_points": [],
+     "why": "Utile da sapere se un cliente grande chiede garanzie sui file caricati nei tool AI.",
+     "badge": "ufficiale",
+     "badge_note": "Release notes ufficiali di Claude Platform del 4 dicembre.",
+     "importance": 2,
+     "primary_url": "https://platform.claude.com/docs/en/release-notes/overview#december-4-2026",
+     "sources": [
+      {
+       "name": "Release notes Claude Platform",
+       "title": "Claude Platform — release notes — December 4, 2026",
+       "url": "https://platform.claude.com/docs/en/release-notes/overview#december-4-2026",
+       "official": true,
+       "kind": "changelog",
+       "item_id": "a74a1a741c9d",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-05-08",
+     "subsection": "ecosistema",
+     "subsection_label": "Ecosistema a 360° — modelli, API, SDK, azienda",
+     "title": "Skill claude-api aggiornata: audit degli harness, visione ed esempi SDK",
+     "summary": "Il repo anthropics/skills aggiorna la skill claude-api con guide per l'audit degli harness agentici e per le coordinate nelle immagini, più esempi SDK ampliati.",
+     "key_points": [],
+     "why": "Se costruisci agenti per clienti, la skill ufficiale è un riferimento aggiornato su tool e approvazioni.",
+     "badge": "ufficiale",
+     "badge_note": "Commit nel repo ufficiale anthropics/skills.",
+     "importance": 3,
+     "primary_url": "https://github.com/anthropics/skills/commit/c82f95bc9d46711013adb11f692bcd915f559ce0",
+     "sources": [
+      {
+       "name": "anthropics/skills",
+       "title": "Update claude-api skill: harness audit, vision, and SDK examples (#2335)",
+       "url": "https://github.com/anthropics/skills/commit/c82f95bc9d46711013adb11f692bcd915f559ce0",
+       "official": true,
+       "kind": "commit",
+       "item_id": "5e448ac64612",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "higgsfield",
+   "title": "Higgsfield",
+   "items": []
+  },
+  {
+   "id": "elevenlabs",
+   "title": "ElevenLabs",
+   "items": [
+    {
+     "id": "2026-12-05-01",
+     "subsection": "",
+     "subsection_label": "",
+     "title": "ElevenLabs: l'API image e video esegue intere pipeline creative con una chiamata",
+     "summary": "ElevenLabs permette di richiamare via API le pipeline costruite in ElevenCreative Flows. Una sola chiamata concatena immagine, video, voce, musica, effetti e lip sync e restituisce il video finito. Si costruisce il template una volta e lo si rilancia con nuovi input.",
+     "key_points": [
+      "Disponibile sui piani Pro e superiori",
+      "Webhook avvisano quando ogni risultato è pronto",
+      "Il nodo Voice Design mantiene la stessa voce a ogni esecuzione",
+      "Funziona anche via MCP da Claude, ChatGPT o Cursor con installazione OAuth"
+     ],
+     "why": "Puoi costruire per un cliente un template di video prodotto (clip, voce, musica) e riusarlo per ogni nuovo articolo, oppure farci un contenuto sul workflow.",
+     "badge": "ufficiale",
+     "badge_note": "Annuncio sul blog ufficiale ElevenLabs; funzioni dichiarate dall'azienda, non provate.",
+     "importance": 1,
+     "primary_url": "https://elevenlabs.io/blog/image-video-api",
+     "sources": [
+      {
+       "name": "Blog ElevenLabs",
+       "title": "Get more from the image and video API by running full content pipelines",
+       "url": "https://elevenlabs.io/blog/image-video-api",
+       "official": true,
+       "kind": "article",
+       "item_id": "cff372674c42",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-05-09",
+     "subsection": "",
+     "subsection_label": "",
+     "title": "ElevenLabs: guida ai voice agent nel fintech lungo il ciclo cliente",
+     "summary": "ElevenLabs descrive come gli agenti vocali gestiscono onboarding, assistenza, crescita e recupero crediti nel fintech. Sottolinea dati verificati e controlli di conformità.",
+     "key_points": [
+      "Pagamenti telefonici via DTMF con numeri carta oscurati nelle trascrizioni",
+      "Certificazioni dichiarate: SOC 2 Type 2, ISO 27001, PCI DSS v4.0.1",
+      "Guardrail, zero retention e residenza dati regionale configurabili"
+     ],
+     "why": "Spunto per proporre agenti vocali a clienti in ambito finanziario e per un contenuto sul tema.",
+     "badge": "ufficiale",
+     "badge_note": "Blog ufficiale ElevenLabs; contenuto promozionale, affermazioni dichiarate dall'azienda.",
+     "importance": 3,
+     "primary_url": "https://elevenlabs.io/blog/ai-in-fintech",
+     "sources": [
+      {
+       "name": "Blog ElevenLabs",
+       "title": "AI in fintech: How voice agents handle calls across the customer lifecycle",
+       "url": "https://elevenlabs.io/blog/ai-in-fintech",
+       "official": true,
+       "kind": "article",
+       "item_id": "f670e5086c45",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "creators",
+   "title": "Dai creator che seguo",
+   "items": [
+    {
+     "id": "2026-12-05-05",
+     "subsection": "Riccardo Belli Contarini",
+     "subsection_label": "Riccardo Belli Contarini",
+     "title": "10 video di vendita animati con Claude Code e HyperFrames",
+     "summary": "Riccardo Belli Contarini mostra come trasformare le foto di un prodotto in dieci reel animati con Claude Code e HyperFrames, uno per ogni domanda del cliente. Si corregge il primo e Claude replica lo stile sugli altri nove. Fonte unica, un creator.",
+     "key_points": [
+      "Un video per ogni domanda prima dell'acquisto",
+      "Flusso e prompt sono nella pagina collegata dal creator"
+     ],
+     "why": "È un flusso replicabile per fare video di prodotto per clienti e-commerce, e un'idea di contenuto per te.",
+     "badge": "da_verificare",
+     "badge_note": "Una sola fonte non ufficiale: uno Short del creator Riccardo Belli Contarini.",
+     "importance": 2,
+     "primary_url": "https://www.youtube.com/shorts/eH0VqQ0iNzA",
+     "sources": [
+      {
+       "name": "YouTube · Riccardo Belli Contarini",
+       "title": "10 video di vendita animati con Claude Code e HyperFrames #Shorts",
+       "url": "https://www.youtube.com/shorts/eH0VqQ0iNzA",
+       "official": false,
+       "kind": "short",
+       "item_id": "0e0793e38b33",
+       "meta": {
+        "creator": "Riccardo Belli Contarini",
+        "duration": null
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github",
+   "title": "GitHub: repo e skill per la mia agenzia",
+   "items": [
+    {
+     "id": "2026-12-05-10",
+     "subsection": "video",
+     "subsection_label": "Video editing e caroselli",
+     "title": "splat-walkthrough: skill per Claude Code che trasforma splat 3D in video",
+     "summary": "Skill gratuita che trasforma una scansione Gaussian splat in un video che sembra girato con lo smartphone, con rendering via Remotion, HyperFrames o PlayCanvas.",
+     "key_points": [
+      "Richiede un file .ply e un computer con buona scheda grafica",
+      "Licenza Apache-2.0, 36 stelle, repo creato il 3/12",
+      "Testata su Windows con NVIDIA e su laptop Apple Silicon 16 GB"
+     ],
+     "why": "Idea di nicchia per video immobiliari o turistici per clienti, e contenuto curioso da mostrare.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle e licenza verificate su GitHub; le funzioni sono dichiarate dall'autore, non provate.",
+     "importance": 3,
+     "primary_url": "https://github.com/michaelrubloff/splat-walkthrough",
+     "sources": [
+      {
+       "name": "GitHub",
+       "title": "michaelrubloff/splat-walkthrough",
+       "url": "https://github.com/michaelrubloff/splat-walkthrough",
+       "official": false,
+       "kind": "repo",
+       "item_id": "86d44fd875db",
+       "meta": {
+        "stars": 36,
+        "stars_verified": true,
+        "license": "Apache-2.0"
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "virali",
+   "title": "Da provare: repo, skill e tool virali (idee per gli Shorts)",
+   "items": [
+    {
+     "id": "2026-12-05-02",
+     "subsection": "repo",
+     "subsection_label": "Repo GitHub",
+     "title": "OpenWorker di Andrew Ng: collega di lavoro AI open source per desktop",
+     "summary": "OpenWorker è un'app desktop open source per ricerca, scrittura, revisione e automazioni sui tuoi file. Funziona con modelli cloud o locali via Ollama ed è in beta aperta. Ha anche un Harness SDK per costruire app agentiche.",
+     "key_points": [
+      "Cosa fa: ricerca, scrittura, revisione codice e automazioni sui tuoi file",
+      "Come si prova: scarica l'app da openworker.com, in Impostazioni → Models & Keys aggiungi una chiave o Ollama",
+      "Costo: gratis, licenza MIT; serve una chiave modello o Ollama locale",
+      "Windows non ancora firmato: SmartScreen avvisa"
+     ],
+     "why": "Piacerà a chi vuole un assistente AI sui propri file; puoi mostrarlo in uno Short e valutarlo per automazioni di clienti professionisti.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle (20.488) e licenza MIT verificate su GitHub; le funzioni sono dichiarate dagli autori, non ancora provate.",
+     "importance": 1,
+     "short_hook": "Il collega AI gratuito di Andrew Ng lavora sui tuoi file.",
+     "primary_url": "https://github.com/andrewyng/openworker",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "OpenWorker (Andrew Ng)",
+       "url": "https://github.com/andrewyng/openworker",
+       "official": false,
+       "kind": "repo",
+       "item_id": "65ce77bf15fb",
+       "meta": {
+        "stars": 20488,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-05-06",
+     "subsection": "skill",
+     "subsection_label": "Skill e plugin per Claude",
+     "title": "mattpocock/skills: skill per agenti pensate per ingegneria reale",
+     "summary": "Raccolta di skill piccole, adattabili e componibili che Matt Pocock usa ogni giorno, compatibili con qualsiasi modello. Si installa in pochi comandi su Claude Code, Codex, Copilot, Gemini CLI e altri agenti.",
+     "key_points": [
+      "Cosa fa: skill per agenti, alternativa a framework come GSD, BMAD, Spec-Kit",
+      "Come si prova: claude plugin install mattpocock-skills@claude-plugins-official",
+      "Poi esegui /setup-matt-pocock-skills una volta per repo",
+      "Costo: gratis, licenza MIT"
+     ],
+     "why": "Puoi installarle in Claude Code per migliorare il tuo flusso e proporle come base per le automazioni dei clienti.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle (339.687) e licenza MIT verificate su GitHub; l'utilità delle skill è dichiarata dall'autore, non provata.",
+     "importance": 2,
+     "short_hook": "Le skill che un ingegnere usa ogni giorno con Claude Code. Gratis.",
+     "primary_url": "https://github.com/mattpocock/skills",
+     "sources": [
+      {
+       "name": "GitHub Trending",
+       "title": "mattpocock/skills",
+       "url": "https://github.com/mattpocock/skills",
+       "official": false,
+       "kind": "repo",
+       "item_id": "6ef6a81d18c4",
+       "meta": {
+        "stars": 339687,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-05-07",
+     "subsection": "connettori",
+     "subsection_label": "Connettori e MCP",
+     "title": "Pictory 3: crea video dalla chat di Claude o ChatGPT via MCP",
+     "summary": "Pictory 3 si collega come connettore MCP a Claude o ChatGPT e crea video con grafiche animate. Puoi modificare le singole scene e fare il render finale senza lasciare la conversazione.",
+     "key_points": [
+      "Cosa fa: video con grafiche animate dalla chat",
+      "Come si prova: registrati su pictory.ai e aggiungi https://mcp.pictory.ai/mcp come connettore",
+      "Costo: freemium, prova gratuita senza carta",
+      "Su Product Hunt il 4/12: #4 del giorno, 215 voti (dalla ricerca web)"
+     ],
+     "why": "Piacerà a chi vuole fare video senza montaggio; puoi usarlo per prototipi di contenuti per clienti.",
+     "badge": "da_verificare",
+     "badge_note": "Una sola fonte non ufficiale (ricerca web); dati di popolarità non verificati.",
+     "importance": 2,
+     "short_hook": "Crea video animati direttamente dalla chat di Claude.",
+     "primary_url": "https://pictory.ai",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "Pictory 3 (connettore MCP per Claude e ChatGPT)",
+       "url": "https://pictory.ai",
+       "official": false,
+       "kind": "tool",
+       "item_id": "7744e71557a0",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "collected": 39,
+  "stories": 10,
+  "discarded": 28,
+  "dropped_broken_links": [],
+  "source_errors": [
+   {
+    "source": "linkedin-creators",
+    "section": "creators",
+    "new": 0,
+    "baseline": false,
+    "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://api.apify.com/v2/acts/harvestapi~linkedin-profile-posts/run-sync-get-dataset-items?timeout=240'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+    "secs": 0.6
+   }
+  ],
+  "window_hours": 26,
+  "model": "sonnet",
+  "checks": {
+   "links_tested": 10,
+   "links_ok": 10,
+   "links_unverifiable": 0,
+   "repos_verified": 3,
+   "badges": {
+    "ufficiale": 5,
+    "da_verificare": 2,
+    "dal_repo": 3
+   },
+   "write_attempts": 1
+  },
+  "claude": {
+   "selezione": {
+    "secs": 5.8,
+    "turns": 2,
+    "input_tokens": 16501,
+    "cache_read_tokens": 0,
+    "output_tokens": 764,
+    "equivalent_api_usd": 0.07364
+   },
+   "scrittura": {
+    "secs": 23.7,
+    "turns": 2,
+    "input_tokens": 19046,
+    "cache_read_tokens": 0,
+    "output_tokens": 3722,
+    "equivalent_api_usd": 0.1134,
+    "attempts": 1
+   },
+   "scelte": {
+    "secs": 5.8,
+    "turns": 2,
+    "input_tokens": 14399,
+    "cache_read_tokens": 0,
+    "output_tokens": 671,
+    "equivalent_api_usd": 0.064302
+   }
+  }
+ }
+}
