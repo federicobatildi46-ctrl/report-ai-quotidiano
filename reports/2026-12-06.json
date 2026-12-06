@@ -1,0 +1,382 @@
+{
+ "title": "Report automatico notizie e aggiornamenti AI",
+ "date": "2026-12-06",
+ "generated_at": "2026-12-06T04:03:03.767438+00:00",
+ "reading_minutes": 4,
+ "in_breve": [
+  "Anthropic e OpenAI hanno trovato debolezze matematiche in parte della crittografia di internet e anticipano al primo semestre 2027 la migrazione ai sistemi post-quantum.",
+  "Higgsfield lancia Arena, una classifica pubblica dei modelli video basata su confronti alla cieca, e annuncia un hackathon video da 500.000 dollari.",
+  "Il repo awesome-design-md raccoglie file DESIGN.md di brand famosi da dare agli agenti di coding; Figma pubblica la guida al suo server MCP."
+ ],
+ "picks": {
+  "short": {
+   "item_id": "2026-12-06-03",
+   "score": 7,
+   "hook": "134 design di brand famosi, gratis: copiali e l'AI ti fa il sito identico.",
+   "why": "Repo gratuito MIT con 134.982 stelle: risultato visivo immediato, si prova subito con un agente di coding e invita a chiedere il link nei commenti.",
+   "title": "awesome-design-md: 134 file DESIGN.md di brand famosi per guidare gli agenti di coding",
+   "badge": "dal_repo",
+   "section": "github"
+  }
+ },
+ "sections": [
+  {
+   "id": "claude",
+   "title": "Universo Claude",
+   "items": [
+    {
+     "id": "2026-12-06-07",
+     "subsection": "ecosistema",
+     "subsection_label": "Ecosistema a 360° — modelli, API, SDK, azienda",
+     "title": "Anthropic e OpenAI: trovate debolezze in parte della crittografia di internet",
+     "summary": "Anthropic e OpenAI, testando modelli non rilasciati, hanno trovato separatamente debolezze matematiche in parte della crittografia che protegge internet. Non toccano gli standard post-quantum NIST e non sono una minaccia immediata. Entrambe anticipano la migrazione dei propri sistemi.",
+     "key_points": [
+      "Migrazione dei propri sistemi anticipata al primo semestre 2027.",
+      "Sistemi critici completati prima.",
+      "Metodi e tempi esatti della scoperta non vengono pubblicati.",
+      "Più protezioni sui modelli commerciali e interni contro nuovi attacchi."
+     ],
+     "why": "Ti dà un contesto sulla sicurezza dei modelli e sulla migrazione post-quantum, utile quando parli di AI e rischi ai clienti.",
+     "badge": "ufficiale",
+     "badge_note": "Dichiarazione congiunta sul sito Anthropic, ripresa da Simon Willison.",
+     "importance": 3,
+     "primary_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+     "sources": [
+      {
+       "name": "Anthropic",
+       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+       "official": true,
+       "kind": "article",
+       "item_id": "e60e38ec0b08",
+       "meta": {},
+       "link": "ok"
+      },
+      {
+       "name": "Simon Willison",
+       "title": "Quoting Joint statement from OpenAI and Anthropic",
+       "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+       "official": false,
+       "kind": "article",
+       "item_id": "eae8be890443",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "higgsfield",
+   "title": "Higgsfield",
+   "items": [
+    {
+     "id": "2026-12-06-01",
+     "subsection": "",
+     "subsection_label": "",
+     "title": "Higgsfield Arena: classifica pubblica dei modelli video con confronti alla cieca",
+     "summary": "Higgsfield ha lanciato Arena, una classifica pubblica dei modelli video. Un panel interno di professionisti creativi confronta due video generati dallo stesso prompt, senza vedere il nome del modello. Utile per scegliere il modello in base a criteri concreti.",
+     "key_points": [
+      "Punteggio complessivo con modello Bradley-Terry, più win rate per criterio.",
+      "Criteri come Camera Work, Acting, Lighting & Look.",
+      "In arrivo classifiche per Image, LLM e Audio.",
+      "Metodologia spiegata in una pagina dedicata."
+     ],
+     "why": "Ti aiuta a scegliere il modello video giusto per i video di un cliente e puoi farci un contenuto di confronto.",
+     "badge": "ufficiale",
+     "badge_note": "Annuncio nel changelog ufficiale di Higgsfield; la classifica è prodotta da un panel interno dell'azienda.",
+     "importance": 2,
+     "primary_url": "https://higgsfield.ai/creator-hub/changelog#higgsfield-arena-title",
+     "sources": [
+      {
+       "name": "Higgsfield What's new",
+       "title": "Higgsfield Arena",
+       "url": "https://higgsfield.ai/creator-hub/changelog#higgsfield-arena-title",
+       "official": true,
+       "kind": "changelog",
+       "item_id": "b961bd312351",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-06-05",
+     "subsection": "",
+     "subsection_label": "",
+     "title": "Higgsfield Runtime Contest: hackathon video di 48 ore con 500.000 dollari di premi",
+     "summary": "Higgsfield ha annunciato un hackathon di video AI di 48 ore con 500.000 dollari di premi. Date e regole ufficiali arriveranno più avanti. Il tema si scopre all'apertura e i vincitori sono scelti dal team creativo, non dai like.",
+     "key_points": [
+      "5 vincitori da 50.000 dollari e 50 premi da 5.000 dollari.",
+      "Video da 45 a 90 secondi, orizzontale o quadrato, in Cinema Studio.",
+      "Musica, voci e dialoghi devono essere generati con AI.",
+      "Partecipazione solo singola, fino a 200 video, ognuno con post pubblico su X."
+     ],
+     "why": "Puoi valutare di partecipare per metterti in mostra come creator e raccontare l'esperienza nei tuoi contenuti.",
+     "badge": "ufficiale",
+     "badge_note": "Annuncio nel changelog ufficiale di Higgsfield; date e regole ancora da pubblicare.",
+     "importance": 3,
+     "primary_url": "https://higgsfield.ai/creator-hub/changelog#runtime-contest-title",
+     "sources": [
+      {
+       "name": "Higgsfield What's new",
+       "title": "Runtime Contest",
+       "url": "https://higgsfield.ai/creator-hub/changelog#runtime-contest-title",
+       "official": true,
+       "kind": "changelog",
+       "item_id": "157dc1ec5ddc",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "elevenlabs",
+   "title": "ElevenLabs",
+   "items": []
+  },
+  {
+   "id": "creators",
+   "title": "Dai creator che seguo",
+   "items": [
+    {
+     "id": "2026-12-06-02",
+     "subsection": "Nick Saraev",
+     "subsection_label": "Nick Saraev",
+     "title": "Nick Saraev: corso di un'ora sul montaggio video con l'AI e come monetizzarlo",
+     "summary": "Nick Saraev ha pubblicato un corso di 56 minuti sul montaggio video con l'AI. Copre le quattro classi di modifiche AI, il processo passo passo, l'automazione completa e come guadagnarci. Sono dichiarazioni del creator, non verificate.",
+     "key_points": [
+      "Capitoli: ricreare uno stile dal vivo, iterazione e gusto, automazione completa.",
+      "Confronta dove eseguirlo: neocloud, dedicato o locale.",
+      "Ultima parte dedicata a come fare soldi con il montaggio e alla pubblicazione."
+     ],
+     "why": "Il montaggio automatizzato è un servizio che puoi offrire ai clienti dell'agenzia e il corso mostra anche come venderlo.",
+     "badge": "da_verificare",
+     "badge_note": "Una sola fonte non ufficiale (video del creator Nick Saraev); contenuto non verificato.",
+     "importance": 2,
+     "primary_url": "https://www.youtube.com/watch?v=5C_l4yBFeq8",
+     "sources": [
+      {
+       "name": "YouTube · Nick Saraev",
+       "title": "AI Video Editing 1 Hour Course (+ how to make money with it)",
+       "url": "https://www.youtube.com/watch?v=5C_l4yBFeq8",
+       "official": false,
+       "kind": "video",
+       "item_id": "ab0ea8e5c2cc",
+       "meta": {
+        "creator": "Nick Saraev",
+        "duration": null
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-06-06",
+     "subsection": "Riccardo Belli Contarini",
+     "subsection_label": "Riccardo Belli Contarini",
+     "title": "SignuDoc: firma elettronica open source alternativa a DocuSign",
+     "summary": "Riccardo Belli Contarini presenta SignuDoc, un tool open source per far firmare i contratti con una firma elettronica semplice. Si installa sul proprio account Vercel o lo si fa installare a Claude.",
+     "key_points": [],
+     "why": "Può diventare una soluzione economica per i contratti dei clienti e uno spunto per un contenuto.",
+     "badge": "da_verificare",
+     "badge_note": "Una sola fonte non ufficiale (short del creator); il tool non è stato provato.",
+     "importance": 3,
+     "primary_url": "https://www.youtube.com/shorts/NeRHc2ji3vQ",
+     "sources": [
+      {
+       "name": "YouTube · Riccardo Belli Contarini",
+       "title": "SignuDoc: la firma elettronica open source al posto di DocuSign #Shorts",
+       "url": "https://www.youtube.com/shorts/NeRHc2ji3vQ",
+       "official": false,
+       "kind": "short",
+       "item_id": "cba5b4aff3bc",
+       "meta": {
+        "creator": "Riccardo Belli Contarini",
+        "duration": null
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github",
+   "title": "GitHub: repo e skill per la mia agenzia",
+   "items": [
+    {
+     "id": "2026-12-06-03",
+     "subsection": "design_web",
+     "subsection_label": "Design per siti e social",
+     "title": "awesome-design-md: 134 file DESIGN.md di brand famosi per guidare gli agenti di coding",
+     "summary": "VoltAgent/awesome-design-md raccoglie file DESIGN.md, documenti in testo semplice che descrivono lo stile di un sito. Li copi nel progetto e l'agente di coding genera interfacce coerenti con quel design system.",
+     "key_points": [
+      "134.982 stelle, licenza MIT, creato il 2026-03-31, aggiornato il 2026-12-02 (dati GitHub).",
+      "Oltre 1.600 stelle in un giorno secondo GitHub Trending.",
+      "Il README indica 134 file; si può richiedere un DESIGN.md per un sito specifico.",
+      "Include design di brand come Anthropic e Character.AI."
+     ],
+     "why": "Puoi usarlo con Claude Code per creare siti per i clienti che seguono uno stile preciso, e farci un contenuto.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle e licenza verificate su GitHub; le funzioni sono dichiarate dagli autori, non ancora provate.",
+     "importance": 2,
+     "primary_url": "https://github.com/VoltAgent/awesome-design-md",
+     "sources": [
+      {
+       "name": "GitHub Trending",
+       "title": "VoltAgent/awesome-design-md",
+       "url": "https://github.com/VoltAgent/awesome-design-md",
+       "official": false,
+       "kind": "repo",
+       "item_id": "56714af135df",
+       "meta": {
+        "stars": 134982,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-06-04",
+     "subsection": "claude",
+     "subsection_label": "Skill e tool per Claude",
+     "title": "Figma pubblica la guida al suo server MCP per agenti di coding",
+     "summary": "Figma ha pubblicato una guida al suo server MCP, che porta nel flusso di lavoro dell'agente il contesto dei file di design. Le skill sono in beta, con limiti d'uso che dipendono dal piano.",
+     "key_points": [
+      "Scrittura sul canvas solo con server remoto; gratis in beta, poi a consumo.",
+      "Genera codice da frame selezionati e usa Code Connect.",
+      "Piano Starter o seat View/Collab: massimo 6 chiamate al mese.",
+      "Seat Dev o Full: limiti al minuto come la REST API Tier 1."
+     ],
+     "why": "Collegare Figma a Claude Code ti permette di trasformare i design dei clienti in pagine web più in fretta.",
+     "badge": "ufficiale",
+     "badge_note": "Repo ufficiale di Figma; stelle e date verificate su GitHub, funzioni dichiarate nella guida.",
+     "importance": 2,
+     "primary_url": "https://github.com/figma/mcp-server-guide",
+     "sources": [
+      {
+       "name": "github.com (via GitHub Trending)",
+       "title": "figma/mcp-server-guide",
+       "url": "https://github.com/figma/mcp-server-guide",
+       "official": true,
+       "kind": "repo",
+       "item_id": "5d69807de231",
+       "meta": {
+        "stars": 2424,
+        "stars_verified": true,
+        "license": ""
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-06-08",
+     "subsection": "curatori",
+     "subsection_label": "Dai curatori (Hacker News, Simon Willison)",
+     "title": "Datasette Agent: assistente AI per analizzare dati SQLite, più datasette-llm 0.2a0",
+     "summary": "Simon Willison ha mostrato in un video Datasette Agent, un assistente AI per analizzare ed esplorare database SQLite, integrato con Datasette Charts. Ha anche rilasciato datasette-llm 0.2a0, che aggiunge il comando datasette llm.",
+     "key_points": [
+      "Provabile sull'istanza agent.datasette.io con login GitHub.",
+      "L'agente può aggiungere annotazioni ai grafici.",
+      "Con datasette llm si impostano le chiavi API senza LLM nel PATH."
+     ],
+     "why": "Un esempio concreto di agente che analizza dati, replicabile come servizio di reportistica per un cliente.",
+     "badge": "da_verificare",
+     "badge_note": "Fonti dello stesso autore (Simon Willison), non ufficiali; funzioni non provate.",
+     "importance": 3,
+     "primary_url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+     "sources": [
+      {
+       "name": "Simon Willison",
+       "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+       "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+       "official": false,
+       "kind": "article",
+       "item_id": "3472e9852ecd",
+       "meta": {},
+       "link": "ok"
+      },
+      {
+       "name": "Simon Willison",
+       "title": "datasette-llm 0.2a0",
+       "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+       "official": false,
+       "kind": "article",
+       "item_id": "78c9d60c21dd",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "virali",
+   "title": "Da provare: repo, skill e tool virali (idee per gli Shorts)",
+   "items": []
+  }
+ ],
+ "stats": {
+  "collected": 26,
+  "stories": 8,
+  "discarded": 16,
+  "dropped_broken_links": [],
+  "source_errors": [
+   {
+    "source": "linkedin-creators",
+    "section": "creators",
+    "new": 0,
+    "baseline": false,
+    "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://api.apify.com/v2/acts/harvestapi~linkedin-profile-posts/run-sync-get-dataset-items?timeout=240'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+    "secs": 0.7
+   }
+  ],
+  "window_hours": 26,
+  "model": "sonnet",
+  "checks": {
+   "links_tested": 10,
+   "links_ok": 10,
+   "links_unverifiable": 0,
+   "repos_verified": 2,
+   "badges": {
+    "ufficiale": 4,
+    "da_verificare": 3,
+    "dal_repo": 1
+   },
+   "write_attempts": 1
+  },
+  "claude": {
+   "selezione": {
+    "secs": 5.4,
+    "turns": 2,
+    "input_tokens": 15352,
+    "cache_read_tokens": 0,
+    "output_tokens": 657,
+    "equivalent_api_usd": 0.067974
+   },
+   "scrittura": {
+    "secs": 20.6,
+    "turns": 2,
+    "input_tokens": 15922,
+    "cache_read_tokens": 0,
+    "output_tokens": 3111,
+    "equivalent_api_usd": 0.094794,
+    "attempts": 1
+   },
+   "scelte": {
+    "secs": 7.2,
+    "turns": 2,
+    "input_tokens": 13999,
+    "cache_read_tokens": 0,
+    "output_tokens": 768,
+    "equivalent_api_usd": 0.063672
+   }
+  }
+ }
+}
