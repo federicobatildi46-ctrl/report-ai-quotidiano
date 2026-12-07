@@ -25,5 +25,20 @@
   "post_urn": "urn:li:ugcPost:7528438052252401664",
   "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7528438052252401664/",
   "published_at": "2026-11-17T12:45:03+00:00"
+ },
+ {
+  "id": "041dc407",
+  "item_id": "2026-12-06-07",
+  "title": "Anthropic e OpenAI: trovate debolezze in parte della crittografia di internet",
+  "text": "Anthropic e OpenAI anticipano la migrazione della loro crittografia al primo semestre 2027. Il rischio del tuo studio sta negli account di chi non lavora più con te 🙃\n\nIo lo sto provando con Claude Code: propone l'AI, firmo io. Ti racconto cosa è successo, poi ti dico cosa farei domani.\n\n🔎 I fatti, senza hype\n\nMentre testavano modelli non ancora rilasciati, i ricercatori delle due aziende hanno trovato, separatamente, debolezze nella matematica che sta sotto parte della crittografia di internet.\n\n→ Esistono da sempre: l'AI le ha trovate\n→ Gli standard post-quantum del NIST non sono toccati\n→ Per il pubblico non c'è una minaccia immediata\n\nLe due aziende anticipano la migrazione dei propri sistemi: da \"tra diversi anni\" al primo semestre 2027, con i sistemi critici prima. Metodi e tempi della scoperta non li pubblicano, e stringono le protezioni sui modelli per evitare che aiutino a creare nuovi attacchi.\n\nChi costruisce i modelli più potenti si mette in sicurezza ora, con calma e in anticipo.\n\nLa crittografia lasciala ai big. Tu sistema le cose banali che nessuno ha tempo di guardare ⚠️\n\n👇 Se hai uno studio con 10-20 persone, o se lavori da solo e fai tutto tu:\n\n→ Il 40% delle aziende sotto i 5 dipendenti ha subito un attacco informatico (Panda Security)\n→ Il 55% non fa nessuna formazione sulla sicurezza (stessa fonte)\n→ Nelle PMI fino a 15 ore a settimana se ne vanno in lavoro manuale e inefficienze (stima riportata da BusinessOnline)\n\nCon un sistema su misura (inventario di account e strumenti, promemoria su password e accessi, controlli periodici che girano da soli) stimo 2-3 ore a settimana restituite e molti meno accessi dimenticati aperti.\n\nSono stime indicative: solo un'analisi professionale del tuo caso toglie ogni dubbio.\n\nHuman in the loop, sempre. Non è perfetto e non sostituisce un consulente di sicurezza.\n\nLa prima cosa che testerò è un controllo mensile che mi dice chi ha ancora accesso a cosa.\n\nDomani mattina fai una cosa sola: apri l'elenco degli strumenti che usa il tuo studio e conta quanti account sono ancora attivi per persone che non lavorano più con te.\n\nQuanti ne hai contati? Scrivimi il numero nei commenti 👇\n\n#IntelligenzaArtificiale #Cybersecurity #Anthropic #OpenAI #PMI #ClaudeCode",
+  "image": null,
+  "carousel": true,
+  "document_title": "2027 — la migrazione anticipata",
+  "publish_at": "2026-12-07T13:40+00:00",
+  "status": "pubblicato",
+  "created": "2026-12-07T13:40:04+00:00",
+  "post_urn": "urn:li:ugcPost:7535699652990492674",
+  "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7535699652990492674/",
+  "published_at": "2026-12-07T13:40:04+00:00"
  }
 ]
