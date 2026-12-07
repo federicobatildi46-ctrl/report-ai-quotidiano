@@ -15,6 +15,7 @@ import yaml
 
 from digest import CONFIG_DIR, OUTPUTS_DIR, PROMPTS_DIR, REPORTS_DIR
 from digest.claude import run_claude
+from digest.humanize import humanize_markdown_post
 from digest.playbook import playbook_block
 from digest.collectors.github import github_token
 from digest.collectors.youtube import _transcript
@@ -179,6 +180,9 @@ def generate(date: str, item_id: str, kind: str) -> Path:
     tools = ["WebSearch", "WebFetch"] if kind == "post" else None
     out, stats = run_claude(prompt, SCHEMA, system=SYSTEM, model=gen_cfg.get("model", "sonnet"),
                             timeout=900, tools=tools)
+    if kind == "post":
+        # seconda mano: la skill Humanizer toglie i tic da AI dalla bozza nella voce di Federico
+        out["markdown"] = humanize_markdown_post(out["markdown"], gen_cfg.get("model", "sonnet"))
 
     fonti = "\n".join(f"- [{s['name']}]({s['url']})" for s in item["sources"])
     meta = {"tipo": KINDS[kind]["label"], "notizia": item["title"], "report": date,

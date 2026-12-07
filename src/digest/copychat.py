@@ -15,6 +15,7 @@ from digest import PROMPTS_DIR
 from digest import generate as gen
 from digest import playbook
 from digest.claude import run_claude
+from digest.humanize import humanize_post
 
 HISTORY_TURNS = 6
 MAX_REQUEST = 2000
@@ -83,6 +84,8 @@ def ask(item_id: str, request: str) -> dict:
     out, stats = run_claude(prompt, SCHEMA, system=SYSTEM, model=model, timeout=400)
 
     post = (out.get("post") or "").strip()
+    if post and post != base.strip():
+        post, _ = humanize_post(post, model)   # skill Humanizer sulla nuova versione
     if post and post == base.strip():
         post = ""   # nessuna modifica reale: niente pulsante "usa questa versione"
     now = datetime.now(UTC).isoformat(timespec="seconds")

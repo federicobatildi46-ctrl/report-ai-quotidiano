@@ -14,6 +14,7 @@ from datetime import UTC, datetime
 
 from digest import CONFIG_DIR, PROMPTS_DIR
 from digest.claude import run_claude
+from digest.humanize import humanize_post
 
 PLAYBOOK_PATH = CONFIG_DIR / "playbook_dati.md"
 NO_PLAYBOOK = "(Playbook dei dati non disponibile: segui solo la guida della voce.)"
@@ -56,6 +57,8 @@ def optimize(post_text: str, voice: str, audience: str, model: str) -> tuple[dic
               .replace("{{AUDIENCE}}", audience)
               .replace("{{POST}}", post_text.strip()))
     out, stats = run_claude(prompt, SCHEMA, system=SYSTEM, model=model, timeout=600)
+    if out.get("versione_ottimizzata"):
+        out["versione_ottimizzata"], _ = humanize_post(out["versione_ottimizzata"], model)
     out["creato"] = datetime.now(UTC).isoformat(timespec="seconds")
     out["playbook_del"] = playbook_date()
     return out, stats
