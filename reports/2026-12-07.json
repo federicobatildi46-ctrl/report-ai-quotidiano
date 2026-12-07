@@ -1,0 +1,396 @@
+{
+ "title": "Report automatico notizie e aggiornamenti AI",
+ "date": "2026-12-07",
+ "generated_at": "2026-12-07T04:22:14.171000+00:00",
+ "reading_minutes": 4,
+ "in_breve": [
+  "ElevenLabs lancia Audio Effects in ElevenCreative: filtri, rumore, spazio, distanza e panning per dare realismo alle voci senza software di editing.",
+  "Flows di ElevenLabs integra l'editor video Studio, il Voice Design e un Flows Agent che monta il video al posto tuo.",
+  "Su GitHub Trending sale icm-architect, una skill che trasforma processi e cartelle in workspace per agenti; SoduWork è lo strumento open source da provare."
+ ],
+ "picks": {
+  "linkedin": {
+   "item_id": "2026-12-07-04",
+   "score": 6,
+   "hook": "Non ti serve un collaboratore in più per i follow-up. Ti serve qualcuno che legga mail e WhatsApp al posto tuo, ogni giorno.",
+   "why": "Tocca un dolore concreto di studi e professionisti: follow-up e messaggi a mano. Si aggancia al pilastro sistemi AI, ma la fonte è un solo creator.",
+   "target": "titolari di piccole attività e freelance che gestiscono clienti tra mail e WhatsApp",
+   "pain": "Ore perse a leggere mail e chat e a ricordarsi i follow-up, con clienti che si perdono per strada.",
+   "angle": "Chi gestisce clienti perde ore tra mail, chat e follow-up. Un creator racconta di un CRM che legge mail e WhatsApp e prepara i follow-up. Un sistema su misura può provare a fare lo stesso per uno studio.",
+   "caveat": "Testimonianza di un solo creator, non verificata: non presentarla come risultato certo. Evita numeri di risparmio non sostenuti e racconta il sistema come esempio o come tua prova.",
+   "alternatives": [
+    {
+     "item_id": "2026-12-07-01",
+     "reason": "Fonte ufficiale; utile per agenti vocali dei clienti, ma meno legata al dolore quotidiano.",
+     "title": "ElevenLabs lancia Audio Effects in ElevenCreative per dare realismo alle voci"
+    },
+    {
+     "item_id": "2026-12-07-06",
+     "reason": "Metodo cartelle e processi per agenti, ma ancora non provato e più tecnico.",
+     "title": "icm-architect: skill che trasforma processi e cartelle in workspace per agenti"
+    }
+   ],
+   "title": "Coco: quattro sistemi con Claude Code per automatizzare il lavoro da creator",
+   "badge": "da_verificare",
+   "section": "creators"
+  },
+  "short": {
+   "item_id": "2026-12-07-03",
+   "score": 7,
+   "hook": "Sei skill gratis per creare cartoni 3D direttamente da Claude Code.",
+   "why": "Effetto visivo immediato, gratis e provabile subito; ideale per commenti con il link. Fonte unica da verificare prima di promettere i risultati.",
+   "title": "Sei skill gratuite di Claude Code per creare animazioni e grafici",
+   "badge": "da_verificare",
+   "section": "creators"
+  }
+ },
+ "sections": [
+  {
+   "id": "claude",
+   "title": "Universo Claude",
+   "items": [
+    {
+     "id": "2026-12-07-07",
+     "subsection": "code",
+     "subsection_label": "Claude Code",
+     "title": "Claude Code prepara bozze di feedback per Anthropic usando i tuoi token",
+     "summary": "Un utente su X segnala che Claude Code, di default, consuma token dell'utente per preparare bozze di feedback per Anthropic, senza che gli venga chiesto. È un'osservazione di una sola persona, rilanciata su Hacker News.",
+     "key_points": [
+      "Il post su X è del 6/12/2026.",
+      "Su Hacker News ha 230 punti."
+     ],
+     "why": "Se usi Claude Code ogni giorno, conviene controllare le impostazioni e il consumo di token.",
+     "badge": "da_verificare",
+     "badge_note": "Una sola fonte non ufficiale (post su X); nessuna conferma da Anthropic.",
+     "importance": 3,
+     "primary_url": "https://twitter.com/game00dev/status/2129709935953076495",
+     "sources": [
+      {
+       "name": "Hacker News",
+       "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+       "url": "https://twitter.com/game00dev/status/2129709935953076495",
+       "official": false,
+       "kind": "article",
+       "item_id": "f71faae8561b",
+       "meta": {
+        "points": 230,
+        "comments": "https://news.ycombinator.com/item?id=50788769"
+       },
+       "link": "non_verificabile"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "higgsfield",
+   "title": "Higgsfield",
+   "items": []
+  },
+  {
+   "id": "elevenlabs",
+   "title": "ElevenLabs",
+   "items": [
+    {
+     "id": "2026-12-07-01",
+     "subsection": "",
+     "subsection_label": "",
+     "title": "ElevenLabs lancia Audio Effects in ElevenCreative per dare realismo alle voci",
+     "summary": "ElevenCreative integra gli Audio Effects: scegli filtro, rumore di fondo, ambiente e distanza e li applichi alla voce durante la generazione, senza editor audio esterni. Funziona in Text to Speech, Agents, Flows e API.",
+     "key_points": [
+      "Cinque controlli: Filter, Noise, Space, Distance e Panning (quest'ultimo solo via API).",
+      "Gli effetti si possono combinare in un'unica generazione, ad esempio filtro telefono più traffico.",
+      "Disponibile in Text to Speech, Agents, Flows e API.",
+      "Per gli agenti conversazionali gli effetti girano in tempo reale senza rallentare la conversazione."
+     ],
+     "why": "Puoi dare un suono realistico a voci per video, spot o agenti vocali di un cliente senza saper mixare, e farne un contenuto dimostrativo.",
+     "badge": "ufficiale",
+     "badge_note": "Annuncio sul blog ufficiale ElevenLabs; le funzioni sono descritte dall'azienda, non ancora provate.",
+     "importance": 2,
+     "primary_url": "https://elevenlabs.io/blog/introducing-audio-effects",
+     "sources": [
+      {
+       "name": "Blog ElevenLabs",
+       "title": "Introducing Audio Effects in ElevenCreative",
+       "url": "https://elevenlabs.io/blog/introducing-audio-effects",
+       "official": true,
+       "kind": "article",
+       "item_id": "782365844844",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-07-02",
+     "subsection": "",
+     "subsection_label": "",
+     "title": "Flows di ElevenLabs: editor video Studio, Voice Design e agente che monta",
+     "summary": "Il video editor di Studio ora gira dentro ElevenCreative Flows: puoi generare scene, voci e audio e montarli su una timeline multitraccia senza uscire dal canvas. Il Flows Agent può costruire il montaggio partendo da una descrizione.",
+     "key_points": [
+      "Si aggiunge un nodo Studio e si collegano video, immagini, audio e testo.",
+      "Il nodo Voice Design crea una voce da un prompt o da un'immagine del personaggio.",
+      "Il nodo Studio funziona anche in Templates e Apps, per riusare i flussi.",
+      "Preferenze condivise per modelli, formati e risoluzioni; upscaling Topaz avanzato."
+     ],
+     "why": "Ti dà una pipeline unica per produrre video con voce coerente, utile per contenuti tuoi e per workflow ripetibili da offrire ai clienti.",
+     "badge": "ufficiale",
+     "badge_note": "Annuncio sul blog ufficiale ElevenLabs; le funzioni sono dichiarate dall'azienda, non ancora provate.",
+     "importance": 2,
+     "primary_url": "https://elevenlabs.io/blog/whats-new-in-flows",
+     "sources": [
+      {
+       "name": "Blog ElevenLabs",
+       "title": "What's new in Flows: video editing, voice design, smarter setup and a cleaner canvas",
+       "url": "https://elevenlabs.io/blog/whats-new-in-flows",
+       "official": true,
+       "kind": "article",
+       "item_id": "941421d0ed5a",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "creators",
+   "title": "Dai creator che seguo",
+   "items": [
+    {
+     "id": "2026-12-07-03",
+     "subsection": "Riccardo Belli Contarini",
+     "subsection_label": "Riccardo Belli Contarini",
+     "title": "Sei skill gratuite di Claude Code per creare animazioni e grafici",
+     "summary": "Riccardo Belli Contarini presenta sei skill gratuite per Claude Code che producono cartoni 3D, omini stilizzati, mappe e grafici animati. Secondo lui tutto avviene sul computer, senza filmati. Fonte unica, un creator.",
+     "key_points": [
+      "Skill: /zach-d-films, /stick-figure, /minimalistic-graphics, /breakdown, /map-route, /graph.",
+      "Sul suo sito trovi le skill e il prompt per installarle.",
+      "Secondo il creator sono gratuite e funzionano in locale."
+     ],
+     "why": "Potresti usarle per produrre video animati per i social di un cliente o per i tuoi Shorts, partendo solo da Claude Code.",
+     "badge": "da_verificare",
+     "badge_note": "Una sola fonte non ufficiale (il creator): funzioni dichiarate da lui, non provate.",
+     "importance": 2,
+     "primary_url": "https://www.youtube.com/shorts/tiRprJAdF1w",
+     "sources": [
+      {
+       "name": "YouTube · Riccardo Belli Contarini",
+       "title": "Sei skill di Claude Code che fanno cartoni animati da zero #Shorts",
+       "url": "https://www.youtube.com/shorts/tiRprJAdF1w",
+       "official": false,
+       "kind": "short",
+       "item_id": "296a3560996a",
+       "meta": {
+        "creator": "Riccardo Belli Contarini",
+        "duration": null
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-07-04",
+     "subsection": "Coco",
+     "subsection_label": "Coco",
+     "title": "Coco: quattro sistemi con Claude Code per automatizzare il lavoro da creator",
+     "summary": "Il creator Coco racconta di far lavorare Claude al posto suo con quattro sistemi. È una testimonianza personale, non verificata.",
+     "key_points": [
+      "Di notte scarica i video di 25 creator e prepara un report su cosa registrare.",
+      "Un CRM legge mail e chat WhatsApp e prepara i follow-up.",
+      "Un sistema cerca ogni mattina gli iPhone in sconto; un altro pianifica i reel.",
+      "Montaggio e pubblicazione li fa Claude; a lui resta registrare."
+     ],
+     "why": "Sono idee di automazioni con routine che potresti replicare per i clienti dell'agenzia, soprattutto su contenuti e follow-up.",
+     "badge": "da_verificare",
+     "badge_note": "Una sola fonte non ufficiale: risultati raccontati dal creator, non verificati.",
+     "importance": 2,
+     "primary_url": "https://www.youtube.com/shorts/7e6N-YdukBU",
+     "sources": [
+      {
+       "name": "YouTube · Coco",
+       "title": "I 4 sistemi Claude Code che uso per smettere di lavorare",
+       "url": "https://www.youtube.com/shorts/7e6N-YdukBU",
+       "official": false,
+       "kind": "short",
+       "item_id": "553a8fe45a02",
+       "meta": {
+        "creator": "Coco",
+        "duration": null
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github",
+   "title": "GitHub: repo e skill per la mia agenzia",
+   "items": [
+    {
+     "id": "2026-12-07-06",
+     "subsection": "claude",
+     "subsection_label": "Skill e tool per Claude",
+     "title": "icm-architect: skill che trasforma processi e cartelle in workspace per agenti",
+     "summary": "icm-architect è una skill per agenti, compatibile con Claude Code, che progetta un processo come workspace ICM, dove la struttura delle cartelle fa da architettura. Può anche ristrutturare una cartella esistente.",
+     "key_points": [
+      "Dati GitHub: 7.512 stelle, licenza MIT, ultimo aggiornamento 24/10/2026.",
+      "Due modalità: Build e Restructure.",
+      "Si installa in ~/.claude/skills/ o .claude/skills/ in un progetto.",
+      "Funziona anche con Codex, Gemini CLI, Cursor e Copilot."
+     ],
+     "why": "Ti aiuta a organizzare progetti e automazioni per i clienti con cartelle e markdown, un metodo da imparare e da raccontare in un contenuto.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle e licenza verificate su GitHub; le funzioni sono dichiarate dagli autori, non provate.",
+     "importance": 2,
+     "primary_url": "https://github.com/RinDig/icm-architect",
+     "sources": [
+      {
+       "name": "GitHub Trending",
+       "title": "RinDig/icm-architect",
+       "url": "https://github.com/RinDig/icm-architect",
+       "official": false,
+       "kind": "repo",
+       "item_id": "34fdae76b853",
+       "meta": {
+        "stars": 7512,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-07-08",
+     "subsection": "video",
+     "subsection_label": "Video editing e caroselli",
+     "title": "weiyu-vibevideo-skills: skill per montare video verticali con Claude Code",
+     "summary": "Repo cinese con skill per Claude Code e Codex che rielaborano video parlati in formato verticale, con testo grande dietro la persona o grafici di relazioni. Uso personale gratuito, vietato quello commerciale.",
+     "key_points": [
+      "Dati GitHub: 190 stelle, creata il 5/12/2026.",
+      "Licenza CC BY-NC-SA 4.0: niente uso commerciale.",
+      "Richiede macOS, Python 3.10+, Node 18+ e ffmpeg.",
+      "I risultati dichiarati dall'autore non sono verificati."
+     ],
+     "why": "È uno spunto per capire come automatizzare il montaggio video, ma la licenza non commerciale impedisce di usarlo per i clienti.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle e licenza verificate su GitHub; risultati e funzioni dichiarati dall'autore, non provati.",
+     "importance": 3,
+     "primary_url": "https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills",
+     "sources": [
+      {
+       "name": "GitHub",
+       "title": "sakuraoxo-clio/weiyu-vibevideo-skills",
+       "url": "https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills",
+       "official": false,
+       "kind": "repo",
+       "item_id": "fa89650f1681",
+       "meta": {
+        "stars": 190,
+        "stars_verified": true,
+        "license": "NOASSERTION"
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "virali",
+   "title": "Da provare: repo, skill e tool virali (idee per gli Shorts)",
+   "items": [
+    {
+     "id": "2026-12-07-05",
+     "subsection": "app",
+     "subsection_label": "App e tool AI",
+     "title": "SoduWork: spazio di lavoro open source dove l'AI pianifica ed esegue obiettivi",
+     "summary": "SoduWork è uno spazio di lavoro open source in cui assegni un obiettivo all'AI: pianifica, esegue e mostra il lavoro, e tu approvi nei punti di controllo. Può affiancare gli agenti AI che già usi.",
+     "key_points": [
+      "Cosa fa: pianifica ed esegue obiettivi con punti di approvazione.",
+      "Come si prova: demo online dal sito, oppure codice da GitHub (mdiri-AI/SoduWork).",
+      "Costo: gratis, open source MIT, beta pubblica; self-hosted con i tuoi modelli.",
+      "Secondo la ricerca web è #1 su Product Hunt il 4/12/2026 (da verificare)."
+     ],
+     "why": "Piacerà a chi segue strumenti per agenti; puoi provarlo come base per flussi con approvazione umana da proporre ai clienti.",
+     "badge": "da_verificare",
+     "badge_note": "Una sola fonte non ufficiale (ricerca web); il piazzamento su Product Hunt non è verificato.",
+     "importance": 2,
+     "short_hook": "Dai un obiettivo all'AI e lei lavora. Gratis.",
+     "primary_url": "https://www.soduwork.ai/",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "SoduWork",
+       "url": "https://www.soduwork.ai/",
+       "official": false,
+       "kind": "tool",
+       "item_id": "d53c0748a239",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "collected": 17,
+  "stories": 8,
+  "discarded": 9,
+  "dropped_broken_links": [],
+  "source_errors": [
+   {
+    "source": "linkedin-creators",
+    "section": "creators",
+    "new": 0,
+    "baseline": false,
+    "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://api.apify.com/v2/acts/harvestapi~linkedin-profile-posts/run-sync-get-dataset-items?timeout=240'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+    "secs": 1.0
+   }
+  ],
+  "window_hours": 27,
+  "model": "sonnet",
+  "checks": {
+   "links_tested": 8,
+   "links_ok": 7,
+   "links_unverifiable": 1,
+   "repos_verified": 2,
+   "badges": {
+    "da_verificare": 4,
+    "ufficiale": 2,
+    "dal_repo": 2
+   },
+   "write_attempts": 1
+  },
+  "claude": {
+   "selezione": {
+    "secs": 5.3,
+    "turns": 2,
+    "input_tokens": 14357,
+    "cache_read_tokens": 0,
+    "output_tokens": 630,
+    "equivalent_api_usd": 0.063724
+   },
+   "scrittura": {
+    "secs": 21.9,
+    "turns": 2,
+    "input_tokens": 17306,
+    "cache_read_tokens": 0,
+    "output_tokens": 3233,
+    "equivalent_api_usd": 0.10155,
+    "attempts": 1
+   },
+   "scelte": {
+    "secs": 13.1,
+    "turns": 2,
+    "input_tokens": 14141,
+    "cache_read_tokens": 0,
+    "output_tokens": 1680,
+    "equivalent_api_usd": 0.07336000000000001
+   }
+  }
+ }
+}
