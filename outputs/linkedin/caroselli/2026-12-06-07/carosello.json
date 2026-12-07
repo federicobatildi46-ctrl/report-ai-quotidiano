@@ -1,0 +1,90 @@
+{
+ "cover": {
+  "kicker": "ALLARME CRITTOGRAFIA",
+  "title_big": "2027",
+  "title_rest": "la migrazione anticipata",
+  "script_accent": "e il tuo studio?",
+  "search_bar": "Chi ha ancora accesso?",
+  "subject_en": "a wise barn owl photographed like a studio portrait, wearing tiny round brass spectacles and holding a single antique iron key in its talon, plain background, editorial collage style, single cut-out subject, framed with empty space at the top"
+ },
+ "slides": [
+  {
+   "title": "I fatti, senza hype",
+   "lines": [
+    "Anthropic e OpenAI hanno trovato debolezze, separatamente.",
+    "Sono nella matematica sotto parte della crittografia di internet.",
+    "Esistono da sempre: le ha trovate l'AI.",
+    "Gli standard post-quantum del NIST non sono toccati."
+   ],
+   "highlight": "Per il pubblico non c'è una minaccia immediata",
+   "tags": [
+    "Anthropic",
+    "OpenAI",
+    "NIST"
+   ]
+  },
+  {
+   "title": "Migrano in anticipo",
+   "lines": [
+    "Da \"tra diversi anni\" al primo semestre 2027.",
+    "I sistemi critici vanno per primi.",
+    "Metodi e tempi della scoperta non vengono pubblicati.",
+    "Stringono le protezioni sui modelli contro nuovi attacchi."
+   ],
+   "highlight": "Si mettono in sicurezza ora, con calma",
+   "tags": [
+    "Primo semestre 2027",
+    "Sistemi critici"
+   ]
+  },
+  {
+   "title": "Tu cosa controlli",
+   "lines": [
+    "La crittografia lasciala ai big.",
+    "Sistema le cose banali che nessuno guarda.",
+    "Inventario di account e strumenti, promemoria su password e accessi.",
+    "Controlli periodici che girano da soli, con Claude Code."
+   ],
+   "highlight": "Propone l'AI, firmo io",
+   "tags": [
+    "Account",
+    "Accessi",
+    "Claude Code"
+   ]
+  }
+ ],
+ "pain": {
+  "kicker": "SE HAI UNO STUDIO DI 10-20 PERSONE",
+  "title": "Quanto ti costa aspettare",
+  "points": [
+   {
+    "figure": "40%",
+    "text": "delle aziende sotto 5 dipendenti ha subito un attacco"
+   },
+   {
+    "figure": "55%",
+    "text": "non fa nessuna formazione sulla sicurezza"
+   },
+   {
+    "figure": "15 h/sett.",
+    "text": "perse in lavoro manuale e inefficienze nelle PMI"
+   }
+  ],
+  "solution": "Con un sistema su misura di controlli automatici",
+  "gain": "2-3 h/sett.",
+  "gain_text": "restituite, con molti meno accessi dimenticati aperti",
+  "note": "Stime indicative: solo un'analisi professionale del tuo caso toglie ogni dubbio."
+ },
+ "cta": {
+  "title": "Quanti account hai contato?",
+  "text": "Domani apri l'elenco degli strumenti e conta gli account di chi non lavora più con te. Scrivimi il numero nei commenti con la parola ACCOUNT.",
+  "keyword": "ACCOUNT"
+ },
+ "direction": "an animal (owl, fox, chameleon, octopus...) as a clever metaphor, photographed like a studio portrait with one symbolic prop",
+ "subject_job": {
+  "job_id": "05274a25-d2c8-4515-9a8f-f46abea52ed4",
+  "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DOc5jLidAoXBBZq382X62VFg2o/hf_20261207_133422_05274a25-d2c8-4515-9a8f-f46abea52ed4.png",
+  "model": "gpt_image_2_6",
+  "prompt": "a wise barn owl photographed like a studio portrait, wearing tiny round brass spectacles and holding a single antique iron key in its talon, plain background, editorial collage style, single cut-out subject, framed with empty space at the top. Black and white editorial photograph, isolated subject cut out on a fully transparent background, studio lighting, high contrast, fine film grain, sharp details, vintage magazine collage aesthetic. No text, no letters, no numbers, no logos, no watermark, no background, no frame."
+ }
+}
