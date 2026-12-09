@@ -12,5 +12,19 @@
   "chars": 0,
   "too_long": false,
   "at": "2026-12-09T07:56:55+00:00"
+ },
+ {
+  "role": "user",
+  "text": "Non mi paice nell'hook la parola centralino dammi alternative valide come parole",
+  "at": "2026-12-09T08:48:33+00:00"
+ },
+ {
+  "role": "assistant",
+  "text": "Non ho toccato il post. Ecco 4 alternative a \"centralino\", sempre nella stessa frase: 1) \"la tua attività regala un lead alla concorrenza\" (è la parola che usi anche nel corpo del post, quindi il lettore si riconosce subito); 2) \"il tuo team regala un lead…\" (più umano, ma può suonare come un'accusa); 3) \"il tuo servizio clienti regala un lead…\" (chiaro, un po' più corporate); 4) \"ogni telefonata persa o rifatta da capo regala un lead…\" (mette al centro il problema, non chi lo causa). Io sceglierei la 1: \"tua attività\" parla a titolari e liberi professionisti insieme. Dimmi quale preferisci e la inserisco.",
+  "post": "",
+  "changes": [],
+  "chars": 0,
+  "too_long": false,
+  "at": "2026-12-09T08:48:33+00:00"
  }
 ]
