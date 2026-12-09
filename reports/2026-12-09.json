@@ -1,0 +1,690 @@
+{
+ "title": "Report automatico notizie e aggiornamenti AI",
+ "date": "2026-12-09",
+ "generated_at": "2026-12-09T04:55:04.360482+00:00",
+ "reading_minutes": 10,
+ "in_breve": [
+  "Anthropic spiega come la code review ha retto PR raddoppiate ogni 45 giorni: più di 7 volte i cambiamenti, revert ridotti di circa due terzi.",
+  "Nano Banana 3 arriva su Higgsfield: immagini fino a 8K, sfondo trasparente in PNG/WEBP, formato SVG e modifica di un singolo oggetto.",
+  "ElevenLabs lancia Memory e Routines in ElevenAgents: gli agenti vocali ricordano i clienti e automatizzano i passi prima e dopo la chiamata."
+ ],
+ "picks": {
+  "linkedin": {
+   "item_id": "2026-12-09-03",
+   "score": 6,
+   "hook": "Il problema del tuo centralino non è che nessuno risponde. È che ogni cliente deve ripetere tutto da capo, ogni volta che chiama.",
+   "why": "Ufficiale e agganciata a un problema concreto delle PMI: clienti e lead gestiti a mano. Manca però un risultato misurabile, quindi il voto resta medio.",
+   "target": "titolari di PMI con 10-20 persone che gestiscono a mano chiamate e richiami di clienti",
+   "pain": "Clienti e lead che chiamano, devono ripetere tutto ogni volta e se nessuno richiama in fretta vanno altrove.",
+   "angle": "Parti dal cliente che ripete la sua storia a ogni chiamata. ElevenLabs lancia Memory e Routines per gli agenti vocali: profilo del cliente nel tempo e passi automatici dopo la chiamata. Un sistema su misura può richiamare i lead e raccogliere documenti.",
+   "caveat": "",
+   "alternatives": [
+    {
+     "item_id": "2026-12-09-09",
+     "reason": "Caso reale con nome (Ryanair): voiceover in minuti, utile a chi fa video e ads.",
+     "title": "Ryanair realizza voiceover in 10 minuti con ElevenCreative"
+    },
+    {
+     "item_id": "2026-12-09-05",
+     "reason": "Numeri chiari sui costi inutili degli agenti (+23%, +89%), ma tecnico.",
+     "title": "Anthropic: gli anti-pattern degli harness che frenano Claude"
+    }
+   ],
+   "title": "ElevenLabs lancia Memory e Routines per gli agenti vocali ElevenAgents",
+   "badge": "ufficiale",
+   "section": "elevenlabs"
+  },
+  "short": {
+   "item_id": "2026-12-09-14",
+   "score": 7,
+   "hook": "Crei personaggi 3D animati dalla chat, senza Blender e senza installare nulla.",
+   "why": "Effetto wow visivo, demo provabile subito nel browser senza installare, motori gratuiti. Limite: i motori AI non sono nella demo.",
+   "title": "Just Add Z: plugin Claude Code per creare personaggi 3D dalla chat",
+   "badge": "dal_repo",
+   "section": "virali"
+  }
+ },
+ "sections": [
+  {
+   "id": "claude",
+   "title": "Universo Claude",
+   "items": [
+    {
+     "id": "2026-12-09-01",
+     "subsection": "code",
+     "subsection_label": "Claude Code",
+     "title": "Anthropic: PR raddoppiate ogni 45 giorni, come ha retto la code review",
+     "summary": "Anthropic racconta come gestisce il boom di PR su Claude Code e sulle app Claude. Tra giugno e ottobre ha integrato più di 7 volte i cambiamenti, riducendo i revert di circa due terzi. Presenta Claude Approvals, in beta, per decidere quali modifiche richiedono un umano.",
+     "key_points": [
+      "I merge settimanali sono cresciuti oltre 12 volte in 23 settimane.",
+      "Claude Approvals è un sistema deterministico di controlli che decide chi approva ogni modifica.",
+      "Citato uno studio Harvard su 655 aziende: più PR, tempi di approvazione più lunghi.",
+      "Le policy di approvazione possono essere scritte dai singoli team."
+     ],
+     "why": "Ti dà un modello concreto per impostare revisione e controlli qualità quando userai agenti AI per i progetti dei clienti.",
+     "badge": "ufficiale",
+     "badge_note": "Articolo sul blog ufficiale Claude; i dati sono dichiarati da Anthropic sul proprio lavoro interno.",
+     "importance": 1,
+     "primary_url": "https://claude.dev/blog/our-prs-doubled-every-45-days/",
+     "sources": [
+      {
+       "name": "Blog Claude",
+       "title": "Our PRs doubled every 45 days. Here's how code review kept up. / claude.dev Blog",
+       "url": "https://claude.dev/blog/our-prs-doubled-every-45-days/",
+       "official": true,
+       "kind": "article",
+       "item_id": "03453df6cd39",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-09-04",
+     "subsection": "code",
+     "subsection_label": "Claude Code",
+     "title": "Claude Code v2.1.340: impostazioni gestite, login Vertex e molti fix",
+     "summary": "La release aggiunge controlli per gli amministratori, come il blocco del livello di effort, e il login Google per chi usa Vertex AI. Include anche molti fix su crash, hook, MCP e Code Mode.",
+     "key_points": [
+      "Nuovo `lockedEffortLevel` nelle impostazioni gestite.",
+      "Avvisi se un plugin dell'organizzazione non si installa o se `claude -p` non salva la trascrizione.",
+      "Code Mode ora attende fino a 5 minuti per leggere o modificare un file.",
+      "Corretto un bug che disattivava alcuni plugin dopo l'aggiornamento 2.1.339."
+     ],
+     "why": "Usi Claude Code ogni giorno: i fix su `claude -p`, hook e MCP toccano direttamente le tue automazioni.",
+     "badge": "ufficiale",
+     "badge_note": "Note di rilascio ufficiali nel repository GitHub di Anthropic.",
+     "importance": 2,
+     "primary_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+     "sources": [
+      {
+       "name": "Claude Code (release)",
+       "title": "v2.1.340",
+       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+       "official": true,
+       "kind": "release",
+       "item_id": "4407951cf227",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-09-05",
+     "subsection": "code",
+     "subsection_label": "Claude Code",
+     "title": "Anthropic: gli anti-pattern degli harness che frenano Claude",
+     "summary": "Anthropic spiega che molte istruzioni aggiunte per compensare i limiti dei modelli vecchi oggi costano di più senza migliorare i risultati. Propone due comandi, harness-audit e prompt-audit, nella skill claude-api per trovarli.",
+     "key_points": [
+      "Un rituale di verifica ha aumentato il costo di circa il 23% per ticket, senza guadagni.",
+      "Un revisore su ogni chiamata di strumento: costo +89% e accuratezza invariata.",
+      "Test su un benchmark giocattolo di supporto clienti con 44 ticket.",
+      "Meglio un controllo finale, ad esempio con /goal in Claude Code."
+     ],
+     "why": "Ti aiuta a snellire prompt e agenti che costruirai per i clienti, risparmiando costi e token.",
+     "badge": "ufficiale",
+     "badge_note": "Articolo sul blog ufficiale Claude; i test sono interni e su un benchmark semplificato.",
+     "importance": 2,
+     "primary_url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+     "sources": [
+      {
+       "name": "Blog Claude",
+       "title": "Unhobbling agent harnesses / claude.dev Blog",
+       "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+       "official": true,
+       "kind": "article",
+       "item_id": "dfd021bd41ca",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-09-06",
+     "subsection": "chat",
+     "subsection_label": "Chat (app claude.ai)",
+     "title": "Claude Tag è disponibile per tutti in Slack",
+     "summary": "Puoi taggare @Claude in un thread Slack e affidargli lavoro dove il team già conversa. Dopo la beta di giugno arrivano connettori personali, gruppi DM, Slack Connect e controlli per gli admin.",
+     "key_points": [
+      "Più di 20.000 organizzazioni in oltre 100 paesi lo usano ogni settimana.",
+      "Con GitHub collegato può restituire una bozza di pull request da una segnalazione di bug.",
+      "Circa 4 indagini su 5 sugli incidenti partono senza che nessuno lo menzioni.",
+      "Su Enterprise: amministrazione delegata e Claude Tag API in beta."
+     ],
+     "why": "Puoi proporlo a clienti con team su Slack per triage di richieste e alert, o farci un contenuto.",
+     "badge": "ufficiale",
+     "badge_note": "Annuncio sul sito ufficiale Claude.com; i dati d'uso sono dichiarati da Anthropic.",
+     "importance": 2,
+     "primary_url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+     "sources": [
+      {
+       "name": "Claude.com",
+       "title": "Claude Tag is now generally available in Slack",
+       "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+       "official": true,
+       "kind": "article",
+       "item_id": "3218823c9bcd",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-09-07",
+     "subsection": "ecosistema",
+     "subsection_label": "Ecosistema a 360° — modelli, API, SDK, azienda",
+     "title": "Claude Platform: Centralized Management esce dalla beta e novità agent identity",
+     "summary": "Le Admin API key create su admin.claude.com valgono ora per tutte le organizzazioni della struttura. Debutta in beta anche l'autorizzazione dei workload per Claude Managed Agents, per chiamare server MCP protetti da OAuth senza segreti da conservare.",
+     "key_points": [
+      "Le chiavi Compliance limitate a una organizzazione leggono più dati dell'Activity Feed.",
+      "Le modifiche arrivano gradualmente alle organizzazioni principali.",
+      "Le workload authorization grants sono in beta e richiedono l'accesso su richiesta.",
+      "Le chiavi esistenti mantengono il loro accesso."
+     ],
+     "why": "Riguarda la gestione sicura degli agenti nel cloud, utile quando installerai automazioni per clienti aziendali.",
+     "badge": "ufficiale",
+     "badge_note": "Note di rilascio ufficiali di Claude Platform.",
+     "importance": 2,
+     "primary_url": "https://platform.claude.com/docs/en/release-notes/overview#december-8-2026",
+     "sources": [
+      {
+       "name": "Release notes Claude Platform",
+       "title": "Claude Platform — release notes — December 8, 2026",
+       "url": "https://platform.claude.com/docs/en/release-notes/overview#december-8-2026",
+       "official": true,
+       "kind": "changelog",
+       "item_id": "7f76d2bd170f",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-09-15",
+     "subsection": "ecosistema",
+     "subsection_label": "Ecosistema a 360° — modelli, API, SDK, azienda",
+     "title": "Workload Authorization Grant: standard aperto per l'accesso sicuro degli agenti",
+     "summary": "Anthropic introduce il supporto a WAG, standard aperto basato su OAuth, che dà a ogni agente una credenziale propria e a breve durata invece di chiavi condivise. È supportato in Claude Tag e Claude Managed Agents, in beta.",
+     "key_points": [
+      "Ogni agente è tracciabile e si può revocare senza toccare gli altri.",
+      "Proposto come bozza IETF con autori di Anthropic, Defakto, Okta, OpenAI e Ping Identity.",
+      "Datadog e PostHog lo supportano nei loro server MCP.",
+      "Beta pubblica in Claude Tag, privata in Managed Agents."
+     ],
+     "why": "Capire l'identità degli agenti ti prepara a proporre automazioni sicure a clienti con requisiti di sicurezza.",
+     "badge": "ufficiale",
+     "badge_note": "Annuncio su Claude.com; l'adozione da parte di terzi è riportata da Anthropic.",
+     "importance": 3,
+     "primary_url": "https://claude.com/resources/articles/workload-authorization-grant",
+     "sources": [
+      {
+       "name": "Claude.com",
+       "title": "Workload Authorization Grant: an open standard for secure agent access",
+       "url": "https://claude.com/resources/articles/workload-authorization-grant",
+       "official": true,
+       "kind": "article",
+       "item_id": "09bf8d139f5d",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-09-16",
+     "subsection": "ecosistema",
+     "subsection_label": "Ecosistema a 360° — modelli, API, SDK, azienda",
+     "title": "Claude aiuta a trovare un candidato pianeta nano nei dati pubblici",
+     "summary": "Un dottorando di astrofisica dell'Università di Toronto ha usato Claude sugli archivi pubblici dei telescopi e ha trovato un nuovo candidato pianeta nano, individuato in parallelo anche da un team del MIT.",
+     "key_points": [
+      "Si trova nella fascia della Via Lattea, dove i telescopi hanno fotografato per oltre dieci anni.",
+      "Il candidato appare in immagini d'archivio del 2014."
+     ],
+     "why": "Una storia efficace da raccontare in un contenuto sull'AI usata per la ricerca reale.",
+     "badge": "ufficiale",
+     "badge_note": "Articolo sul sito Anthropic; la scoperta è un candidato, non ancora confermata.",
+     "importance": 3,
+     "primary_url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+     "sources": [
+      {
+       "name": "Anthropic",
+       "title": "Using Claude to find a new dwarf planet candidate in public telescope data",
+       "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+       "official": true,
+       "kind": "article",
+       "item_id": "df4f774c9301",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "higgsfield",
+   "title": "Higgsfield",
+   "items": [
+    {
+     "id": "2026-12-09-02",
+     "subsection": "",
+     "subsection_label": "",
+     "title": "Nano Banana 3 è su Higgsfield: immagini fino a 8K e sfondo trasparente",
+     "summary": "Dall'8 dicembre puoi usare Nano Banana 3, il modello di immagini di Google DeepMind, dentro Higgsfield. Genera fino a 8K in PNG, JPG, WEBP o SVG e modifica un singolo oggetto o testo lasciando invariato il resto della scena.",
+     "key_points": [
+      "Costo per immagine: 1,25 crediti a 1K, 1,75 a 2K, 3,5 a 4K, 11 a 8K.",
+      "Per lo sfondo trasparente scegli PNG o WEBP e Background su Transparent.",
+      "Rilascio graduale: la disponibilità può variare da account a account.",
+      "Colori esatti con codice HEX e font indicati per nome; batch da 1 a 4 immagini."
+     ],
+     "why": "Lo sfondo trasparente e le modifiche mirate sono utili per caroselli e grafiche per i clienti, senza rifare tutta l'immagine.",
+     "badge": "ufficiale",
+     "badge_note": "Blog ufficiale Higgsfield; le novità del modello sono quelle dichiarate da Google DeepMind e riportate da Higgsfield.",
+     "importance": 1,
+     "primary_url": "https://higgsfield.ai/blog/nano-banana-3-on-higgsfield",
+     "sources": [
+      {
+       "name": "Blog Higgsfield",
+       "title": "Introducing Nano Banana 3 on Higgsfield",
+       "url": "https://higgsfield.ai/blog/nano-banana-3-on-higgsfield",
+       "official": true,
+       "kind": "article",
+       "item_id": "c3f4d6ebde10",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-09-08",
+     "subsection": "",
+     "subsection_label": "",
+     "title": "Guida ai prompt di Happy Wan su Higgsfield: ordine, tempi e costi",
+     "summary": "Higgsfield spiega come scrivere prompt per Happy Wan: soggetto, ambiente e azione, poi camera, suono, luce e stile. Il modello fa video fino a 1080p e 45 secondi, ed è forte su camera, azione ed elementi naturali.",
+     "key_points": [
+      "Quattro modalità: References, Frames, Edit ed Extend; durata da 2 a 45 secondi.",
+      "Costo da 1,75 a 6,75 crediti al secondo; test da 10 secondi a 720p: 35 crediti.",
+      "Debole su dettagli piccoli come le mani e sulla coerenza di stile tra clip.",
+      "Una sola mossa di camera per inquadratura; nei dialoghi indica tono e battuta tra virgolette."
+     ],
+     "why": "Ti serve per produrre video AI per i clienti: la struttura del prompt è riusabile e i costi ti aiutano a preventivare.",
+     "badge": "ufficiale",
+     "badge_note": "Guida sul blog ufficiale Higgsfield; gli esempi sono test dell'azienda.",
+     "importance": 2,
+     "primary_url": "https://higgsfield.ai/blog/happy-wan-prompt-guide",
+     "sources": [
+      {
+       "name": "Blog Higgsfield",
+       "title": "Happy Wan Prompt Guide: Prompting and Settings that Work",
+       "url": "https://higgsfield.ai/blog/happy-wan-prompt-guide",
+       "official": true,
+       "kind": "article",
+       "item_id": "98d2292cc923",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "elevenlabs",
+   "title": "ElevenLabs",
+   "items": [
+    {
+     "id": "2026-12-09-03",
+     "subsection": "",
+     "subsection_label": "",
+     "title": "ElevenLabs lancia Memory e Routines per gli agenti vocali ElevenAgents",
+     "summary": "ElevenAgents ottiene Memory, che costruisce nel tempo un profilo di ogni cliente, e Routines, sequenze di passi avviate da un trigger. Gli agenti possono così completare più lavoro prima e dopo le conversazioni, senza ripartire da zero a ogni chiamata.",
+     "key_points": [
+      "Memory estrae fatti dopo ogni conversazione e rimuove quelli obsoleti.",
+      "Memory affianca CRM e ticketing, che restano i sistemi di riferimento.",
+      "Routines partono da webhook, orario, avvio manuale o fine di una chiamata o chat.",
+      "I passi possono chiamare API, Slack, email, MCP, inviare SMS, attendere o far partire una chiamata."
+     ],
+     "why": "È materiale pronto per un servizio di agenti vocali per clienti: richiamo dei lead entro minuti e raccolta documenti automatica.",
+     "badge": "ufficiale",
+     "badge_note": "Annuncio sul blog ufficiale ElevenLabs.",
+     "importance": 1,
+     "primary_url": "https://elevenlabs.io/blog/memory-and-routines",
+     "sources": [
+      {
+       "name": "Blog ElevenLabs",
+       "title": "Introducing Memory and Routines in ElevenAgents",
+       "url": "https://elevenlabs.io/blog/memory-and-routines",
+       "official": true,
+       "kind": "article",
+       "item_id": "ec9449626276",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-09-09",
+     "subsection": "",
+     "subsection_label": "",
+     "title": "Ryanair realizza voiceover in 10 minuti con ElevenCreative",
+     "summary": "Il team creativo di Ryanair parte dal voiceover generato con Text to Speech e poi costruisce animazione o avatar. Un primo montaggio animato con voce è pronto in una o due ore e gli accenti si adattano a ogni mercato.",
+     "key_points": [
+      "La campagna dei saldi invernali è uscita in Irlanda, UK, Francia, Italia e Spagna.",
+      "Si può scegliere lo spagnolo di Spagna o lingue regionali come il catalano.",
+      "Voce e musica prima dello storyboard permettono di far ascoltare l'idea a chi decide.",
+      "Una funzione dell'app, Order to Seat, ha avuto uno spot grazie ai tempi ridotti."
+     ],
+     "why": "È un caso d'uso da portare a clienti che fanno video e ads: voce prima, poi immagini, con versioni multilingua rapide.",
+     "badge": "ufficiale",
+     "badge_note": "Caso cliente sul blog ufficiale ElevenLabs; le citazioni sono di Ryanair, riportate dall'azienda.",
+     "importance": 2,
+     "primary_url": "https://elevenlabs.io/blog/ryanair",
+     "sources": [
+      {
+       "name": "Blog ElevenLabs",
+       "title": "Ryanair goes from script to voiceover in 10 minutes with ElevenCreative",
+       "url": "https://elevenlabs.io/blog/ryanair",
+       "official": true,
+       "kind": "article",
+       "item_id": "82fcfc71c65e",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "creators",
+   "title": "Dai creator che seguo",
+   "items": [
+    {
+     "id": "2026-12-09-10",
+     "subsection": "Riccardo Belli Contarini",
+     "subsection_label": "Riccardo Belli Contarini",
+     "title": "Riccardo Belli Contarini: 51 effetti video gratis per reel con Claude Code",
+     "summary": "Il creator presenta la skill gratuita claude-video-effects. Carichi un video, scrivi /effects e il nome dell'effetto in Claude Code. Tra gli effetti ci sono pannelli di vetro, copertine che girano e liste che si spuntano, con tracciamento del volto.",
+     "key_points": [
+      "Si usa con il comando /effects seguito dal nome dell'effetto.",
+      "La skill è dichiarata gratuita; comandi e link nella descrizione dello Short.",
+      "Nessuna prova indipendente: le funzioni sono dichiarate dal creator."
+     ],
+     "why": "Puoi provarla per rifinire reel e Shorts dei clienti e farci un contenuto a tua volta.",
+     "badge": "da_verificare",
+     "badge_note": "Una sola fonte non ufficiale (YouTube Short del creator); funzioni non verificate.",
+     "importance": 2,
+     "primary_url": "https://www.youtube.com/shorts/SXWBHJ82pAc",
+     "sources": [
+      {
+       "name": "YouTube · Riccardo Belli Contarini",
+       "title": "51 effetti video gratis per i reel con Claude Code #Shorts",
+       "url": "https://www.youtube.com/shorts/SXWBHJ82pAc",
+       "official": false,
+       "kind": "short",
+       "item_id": "d13715baf09b",
+       "meta": {
+        "creator": "Riccardo Belli Contarini",
+        "duration": null
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-09-11",
+     "subsection": "Nick Saraev",
+     "subsection_label": "Nick Saraev",
+     "title": "Nick Saraev regala una cartella Claude per estrarre lead in massa",
+     "summary": "Nick Saraev dice di aver ottenuto più di 50.000 lead in una sessione con una cartella di file e la condivide gratis. Un prompt in una frase avvia lo scraping su Apify, diviso in sotto-query parallele.",
+     "key_points": [
+      "Un test su 25 lead verifica la qualità prima dello scraping completo.",
+      "Secondo lui è 3-4 volte più veloce dell'interfaccia di Apify.",
+      "I lead passano a una catena di icebreaker personalizzati in Claude Code.",
+      "Utile secondo l'autore soprattutto oltre i 1.000 lead."
+     ],
+     "why": "Spunto per un servizio di lead generation per clienti, da provare con cautela prima di proporlo.",
+     "badge": "da_verificare",
+     "badge_note": "Una sola fonte non ufficiale (post LinkedIn del creator); i numeri sono suoi, non verificati.",
+     "importance": 2,
+     "primary_url": "https://www.linkedin.com/posts/nick-saraev_i-have-pulled-50000-leads-in-a-single-session-activity-7536074629317287936-XcHZ",
+     "sources": [
+      {
+       "name": "LinkedIn · Nick Saraev",
+       "title": "Nick Saraev: I have pulled 50,000+ leads in a single session with one folder of files. Giving…",
+       "url": "https://www.linkedin.com/posts/nick-saraev_i-have-pulled-50000-leads-in-a-single-session-activity-7536074629317287936-XcHZ",
+       "official": false,
+       "kind": "post",
+       "item_id": "a13bb7e1e54d",
+       "meta": {
+        "creator": "Nick Saraev"
+       },
+       "link": "non_verificabile"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github",
+   "title": "GitHub: repo e skill per la mia agenzia",
+   "items": [
+    {
+     "id": "2026-12-09-12",
+     "subsection": "siti_seo",
+     "subsection_label": "Siti web e SEO",
+     "title": "self-driving-seo: un ciclo SEO open source gestito da agenti AI",
+     "summary": "Repository open source con Skills, script e template di automazione per Claude Code o Codex. Il ciclo ha quattro fasi: trova, bozza, pubblichi tu, osserva. Un umano pubblica una volta sola.",
+     "key_points": [
+      "Gli agenti propongono una bozza giornaliera unica con le correzioni meccaniche.",
+      "Dopo la pubblicazione controlla le pagine per 14 giorni e segnala rollback se il traffico cala.",
+      "Gli autori dichiarano 8 volte i clic non-brand in 4 settimane sul proprio sito.",
+      "Richiede dati di Search Console."
+     ],
+     "why": "Base pronta per un servizio SEO dell'agenzia, con automazioni e controllo umano da adattare ai siti dei clienti.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle (28) e licenza MIT verificate su GitHub; i risultati SEO sono dichiarati dagli autori e non provati.",
+     "importance": 2,
+     "primary_url": "https://github.com/KylonAI/self-driving-seo",
+     "sources": [
+      {
+       "name": "GitHub",
+       "title": "KylonAI/self-driving-seo",
+       "url": "https://github.com/KylonAI/self-driving-seo",
+       "official": false,
+       "kind": "repo",
+       "item_id": "fca46d76af05",
+       "meta": {
+        "stars": 28,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-09-17",
+     "subsection": "curatori",
+     "subsection_label": "Dai curatori (Hacker News, Simon Willison)",
+     "title": "Knuth e Claude: la lezione di Natale commentata su Hacker News",
+     "summary": "Un articolo racconta la lezione di Donald Knuth su Claude e l'arte della programmazione, con il suo percorso dallo scetticismo verso gli LLM all'uso. Su Hacker News ha raccolto 753 punti.",
+     "key_points": [
+      "Knuth ha sospeso il premio per gli errori nei suoi libri per l'ondata di segnalazioni.",
+      "Alcune email contenevano 17, 91 e oltre duecento errori."
+     ],
+     "why": "Spunto per un post sull'AI che cambia anche chi era scettico.",
+     "badge": "da_verificare",
+     "badge_note": "Una sola fonte non ufficiale: il racconto di un blogger rilanciato su Hacker News.",
+     "importance": 3,
+     "primary_url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+     "sources": [
+      {
+       "name": "Hacker News",
+       "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+       "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+       "official": false,
+       "kind": "article",
+       "item_id": "0afe4364025d",
+       "meta": {
+        "points": 753,
+        "comments": "https://news.ycombinator.com/item?id=50809071"
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "virali",
+   "title": "Da provare: repo, skill e tool virali (idee per gli Shorts)",
+   "items": [
+    {
+     "id": "2026-12-09-13",
+     "subsection": "skill",
+     "subsection_label": "Skill e plugin per Claude",
+     "title": "Skill three.js cinematica: da un'immagine a una scena 3D in tempo reale",
+     "summary": "Una skill aperta per Claude, Codex e altri agenti che trasforma un'immagine di riferimento in una scena three.js dall'aspetto cinematografico. Include un trailer di esempio di 64 secondi, visibile nel browser.",
+     "key_points": [
+      "Come si prova: copia la cartella della skill in ~/.claude/skills/ (Claude Code).",
+      "Funziona anche con claude.ai, caricando la cartella come skill.",
+      "Chiedi un'immagine, il formato 21:9 e la durata: l'agente consegna una pagina HTML.",
+      "Per la resa migliore serve un computer con una buona GPU."
+     ],
+     "why": "Piace a chi segue contenuti visivi e può diventare un video dimostrativo o una scena d'effetto per un cliente.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle (150) e licenza MIT verificate su GitHub; le funzioni sono dichiarate dagli autori, non provate.",
+     "importance": 2,
+     "short_hook": "Dai un'immagine all'AI e ottieni una scena 3D da film.",
+     "primary_url": "https://github.com/michaelheina/threejs-cinematic-skill-for-agents",
+     "sources": [
+      {
+       "name": "GitHub",
+       "title": "michaelheina/threejs-cinematic-skill-for-agents",
+       "url": "https://github.com/michaelheina/threejs-cinematic-skill-for-agents",
+       "official": false,
+       "kind": "repo",
+       "item_id": "276a08c7f47a",
+       "meta": {
+        "stars": 150,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-09-14",
+     "subsection": "repo",
+     "subsection_label": "Repo GitHub",
+     "title": "Just Add Z: plugin Claude Code per creare personaggi 3D dalla chat",
+     "summary": "Plugin per Claude Code che apre uno studio 3D locale con il comando /3d. Trasforma immagini in modelli, aggiunge ossa e animazioni e esporta file pronti per i motori di gioco, senza Blender.",
+     "key_points": [
+      "Cosa fa: modelli da immagini, rigging, animazioni, effetti ed export GLB, FBX o USDZ.",
+      "Come si prova: demo nel browser su lurkar.github.io/just-add-z, senza installare nulla.",
+      "Costo: i motori gratuiti girano sul tuo PC; Tripo, a pagamento, è opzionale.",
+      "Limite: i motori AI non sono nella demo, richiedono installazione locale."
+     ],
+     "why": "Piacerà a chi si interessa di giochi e 3D; è un contenuto di impatto per un video su Claude Code oltre il codice.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle (107) e licenza MIT verificate su GitHub; le funzioni sono dichiarate dagli autori. Progetto indipendente, non affiliato ad Anthropic.",
+     "importance": 2,
+     "short_hook": "Scrivi /3d e Claude crea personaggi 3D. Senza Blender.",
+     "primary_url": "https://github.com/lurkar/just-add-z",
+     "sources": [
+      {
+       "name": "GitHub",
+       "title": "lurkar/just-add-z",
+       "url": "https://github.com/lurkar/just-add-z",
+       "official": false,
+       "kind": "repo",
+       "item_id": "013bac96c329",
+       "meta": {
+        "stars": 107,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-09-18",
+     "subsection": "app",
+     "subsection_label": "App e tool AI",
+     "title": "MagicOS di Magic Patterns: lavagna infinita per progettare interfacce con l'AI",
+     "summary": "Una lavagna infinita dove descrivi un'interfaccia o un sito e l'AI genera il design, alternativa a Claude Design. Il 4° posto su Product Hunt l'8 dicembre (punteggio 248) viene dalla ricerca web.",
+     "key_points": [
+      "Cosa fa: genera design da un prompt.",
+      "Come si prova: sul sito ufficiale, crea un account e genera un design.",
+      "Costo: non indicato; piano gratuito non verificato."
+     ],
+     "why": "Può servirti per bozze di siti per clienti e per un contenuto di confronto con Claude Design.",
+     "badge": "da_verificare",
+     "badge_note": "Una sola fonte non ufficiale (ricerca web); la classifica su Product Hunt non è verificata.",
+     "importance": 3,
+     "short_hook": "Descrivi un sito e l'AI lo disegna su una lavagna infinita.",
+     "primary_url": "https://www.magicpatterns.com",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "MagicOS (Magic Patterns)",
+       "url": "https://www.magicpatterns.com",
+       "official": false,
+       "kind": "tool",
+       "item_id": "74f551e319bf",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "collected": 47,
+  "stories": 18,
+  "discarded": 29,
+  "dropped_broken_links": [],
+  "source_errors": [],
+  "window_hours": 26,
+  "model": "sonnet",
+  "checks": {
+   "links_tested": 18,
+   "links_ok": 17,
+   "links_unverifiable": 1,
+   "repos_verified": 3,
+   "badges": {
+    "ufficiale": 11,
+    "da_verificare": 4,
+    "dal_repo": 3
+   },
+   "write_attempts": 1
+  },
+  "claude": {
+   "selezione": {
+    "secs": 8.8,
+    "turns": 2,
+    "input_tokens": 17492,
+    "cache_read_tokens": 0,
+    "output_tokens": 1300,
+    "equivalent_api_usd": 0.082964
+   },
+   "scrittura": {
+    "secs": 48.1,
+    "turns": 2,
+    "input_tokens": 29323,
+    "cache_read_tokens": 0,
+    "output_tokens": 7152,
+    "equivalent_api_usd": 0.188808,
+    "attempts": 1
+   },
+   "scelte": {
+    "secs": 12.4,
+    "turns": 2,
+    "input_tokens": 17739,
+    "cache_read_tokens": 0,
+    "output_tokens": 1467,
+    "equivalent_api_usd": 0.085622
+   }
+  }
+ }
+}
