@@ -1,0 +1,16 @@
+[
+ {
+  "role": "user",
+  "text": "dammi tre hook accativanti da scegleire ognuno con uan leva diversa di persausiosne edimmi il perche lo ahi scelto",
+  "at": "2026-12-09T07:56:55+00:00"
+ },
+ {
+  "role": "assistant",
+  "text": "Non ho toccato il post. Ecco tre hook, ognuno con una leva diversa.\n\n1) Contrarian, che è la variante B dell'esperimento: \"Il tuo problema non sono le chiamate perse. È il cliente che deve ripetere la sua storia ogni volta.\"\nPerché: rompe l'attesa (pattern interrupt) e dà subito una tesi, come chiede il playbook. L'hook attuale resta il più vicino a questo, ma questo è più netto.\n\n2) Numeri e avversione alla perdita: \"1 chiamata su 4 resta senza risposta (CallRail, USA: 28%). E chi richiama entro un'ora ha circa 7 volte più probabilità di qualificare il lead.\"\nPerché: due dati reali, già presenti nel post, che mostrano cosa perdi oggi. A un titolare parlano di soldi, non di tecnologia. Il rischio è che sembri una statistica fredda.\n\n3) Curiosity gap con caso reale: \"ElevenLabs ha dato ai suoi agenti vocali una memoria. Ma la novità che serve a una PMI è un'altra: il richiamo automatico del lead.\"\nPerché: apre una domanda che il post chiude, e il nome ElevenLabs dà concretezza. Ho usato solo fatti già presenti nel post, senza aggiungere promesse sui costi.\n\nIl mio consiglio è il n. 1, perché è la variante B che il playbook ti chiede di testare. Dimmi quale scegli e lo inserisco nel post.",
+  "post": "",
+  "changes": [],
+  "chars": 0,
+  "too_long": false,
+  "at": "2026-12-09T07:56:55+00:00"
+ }
+]
