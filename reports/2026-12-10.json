@@ -1,0 +1,634 @@
+{
+ "title": "Report automatico notizie e aggiornamenti AI",
+ "date": "2026-12-10",
+ "generated_at": "2026-12-10T05:24:57.536636+00:00",
+ "reading_minutes": 8,
+ "in_breve": [
+  "Anthropic lancia gli async tools nella Messages API: Claude continua a lavorare mentre un tool lento (test, build) è ancora in esecuzione.",
+  "Arriva Explore per Claude: una pagina per trovare e rifare gli artifact condivisi dai colleghi, in beta su web e desktop.",
+  "ElevenLabs presenta ElevenAI, app desktop che unisce dettatura e appunti di riunione, basata su Scribe v3."
+ ],
+ "picks": {
+  "linkedin": {
+   "item_id": "2026-12-10-09",
+   "score": 6,
+   "hook": "Un agente vocale che vende da solo è una cattiva idea. Great Learning ha 15.000 conversazioni da oltre 5 minuti perché, al momento giusto, passa la chiamata a un umano.",
+   "why": "Caso reale con numeri e fonte ufficiale: contatti non richiamati e tempo commerciale perso, con un modello agente più umano replicabile da una PMI.",
+   "target": "titolari di PMI con 10-20 persone che perdono contatti per mancanza di tempo",
+   "pain": "Le richieste dei clienti restano senza risposta o vengono richiamate tardi perché nessuno in azienda ha tempo.",
+   "angle": "Parti dal problema dei contatti richiamati tardi. Poi porta il caso Great Learning: l'agente chiama e valuta, l'umano entra nella stessa chiamata e, se nessuno è libero, la richiamata si prenota. Chiudi con cosa verificare domani.",
+   "caveat": "",
+   "alternatives": [
+    {
+     "item_id": "2026-12-10-08",
+     "reason": "Caso Urban Company di agenti vocali per professionisti poco digitalizzati, ma meno vicino alle PMI italiane.",
+     "title": "Urban Company moltiplica per 6 il supporto partner con agenti vocali"
+    },
+    {
+     "item_id": "2026-12-10-03",
+     "reason": "Appunti di riunione automatici utili a studi professionali, ma è un lancio di prodotto.",
+     "title": "ElevenAI: dettatura e appunti di riunione in un'unica app"
+    }
+   ],
+   "title": "Great Learning: venditori AI con ElevenAgents e passaggio a un umano",
+   "badge": "ufficiale",
+   "section": "elevenlabs"
+  },
+  "short": {
+   "item_id": "2026-12-10-17",
+   "score": 7,
+   "hook": "Scrivi un argomento e l'AI lo trasforma in un gioco da provare.",
+   "why": "Effetto wow visivo, 16 giochi provabili subito nel browser senza installare nulla, gratis e con licenza MIT: spinge a commentare per il link.",
+   "title": "Game-Anything: trasforma un argomento in un gioco nel browser",
+   "badge": "dal_repo",
+   "section": "virali"
+  }
+ },
+ "sections": [
+  {
+   "id": "claude",
+   "title": "Universo Claude",
+   "items": [
+    {
+     "id": "2026-12-10-01",
+     "subsection": "ecosistema",
+     "subsection_label": "Ecosistema a 360° — modelli, API, SDK, azienda",
+     "title": "Async tools: Claude lavora mentre aspetta i tool lenti",
+     "summary": "Anthropic rende disponibili gli async tools nella Messages API e in beta pubblica in Claude Managed Agents. L'applicazione può dire a Claude che un risultato arriverà dopo, così Claude prosegue con altro lavoro invece di restare bloccato, ad esempio mentre gira una suite di test.",
+     "key_points": [
+      "Disponibili su Claude Opus 4.8 e modelli più recenti.",
+      "Le definizioni dei tool restano uguali: scegli chiamata per chiamata cosa inviare dopo.",
+      "In Managed Agents si attivano alla creazione della sessione.",
+      "Su Bedrock, Google (gestito da Google) e Foundry solo nella Messages API."
+     ],
+     "why": "Per agenti e automazioni da costruire per i clienti, un agente che non si blocca su test o analisi lunghe è più veloce e fa un buon contenuto pratico.",
+     "badge": "ufficiale",
+     "badge_note": "Annuncio sul sito Claude.com e nelle release notes ufficiali della Claude Platform.",
+     "importance": 1,
+     "primary_url": "https://claude.com/resources/articles/async-tools",
+     "sources": [
+      {
+       "name": "Claude.com",
+       "title": "Keep agents working while they wait for tools",
+       "url": "https://claude.com/resources/articles/async-tools",
+       "official": true,
+       "kind": "article",
+       "item_id": "dda578483936",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-10-02",
+     "subsection": "chat",
+     "subsection_label": "Chat (app claude.ai)",
+     "title": "Explore: l'app store degli artifact di Claude per i team",
+     "summary": "Anthropic lancia Explore, una pagina dove i colleghi condividono gli artifact creati con Claude. Puoi usarli così come sono o crearne una versione tua con \"Make your own\". Team ed Enterprise hanno una pagina propria e chiunque può sfogliarne una pubblica.",
+     "key_points": [
+      "In beta su web e desktop; su Enterprise è disattivata di default.",
+      "La pagina pubblica non è disponibile in UE e Regno Unito.",
+      "Un admin può mettere in evidenza gli artifact più utili.",
+      "Una copia può includere file e dati salvati dell'originale: controlla prima di condividere."
+     ],
+     "why": "Puoi trovare ispirazione e partire da artifact già fatti (dashboard, calcolatori) per prototipare in fretta per un cliente o per un contenuto.",
+     "badge": "ufficiale",
+     "badge_note": "Annuncio sul sito Claude.com, ripreso anche su Hacker News (103 punti).",
+     "importance": 1,
+     "primary_url": "https://claude.com/resources/articles/explore-artifacts",
+     "sources": [
+      {
+       "name": "Claude.com",
+       "title": "Find and build on artifacts your coworkers share",
+       "url": "https://claude.com/resources/articles/explore-artifacts",
+       "official": true,
+       "kind": "article",
+       "item_id": "7f620094f3e0",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-10-04",
+     "subsection": "code",
+     "subsection_label": "Claude Code",
+     "title": "Claude Code 2.1.341: setting per header HTTP e molti fix",
+     "summary": "Release con la nuova impostazione customHeadersHelper, un comando che aggiunge header HTTP alle richieste al modello, utile con gateway che richiedono token a breve durata. Include molte correzioni su sessioni in background, MCP remoti e memoria.",
+     "key_points": [
+      "Corretta la memoria che cresceva di oltre un GB con modifiche ripetute a file grandi.",
+      "Risolti task schedulati eseguiti in più sessioni insieme.",
+      "Risolti MCP remoti che richiedevano di nuovo il login.",
+      "Corretti problemi di claude -p con sessioni riprese."
+     ],
+     "why": "Usando Claude Code ogni giorno, i fix su sessioni in background, task schedulati e claude -p toccano direttamente le tue automazioni.",
+     "badge": "ufficiale",
+     "badge_note": "Note di rilascio ufficiali di Claude Code su GitHub (anthropics).",
+     "importance": 2,
+     "primary_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+     "sources": [
+      {
+       "name": "Claude Code (release)",
+       "title": "v2.1.341",
+       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+       "official": true,
+       "kind": "release",
+       "item_id": "7ae425445a98",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-10-05",
+     "subsection": "ecosistema",
+     "subsection_label": "Ecosistema a 360° — modelli, API, SDK, azienda",
+     "title": "Claude Platform: policy sui custom tool e novità Managed Agents",
+     "summary": "Le release notes del 9 dicembre aggiungono policy di permesso ai custom tool in Managed Agents (auto o always_ask) e lanciano gli async tools. Arrivano anche la pausa degli agenti self-hosted e i workload authorization grants in beta.",
+     "key_points": [
+      "Policy auto: il server controlla ogni chiamata; always_ask: approvi tu.",
+      "Le risposte API mostrano always_allow se non c'è policy: aggiorna ant prima di ant apply.",
+      "Admin API in beta per leggere e sostituire l'allowlist IP.",
+      "Pausa di un agente self-hosted con una sola richiesta."
+     ],
+     "why": "Se costruirai agenti per clienti, permessi e identità degli agenti sono le basi per renderli sicuri e vendibili.",
+     "badge": "ufficiale",
+     "badge_note": "Release notes ufficiali della Claude Platform su claude.com.",
+     "importance": 2,
+     "primary_url": "https://platform.claude.com/docs/en/release-notes/overview#december-9-2026",
+     "sources": [
+      {
+       "name": "Release notes Claude Platform",
+       "title": "Claude Platform — release notes — December 9, 2026",
+       "url": "https://platform.claude.com/docs/en/release-notes/overview#december-9-2026",
+       "official": true,
+       "kind": "changelog",
+       "item_id": "452ddaea06fe",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-10-15",
+     "subsection": "ecosistema",
+     "subsection_label": "Ecosistema a 360° — modelli, API, SDK, azienda",
+     "title": "Claude Enterprise supporta le etichette Microsoft Purview (MIP)",
+     "summary": "Claude Enterprise supporta le sensitivity label di Microsoft Purview: puoi bloccare file ed email etichettati nel connettore Microsoft 365 e controllare i file caricati con gli inference hooks. Il security center diventa generalmente disponibile.",
+     "key_points": [
+      "Blocco etichette nel connettore Microsoft 365 e nei componenti Office.",
+      "File checks in beta, disattivati di default.",
+      "Gli ID delle etichette compaiono nel Compliance API Activity Feed.",
+      "La copertura non include tutti i file e le superfici."
+     ],
+     "why": "Rilevante se proporrai agenti AI a grandi aziende con requisiti di conformità.",
+     "badge": "ufficiale",
+     "badge_note": "Annuncio sul sito Claude.com e nelle release notes della Claude Platform.",
+     "importance": 3,
+     "primary_url": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels",
+     "sources": [
+      {
+       "name": "Claude.com",
+       "title": "Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)",
+       "url": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels",
+       "official": true,
+       "kind": "article",
+       "item_id": "ad2356f0b3b1",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "higgsfield",
+   "title": "Higgsfield",
+   "items": [
+    {
+     "id": "2026-12-10-06",
+     "subsection": "",
+     "subsection_label": "",
+     "title": "Higgsfield: come fare l'upscale di un video con l'AI",
+     "summary": "Guida ufficiale all'Upscale di Higgsfield: carichi un video, scegli il modello, imposti risoluzione e frame rate, controlli il costo e generi. I modelli sono quattro e ognuno ha un uso consigliato.",
+     "key_points": [
+      "Modelli: FLUX.3 Upscale, Topaz Starlight Precise, ByteDance Upscale, Topaz Video.",
+      "Esempio: 7 secondi 1080p a 4K con ByteDance Standard, 5,63 crediti (circa 0,28 $).",
+      "Non ripara artefatti AI, deformazioni o compressione pesante.",
+      "I nuovi account ricevono 10 crediti gratuiti."
+     ],
+     "why": "Ti serve per rifinire i video dei clienti e dei tuoi contenuti a costo contenuto, partendo dall'originale e non da copie dei social.",
+     "badge": "ufficiale",
+     "badge_note": "Guida pubblicata sul blog ufficiale Higgsfield; costi indicati dall'azienda.",
+     "importance": 2,
+     "primary_url": "https://higgsfield.ai/blog/how-to-upscale-video-with-ai",
+     "sources": [
+      {
+       "name": "Blog Higgsfield",
+       "title": "How to Upscale Any Video with AI (Step-by-Step)",
+       "url": "https://higgsfield.ai/blog/how-to-upscale-video-with-ai",
+       "official": true,
+       "kind": "article",
+       "item_id": "389c63f9d86d",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-10-07",
+     "subsection": "",
+     "subsection_label": "",
+     "title": "MiniMax H3: dove usarlo e quanto costa sulle varie piattaforme",
+     "summary": "Confronto di Higgsfield tra otto piattaforme che offrono MiniMax H3, modello video che genera clip da 5 a 15 secondi con audio stereo. Cambiano soprattutto risoluzione, controlli e prezzi, non i limiti del modello. Il confronto non classifica la qualità.",
+     "key_points": [
+      "Piani di ingresso da 9 $ (Krea) a 30 $ al mese (PixVerse), prezzi al 7 dicembre.",
+      "Su Higgsfield: Starter 19 $ al mese per 270 crediti, H3 a 2K.",
+      "Leonardo.Ai: H3 a 480p illimitato nel piano Ultimate.",
+      "Fino a 9 immagini, 3 video e 3 audio per generazione."
+     ],
+     "why": "Ti aiuta a scegliere la piattaforma giusta per i video AI dei clienti in base a prezzo e controlli.",
+     "badge": "ufficiale",
+     "badge_note": "Blog ufficiale Higgsfield, che è anche una delle piattaforme confrontate; prezzi dichiarati dall'azienda.",
+     "importance": 2,
+     "primary_url": "https://higgsfield.ai/blog/how-to-access-minimax-h3",
+     "sources": [
+      {
+       "name": "Blog Higgsfield",
+       "title": "How to Access MiniMax H3 in 2026",
+       "url": "https://higgsfield.ai/blog/how-to-access-minimax-h3",
+       "official": true,
+       "kind": "article",
+       "item_id": "34978801e86b",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "elevenlabs",
+   "title": "ElevenLabs",
+   "items": [
+    {
+     "id": "2026-12-10-03",
+     "subsection": "",
+     "subsection_label": "",
+     "title": "ElevenAI: dettatura e appunti di riunione in un'unica app",
+     "summary": "ElevenLabs lancia ElevenAI, app desktop che unisce dettatura in qualsiasi app e note delle riunioni. Usa Scribe v3, il suo modello Speech to Text. A fine riunione produce trascrizione, riassunto, azioni e bozza di follow-up.",
+     "key_points": [
+      "Secondo ElevenLabs, Scribe v3 ha meno errori degli altri modelli testati su 102 lingue.",
+      "Le note sono leggibili da Claude, ChatGPT, Gemini e Codex via MCP.",
+      "Dati salvabili sul dispositivo o sull'infrastruttura ElevenLabs solo se condivisi.",
+      "Dizionario per nomi e termini interni."
+     ],
+     "why": "È uno strumento da provare per verbalizzare le riunioni con i clienti e collegare le note ai tuoi agenti AI via MCP.",
+     "badge": "ufficiale",
+     "badge_note": "Annuncio sul blog ufficiale ElevenLabs; i benchmark sono dichiarati dall'azienda, non verificati.",
+     "importance": 1,
+     "primary_url": "https://elevenlabs.io/blog/elevenai",
+     "sources": [
+      {
+       "name": "Blog ElevenLabs",
+       "title": "Introducing ElevenAI: Building for the hybrid workforce",
+       "url": "https://elevenlabs.io/blog/elevenai",
+       "official": true,
+       "kind": "article",
+       "item_id": "da7d744c1861",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-10-08",
+     "subsection": "",
+     "subsection_label": "",
+     "title": "Urban Company moltiplica per 6 il supporto partner con agenti vocali",
+     "summary": "Urban Company, marketplace di servizi a domicilio, ha costruito agenti vocali su ElevenLabs per supportare i professionisti, spesso poco digitalizzati. L'helpline è diventata un gestore di relazione: supporto, referral, formazione e pianificazione.",
+     "key_points": [
+      "Oltre 30 casi d'uso tra supporto, onboarding e assistenza sul campo.",
+      "Quasi il 70% dei nuovi partner arriva da referral.",
+      "Sette lingue con cambio di lingua a metà conversazione.",
+      "Obiettivo: referral-to-onboarding completo via voce entro sei mesi."
+     ],
+     "why": "È un caso concreto di agente vocale per un'azienda di servizi, da usare come esempio con clienti e nei tuoi contenuti.",
+     "badge": "ufficiale",
+     "badge_note": "Caso studio sul blog ufficiale ElevenLabs; i risultati sono dichiarati da ElevenLabs.",
+     "importance": 2,
+     "primary_url": "https://elevenlabs.io/blog/urbancompany",
+     "sources": [
+      {
+       "name": "Blog ElevenLabs",
+       "title": "Urban Company scales partner support by 6x with voice agents",
+       "url": "https://elevenlabs.io/blog/urbancompany",
+       "official": true,
+       "kind": "article",
+       "item_id": "379f2260c474",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-10-09",
+     "subsection": "",
+     "subsection_label": "",
+     "title": "Great Learning: venditori AI con ElevenAgents e passaggio a un umano",
+     "summary": "Great Learning usa agenti vocali in uscita che contattano gli interessati, valutano il livello e fanno entrare un consulente umano nella stessa chiamata. Dal pilota alla produzione multi-paese in meno di due mesi e mezzo.",
+     "key_points": [
+      "Oltre 15.000 conversazioni da 5 minuti o più, centinaia al giorno.",
+      "Gli agenti gestiscono circa un quinto-un quarto delle chiamate giornaliere.",
+      "Se nessun consulente è libero, la richiamata viene prenotata.",
+      "Chiamate buone: da 5 a 25 minuti."
+     ],
+     "why": "Il modello agente + passaggio all'umano è replicabile per i clienti dell'agenzia che gestiscono molti contatti.",
+     "badge": "ufficiale",
+     "badge_note": "Caso studio sul blog ufficiale ElevenLabs; i numeri sono dichiarati dall'azienda.",
+     "importance": 2,
+     "primary_url": "https://elevenlabs.io/blog/great-learning",
+     "sources": [
+      {
+       "name": "Blog ElevenLabs",
+       "title": "Great Learning builds an AI-assisted salesforce with ElevenAgents",
+       "url": "https://elevenlabs.io/blog/great-learning",
+       "official": true,
+       "kind": "article",
+       "item_id": "5ef91082205a",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "creators",
+   "title": "Dai creator che seguo",
+   "items": [
+    {
+     "id": "2026-12-10-10",
+     "subsection": "Giovanni Beggiato",
+     "subsection_label": "Giovanni Beggiato",
+     "title": "Giovanni Beggiato: i 5 livelli per costruire con Claude Code",
+     "summary": "Video che descrive cinque livelli di uso dell'AI, dalla chat a Claude Code, agenti cloud e sistemi multiagente. Con esempi come l'analisi di estratti conto e la gestione di un preventivo. Una sola fonte, un creator.",
+     "key_points": [
+      "Tratta skill, collegamenti ai programmi aziendali e trigger programmati o a evento.",
+      "Parla di agenti con memoria condivisa e computer sempre acceso.",
+      "Include i modelli senza filtri per testare la sicurezza."
+     ],
+     "why": "Una mappa utile per capire a che livello sei e come presentare ai clienti un percorso di adozione dell'AI.",
+     "badge": "da_verificare",
+     "badge_note": "Una sola fonte non ufficiale: il video del creator Giovanni Beggiato.",
+     "importance": 2,
+     "primary_url": "https://www.youtube.com/watch?v=u003dtkNd38",
+     "sources": [
+      {
+       "name": "YouTube · Giovanni Beggiato",
+       "title": "I 5 livelli per costruire con Claude Code",
+       "url": "https://www.youtube.com/watch?v=u003dtkNd38",
+       "official": false,
+       "kind": "video",
+       "item_id": "899e6f743357",
+       "meta": {
+        "creator": "Giovanni Beggiato",
+        "duration": null
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github",
+   "title": "GitHub: repo e skill per la mia agenzia",
+   "items": [
+    {
+     "id": "2026-12-10-11",
+     "subsection": "claude",
+     "subsection_label": "Skill e tool per Claude",
+     "title": "context-mode: plugin locale che riduce il contesto occupato dai tool",
+     "summary": "Plugin gratuito e locale che tiene fuori dal contesto dell'agente l'output dei tool, usando una sandbox e una ricerca SQLite FTS5. Funziona con Claude Code e altri agenti di coding. Zero telemetria, secondo gli autori.",
+     "key_points": [
+      "35.494 stelle su GitHub, 114 oggi.",
+      "Risparmio del 99% dei byte in contesto: benchmark degli autori.",
+      "Licenza ELv2 (source-available), indicata nel README.",
+      "Il Gateway è un servizio separato con abbonamento."
+     ],
+     "why": "Meno contesto sprecato in Claude Code significa sessioni più lunghe e meno costi: da provare nel tuo flusso quotidiano.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle e date verificate su GitHub; benchmark e funzioni dichiarati dagli autori, non provati.",
+     "importance": 2,
+     "primary_url": "https://github.com/mksglu/context-mode",
+     "sources": [
+      {
+       "name": "GitHub Trending",
+       "title": "mksglu/context-mode",
+       "url": "https://github.com/mksglu/context-mode",
+       "official": false,
+       "kind": "repo",
+       "item_id": "55771da7c444",
+       "meta": {
+        "stars": 35494,
+        "stars_verified": true,
+        "license": "NOASSERTION"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-10-12",
+     "subsection": "agenti",
+     "subsection_label": "Agenti AI e agenti vocali",
+     "title": "Sellbird: piattaforma open source di cold outreach dentro l'agente",
+     "summary": "Sellbird (ex Harvey) trova aziende e decisori, verifica le email, scrive cold email personalizzate, le invia e gestisce le risposte. Gira sul tuo computer con il tuo piano Claude o ChatGPT; di default nulla parte senza la tua approvazione.",
+     "key_points": [
+      "9.959 stelle su GitHub, licenza AGPL-3.0.",
+      "Si collega a Claude Code, Claude desktop e Codex con sellbird connect.",
+      "Versione ospitata annunciata come in arrivo.",
+      "Richiede Python 3.11+."
+     ],
+     "why": "Può diventare un'automazione di acquisizione clienti per la tua agenzia, da valutare con attenzione su approvazioni e conformità.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle e licenza verificate su GitHub; le funzioni sono dichiarate dagli autori, non provate.",
+     "importance": 2,
+     "primary_url": "https://github.com/ethanplusai/sellbird",
+     "sources": [
+      {
+       "name": "GitHub Trending",
+       "title": "ethanplusai/sellbird",
+       "url": "https://github.com/ethanplusai/sellbird",
+       "official": false,
+       "kind": "repo",
+       "item_id": "8f5098fbfdf5",
+       "meta": {
+        "stars": 9959,
+        "stars_verified": true,
+        "license": "AGPL-3.0"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-10-16",
+     "subsection": "social",
+     "subsection_label": "Social e contenuti (IG, TikTok, FB, YouTube, LinkedIn)",
+     "title": "explainer-video: video 3D ed explainer generati con codice",
+     "summary": "Repo che trasforma un prompt in video 1080p con 100 stili in Three.js, WebGL e Canvas, per Claude Code, Codex, Antigravity e Cursor. Dichiara zero costi di API per immagini o video.",
+     "key_points": [
+      "189 stelle, creata il 6 dicembre, licenza MIT.",
+      "Si installa chiedendo all'agente di clonare e leggere SKILL.md.",
+      "Un comando npx trasforma un repo GitHub in video di lancio."
+     ],
+     "why": "Può servirti per produrre video esplicativi per i social a costo zero, da testare prima di proporlo ai clienti.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle, date e licenza verificate su GitHub; funzioni dichiarate dagli autori, non provate.",
+     "importance": 3,
+     "primary_url": "https://github.com/kaomei/explainer-video",
+     "sources": [
+      {
+       "name": "GitHub",
+       "title": "kaomei/explainer-video",
+       "url": "https://github.com/kaomei/explainer-video",
+       "official": false,
+       "kind": "repo",
+       "item_id": "e59d60301b45",
+       "meta": {
+        "stars": 189,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "virali",
+   "title": "Da provare: repo, skill e tool virali (idee per gli Shorts)",
+   "items": [
+    {
+     "id": "2026-12-10-14",
+     "subsection": "connettori",
+     "subsection_label": "Connettori e MCP",
+     "title": "Lenz: app per Claude e ChatGPT che verifica fatti e citazioni",
+     "summary": "Lenz controlla fatti, cifre e citazioni di un testo con fonti indipendenti e dà un verdetto per ogni affermazione. Si collega a Claude o ChatGPT, e ha anche API e server MCP.",
+     "key_points": [
+      "Cosa fa: verdetto per ogni affermazione del testo.",
+      "Come si prova: collegalo dalla directory app di Claude o ChatGPT.",
+      "Costo: 60 verifiche al mese gratis; primo mese Plus gratis da lenz.io/ph entro il 31/12.",
+      "#3 su Product Hunt con 285 voti, dalla ricerca web."
+     ],
+     "why": "Utile per controllare i testi dei post e dei video prima di pubblicarli, e come strumento da mostrare ai clienti.",
+     "badge": "da_verificare",
+     "badge_note": "Una sola fonte non ufficiale (ricerca web); voti Product Hunt riportati come tali.",
+     "importance": 2,
+     "short_hook": "Questa app controlla se l'AI ti sta dicendo cose false.",
+     "primary_url": "https://lenz.io",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "Lenz",
+       "url": "https://lenz.io",
+       "official": false,
+       "kind": "tool",
+       "item_id": "bc8d63f692ee",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-10-17",
+     "subsection": "repo",
+     "subsection_label": "Repo GitHub",
+     "title": "Game-Anything: trasforma un argomento in un gioco nel browser",
+     "summary": "Repo che usa un assistente AI di coding per trasformare qualsiasi argomento da imparare in un gioco interattivo nel browser. Puoi provare 16 giochi già pronti senza installare nulla.",
+     "key_points": [
+      "Cosa fa: crea giochi didattici nel browser.",
+      "Come si prova: giochi su GameHub (agx.cool); per crearne uno clona il repo, npm install, node harness/cli/ga.mjs --help (Node.js 20.10+).",
+      "Costo: gratis, licenza MIT.",
+      "Con Claude Code: bash scripts/install.sh <workspace>."
+     ],
+     "why": "Piacerà a chi segue contenuti sull'imparare con l'AI e può diventare un formato formativo per clienti professionisti.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle (5.073), data e licenza verificate su GitHub; funzioni dichiarate dagli autori e dalla ricerca web.",
+     "importance": 3,
+     "short_hook": "Trasforma qualsiasi argomento in un gioco. Gratis.",
+     "primary_url": "https://github.com/HKUDS/Game-Anything",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "Game-Anything",
+       "url": "https://github.com/HKUDS/Game-Anything",
+       "official": false,
+       "kind": "repo",
+       "item_id": "5ae43d85de2f",
+       "meta": {
+        "stars": 5073,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "collected": 47,
+  "stories": 16,
+  "discarded": 29,
+  "dropped_broken_links": [
+   "Cora by Canva: un assistente AI che crea progetti da un prompt"
+  ],
+  "source_errors": [],
+  "window_hours": 27,
+  "model": "sonnet",
+  "checks": {
+   "links_tested": 17,
+   "links_ok": 16,
+   "links_unverifiable": 0,
+   "repos_verified": 4,
+   "badges": {
+    "ufficiale": 10,
+    "da_verificare": 2,
+    "dal_repo": 4
+   },
+   "write_attempts": 1
+  },
+  "claude": {
+   "selezione": {
+    "secs": 8.6,
+    "turns": 2,
+    "input_tokens": 18276,
+    "cache_read_tokens": 0,
+    "output_tokens": 1258,
+    "equivalent_api_usd": 0.08567999999999999
+   },
+   "scrittura": {
+    "secs": 83.0,
+    "turns": 3,
+    "input_tokens": 30061,
+    "cache_read_tokens": 28775,
+    "output_tokens": 13076,
+    "equivalent_api_usd": 0.2538735,
+    "attempts": 1
+   },
+   "scelte": {
+    "secs": 10.3,
+    "turns": 2,
+    "input_tokens": 16977,
+    "cache_read_tokens": 0,
+    "output_tokens": 1147,
+    "equivalent_api_usd": 0.079374
+   }
+  }
+ }
+}
