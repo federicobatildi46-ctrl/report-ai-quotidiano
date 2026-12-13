@@ -1,0 +1,459 @@
+{
+ "title": "Report automatico notizie e aggiornamenti AI",
+ "date": "2026-12-13",
+ "generated_at": "2026-12-13T05:33:27.340219+00:00",
+ "reading_minutes": 6,
+ "in_breve": [
+  "Higgsfield spiega tre modi per aggiungere la generazione video a una pipeline di agenti Claude: MCP, API o CLI; un clip Happy Wan da 10 secondi costa 1 dollaro via API.",
+  "Il plugin gratuito context-mode per Claude Code è primo su GitHub Trending con oltre 38.000 stelle: riduce i dati dei comandi lunghi tenuti in memoria.",
+  "Nick Saraev invita a prezzare le automazioni sul costo del problema del cliente, non sulle ore: un'automazione da 500 dollari al mese può valerne 36.000 l'anno."
+ ],
+ "picks": {
+  "linkedin": {
+   "item_id": "2026-12-13-09",
+   "score": 6,
+   "hook": "Quando un manager lascia l'azienda, se ne va anche il suo know-how. E il nuovo assunto ricomincia con mesi di affiancamento.",
+   "why": "Parla a titolari di PMI: perdita di know-how e tempo di inserimento dei nuovi. Facile da riconoscere e da inoltrare al socio.",
+   "target": "titolari di PMI con 10-20 persone che temono di perdere il know-how",
+   "pain": "Quando una persona chiave se ne va, le sue conoscenze vanno via con lei e il nuovo assunto richiede mesi di affiancamento.",
+   "angle": "Parti dal problema: la conoscenza vive nella testa di poche persone. Racconta l'idea del Company Brain, dove il nuovo assunto fa domande invece di affiancarsi per mesi. Chiudi con cosa verificare domani in azienda.",
+   "caveat": "Una sola fonte non ufficiale (opinione di Riccardo Belli Contarini): nessun numero verificato. Controlla le affermazioni su dati in cloud europeo, chiavi di encryption e cambio modello prima di citarle. Il post va presentato come tesi, non come risultato.",
+   "alternatives": [
+    {
+     "item_id": "2026-12-13-03",
+     "reason": "Caso concreto con costi in crediti, ma parla solo ad agenti immobiliari.",
+     "title": "Higgsfield Property Studio: video immobiliari da planimetria e foto"
+    },
+    {
+     "item_id": "2026-12-13-04",
+     "reason": "Utile sui prezzi, ma parla ad agenzie di automazione, non alla nicchia.",
+     "title": "Nick Saraev: prezzare le automazioni sul valore, non sulle ore"
+    }
+   ],
+   "title": "Riccardo Belli Contarini: il Company Brain evita di perdere il know-how aziendale",
+   "badge": "da_verificare",
+   "section": "creators"
+  },
+  "short": {
+   "item_id": "2026-12-13-10",
+   "score": 7,
+   "hook": "Paghi ChatGPT, Claude e Copilot? Usali tutti insieme da un solo posto.",
+   "why": "Gratis, open source, con 48.183 stelle. Si capisce subito, si prova con un comando e il tema del risparmio spinge a chiedere il link.",
+   "title": "magpie: un solo punto per gli abbonamenti AI che già paghi",
+   "badge": "dal_repo",
+   "section": "virali"
+  }
+ },
+ "sections": [
+  {
+   "id": "claude",
+   "title": "Universo Claude",
+   "items": []
+  },
+  {
+   "id": "higgsfield",
+   "title": "Higgsfield",
+   "items": [
+    {
+     "id": "2026-12-13-01",
+     "subsection": "",
+     "subsection_label": "",
+     "title": "Higgsfield: come aggiungere la generazione video a una pipeline di agenti Claude",
+     "summary": "Higgsfield descrive tre modi per inserire un passaggio di generazione video in una pipeline con agenti Claude: server MCP, API come strumento personalizzato o CLI usata da Claude Code. Claude scrive il prompt, controlla il prezzo, invia il lavoro e attende il clip.",
+     "key_points": [
+      "Un clip Happy Wan da 10 secondi a 720p costa 1 dollaro via API.",
+      "MCP e CLI usano i crediti del piano; l'API usa un saldo prepagato in dollari (minimo 5).",
+      "La generazione è asincrona: si riceve un request ID e si controlla lo stato.",
+      "I file restano disponibili 7 giorni: scaricali subito; i lavori falliti non si pagano."
+     ],
+     "why": "Ti serve per costruire agenti che producono video in automatico per i clienti dell'agenzia, partendo dalla CLI che già usi con Claude Code.",
+     "badge": "ufficiale",
+     "badge_note": "Guida pubblicata sul blog ufficiale Higgsfield; non confermata da fonti indipendenti.",
+     "importance": 1,
+     "primary_url": "https://higgsfield.ai/blog/ai-video-generation-claude-agent-pipeline",
+     "sources": [
+      {
+       "name": "Blog Higgsfield",
+       "title": "How to Add AI Video Generation to a Claude Agent Pipeline",
+       "url": "https://higgsfield.ai/blog/ai-video-generation-claude-agent-pipeline",
+       "official": true,
+       "kind": "article",
+       "item_id": "8392687a862b",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-13-03",
+     "subsection": "",
+     "subsection_label": "",
+     "title": "Higgsfield Property Studio: video immobiliari da planimetria e foto",
+     "summary": "Property Studio (in Beta) trasforma una planimetria e una foto per stanza in un tour narrato da 45 secondi a 4 minuti. Si esporta in 9:16 per Reels, TikTok e Shorts, senza videomaker.",
+     "key_points": [
+      "Un tour costa in media 1.500–2.000 crediti; consigliato un piano da almeno 2.000 al mese.",
+      "Flash Tour parte da 121 crediti per 2 foto; Enhance e Virtual Staging sotto i 20.",
+      "Formato, durata e risoluzione non si cambiano a progetto avviato.",
+      "I sottotitoli non sono inclusi: vanno aggiunti prima di pubblicare."
+     ],
+     "why": "È un servizio concreto da proporre ad agenti immobiliari come video ads per social, e una guida da trasformare in contenuto.",
+     "badge": "ufficiale",
+     "badge_note": "Guida sul blog ufficiale Higgsfield; costi e etichette possono cambiare perché lo strumento è in Beta.",
+     "importance": 2,
+     "primary_url": "https://higgsfield.ai/blog/how-to-make-real-estate-video-ads-with-ai",
+     "sources": [
+      {
+       "name": "Blog Higgsfield",
+       "title": "How to Make Real Estate Video Ads with AI",
+       "url": "https://higgsfield.ai/blog/how-to-make-real-estate-video-ads-with-ai",
+       "official": true,
+       "kind": "article",
+       "item_id": "2b342e8cb7f1",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-13-08",
+     "subsection": "",
+     "subsection_label": "",
+     "title": "Workflow video AI per agenzie social: Runway, Higgsfield, Luma, Firefly, Invideo",
+     "summary": "Higgsfield confronta cinque piattaforme per un workflow di produzione video AI in 10 passi, dal brief all'annuncio pubblicato. Le differenze principali sono archiviazione del brand, editing, controlli prima della pubblicazione e pubblicazione degli ads.",
+     "key_points": [
+      "Piani d'ingresso da 9,99 a 30 dollari al mese; Higgsfield Starter 19 dollari per 270 crediti.",
+      "Virality Predictor di Higgsfield valuta clip fino a 15 secondi prima di pubblicare.",
+      "Runway Ads pubblica su Meta, Google e TikTok; Higgsfield Ads Studio su Meta Ads.",
+      "Non sono stati generati video di prova: nessuna classifica sulla qualità."
+     ],
+     "why": "Ti dà un confronto per scegliere gli strumenti dell'agenzia, tenendo conto che l'autore è Higgsfield stessa.",
+     "badge": "ufficiale",
+     "badge_note": "Guida del blog ufficiale Higgsfield, che confronta anche concorrenti: prezzi verificati dall'autore all'11/12/2026.",
+     "importance": 3,
+     "primary_url": "https://higgsfield.ai/blog/ai-video-production-workflow-social-media-agencies",
+     "sources": [
+      {
+       "name": "Blog Higgsfield",
+       "title": "AI Video Production Workflow for Social Media Agencies (Step-by-Step)",
+       "url": "https://higgsfield.ai/blog/ai-video-production-workflow-social-media-agencies",
+       "official": true,
+       "kind": "article",
+       "item_id": "4e81cfedeee5",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "elevenlabs",
+   "title": "ElevenLabs",
+   "items": []
+  },
+  {
+   "id": "creators",
+   "title": "Dai creator che seguo",
+   "items": [
+    {
+     "id": "2026-12-13-04",
+     "subsection": "Nick Saraev",
+     "subsection_label": "Nick Saraev",
+     "title": "Nick Saraev: prezzare le automazioni sul valore, non sulle ore",
+     "summary": "Secondo Nick Saraev, un'automazione da 500 dollari al mese di tempo risparmiato può valerne 36.000 l'anno, se si conta anche il fatturato perso. Propone di far dire al cliente quanto costa il problema e di chiedere una quota di quel valore.",
+     "key_points": [
+      "Esempio: 500 dollari al mese di ore risparmiate più 30.000 di ricavi persi.",
+      "Se il valore è risparmio, chiede fino al 50%; se è ricavo, il 20–30%.",
+      "Per un problema da 36.000 dollari indica 7.000–10.000 dollari l'anno.",
+      "Il 30% di ricavi persi è una sua stima, non un dato."
+     ],
+     "why": "Ti aiuta a impostare i prezzi dell'agenzia sul valore per il cliente e dà spunto per un post LinkedIn.",
+     "badge": "da_verificare",
+     "badge_note": "Una sola fonte non ufficiale: opinione e stime di Nick Saraev su LinkedIn; il post rimanda a un suo corso.",
+     "importance": 2,
+     "primary_url": "https://www.linkedin.com/posts/nick-saraev_a-500-automation-is-usually-a-36000-automation-activity-7537532860099084288-t_J8",
+     "sources": [
+      {
+       "name": "LinkedIn · Nick Saraev",
+       "title": "Nick Saraev: A $500 automation is usually a $36,000 automation. Let me explain. Say you build…",
+       "url": "https://www.linkedin.com/posts/nick-saraev_a-500-automation-is-usually-a-36000-automation-activity-7537532860099084288-t_J8",
+       "official": false,
+       "kind": "post",
+       "item_id": "f2a9bee8a6bf",
+       "meta": {
+        "creator": "Nick Saraev"
+       },
+       "link": "non_verificabile"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-13-09",
+     "subsection": "Riccardo Belli Contarini",
+     "subsection_label": "Riccardo Belli Contarini",
+     "title": "Riccardo Belli Contarini: il Company Brain evita di perdere il know-how aziendale",
+     "summary": "Riccardo Belli Contarini sostiene che quando un manager lascia l'azienda se ne va anche il suo know-how. Il Company Brain tiene i dati nel cloud dell'azienda in Europa e permette di cambiare modello (Claude, ChatGPT o open source).",
+     "key_points": [
+      "Mantra: \"Il dato si possiede, l'intelligenza si affitta\".",
+      "Le chiavi di encryption restano all'IT dell'azienda.",
+      "Un nuovo assunto può fare domande al Brain invece di mesi di affiancamento.",
+      "Tema presentato a Digital Connect, Bolzano."
+     ],
+     "why": "Ti dà un argomento di vendita per imprenditori: proteggere la conoscenza aziendale, utile per un post o un'offerta.",
+     "badge": "da_verificare",
+     "badge_note": "Una sola fonte non ufficiale (post LinkedIn del creator): è la sua opinione e presentazione del suo approccio.",
+     "importance": 3,
+     "primary_url": "https://www.linkedin.com/posts/riccardobellicontarini_il-tuo-manager-migliore-si-dimette-luned%C3%AC-activity-7537486214061481984-Erew",
+     "sources": [
+      {
+       "name": "LinkedIn · Riccardo Belli Contarini",
+       "title": "Riccardo Belli Contarini: Il tuo manager migliore si dimette lunedì. Il suo know-how esce dalla porta insi…",
+       "url": "https://www.linkedin.com/posts/riccardobellicontarini_il-tuo-manager-migliore-si-dimette-luned%C3%AC-activity-7537486214061481984-Erew",
+       "official": false,
+       "kind": "post",
+       "item_id": "dddb8dacdf34",
+       "meta": {
+        "creator": "Riccardo Belli Contarini"
+       },
+       "link": "non_verificabile"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github",
+   "title": "GitHub: repo e skill per la mia agenzia",
+   "items": [
+    {
+     "id": "2026-12-13-11",
+     "subsection": "video",
+     "subsection_label": "Video editing e caroselli",
+     "title": "unparalleled-motion-design: skill per far dirigere video motion graphics agli agenti",
+     "summary": "Skill alpha per Claude Code e altri agenti che li guida a creare video motion graphics invece di semplici slideshow. Ricerca il prodotto, pianifica ogni inquadratura e controlla il file finale.",
+     "key_points": [
+      "Usa Remotion per impostazione predefinita; richiede Node 20 o successivo.",
+      "Include il comando `/polish` che rifà un video già creato.",
+      "Stato alpha; licenza MIT, repo creata oggi con 31 stelle."
+     ],
+     "why": "Può servire a produrre video promozionali meno anonimi per i clienti, anche se è ancora molto nuova.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle e licenza verificate su GitHub; le funzioni sono dichiarate dagli autori e la repo è in alpha.",
+     "importance": 3,
+     "primary_url": "https://github.com/Phantom-Con-Artist/unparalleled-motion-design",
+     "sources": [
+      {
+       "name": "GitHub",
+       "title": "Phantom-Con-Artist/unparalleled-motion-design",
+       "url": "https://github.com/Phantom-Con-Artist/unparalleled-motion-design",
+       "official": false,
+       "kind": "repo",
+       "item_id": "5a9f01992155",
+       "meta": {
+        "stars": 31,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "virali",
+   "title": "Da provare: repo, skill e tool virali (idee per gli Shorts)",
+   "items": [
+    {
+     "id": "2026-12-13-02",
+     "subsection": "skill",
+     "subsection_label": "Skill e plugin per Claude",
+     "title": "context-mode: plugin gratuito che alleggerisce la memoria di Claude Code",
+     "summary": "context-mode è un plugin gratuito per Claude Code che tiene fuori dalla memoria dell'AI i risultati troppo lunghi dei comandi, così le sessioni durano più a lungo. Il README dichiara una riduzione mediana del 99,4% dei dati.",
+     "key_points": [
+      "Cosa fa: filtra gli output lunghi dei comandi prima che entrino nel contesto.",
+      "Come si prova: `claude plugin marketplace add mksglu/context-mode`, poi `claude plugin install context-mode@context-mode`; riavvia e lancia `/ctx-doctor`.",
+      "Costo: gratis, licenza Elastic 2.0; serve Node 24.15 o successivo.",
+      "Stelle verificate su GitHub: 38.066; il dato del 99,4% è dichiarato dagli autori."
+     ],
+     "why": "Lo usi ogni giorno con Claude Code: sessioni più lunghe significano meno interruzioni e un bel contenuto da mostrare a chi ti segue.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle e date verificate su GitHub; la riduzione del 99,4% è dichiarata dagli autori, non provata. Licenza Elastic 2.0 indicata dalla ricerca web.",
+     "importance": 1,
+     "short_hook": "Questo plugin gratuito fa durare molto di più le sessioni di Claude Code.",
+     "primary_url": "https://github.com/mksglu/context-mode",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "context-mode",
+       "url": "https://github.com/mksglu/context-mode",
+       "official": false,
+       "kind": "repo",
+       "item_id": "3c5996df3e8c",
+       "meta": {
+        "stars": 38066,
+        "stars_verified": true,
+        "license": "NOASSERTION"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-13-06",
+     "subsection": "skill",
+     "subsection_label": "Skill e plugin per Claude",
+     "title": "No Slop UI: skill gratuita per migliorare l'interfaccia creata dagli agenti",
+     "summary": "No Slop UI è una skill gratuita per Claude Code e Codex che raccoglie in un file le correzioni di design che l'autore ripeteva agli agenti. Dichiara di guidarli verso interfacce che rendono subito visibili le informazioni importanti.",
+     "key_points": [
+      "Come si prova: `npx skills@1.10.1 add https://github.com/LeoStehlik/no-slop-ui --skill no-slop-ui`.",
+      "Serve Node.js 22.20 o più recente; esiste anche una versione per OpenClaw.",
+      "Si può provare anche solo copiando il prompt d'esempio, senza installare.",
+      "Su Hacker News ha 149 punti."
+     ],
+     "why": "Puoi usarla per rendere più curati i siti che costruisci per i clienti e farne un confronto prima/dopo da pubblicare.",
+     "badge": "da_verificare",
+     "badge_note": "Una sola fonte non ufficiale (post dell'autore su Show HN); i risultati sono dichiarati da lui, non verificati.",
+     "importance": 2,
+     "short_hook": "Questa skill gratuita smette di far fare agli agenti interfacce brutte.",
+     "primary_url": "https://no-slop-ui.dev/",
+     "sources": [
+      {
+       "name": "Show HN",
+       "title": "Show HN: No Slop UI",
+       "url": "https://no-slop-ui.dev/",
+       "official": false,
+       "kind": "article",
+       "item_id": "d6d51e004f01",
+       "meta": {
+        "points": 149,
+        "comments": "https://news.ycombinator.com/item?id=50865101"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-13-07",
+     "subsection": "app",
+     "subsection_label": "App e tool AI",
+     "title": "LobsterAI: app desktop open source con agente AI sul tuo computer",
+     "summary": "LobsterAI è un'app desktop open source con un agente che legge file, usa il browser, modifica Word, Excel e PowerPoint ed esegue attività programmate. Si controlla anche da mobile e Telegram.",
+     "key_points": [
+      "Cosa fa: lavora su file, browser e documenti Office, con attività programmate.",
+      "Come si prova: scarica da Releases (Windows o Mac); in Impostazioni → Custom Model aggiungi chiave o modello locale (Ollama, LM Studio).",
+      "Costo: gratis (MIT); con chiavi proprie paghi il provider.",
+      "Stelle e licenza verificate su GitHub: 6.621, MIT."
+     ],
+     "why": "Piace a chi vuole un assistente che automatizza lavoro d'ufficio, ed è un'idea per automazioni da mostrare a professionisti.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle e licenza verificate su GitHub; le funzioni sono dichiarate dagli autori, non provate.",
+     "importance": 2,
+     "short_hook": "Un agente AI gratis che usa il tuo computer al posto tuo.",
+     "primary_url": "https://github.com/netease-youdao/LobsterAI",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "LobsterAI",
+       "url": "https://github.com/netease-youdao/LobsterAI",
+       "official": false,
+       "kind": "repo",
+       "item_id": "f33ac995b232",
+       "meta": {
+        "stars": 6621,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-13-10",
+     "subsection": "repo",
+     "subsection_label": "Repo GitHub",
+     "title": "magpie: un solo punto per gli abbonamenti AI che già paghi",
+     "summary": "magpie riunisce gli abbonamenti AI già attivi (ChatGPT, Claude, Copilot) in un unico punto. Quando uno finisce la quota passa al successivo, e permette di usare un piano in un altro agente.",
+     "key_points": [
+      "Come si prova: scarica da usemagpie.ai o esegui `curl -fsSL https://usemagpie.ai/install.sh | sh`.",
+      "Poi: Providers → Add provider, e scegli il modello per ogni agente in Agents.",
+      "Costo: gratis (MIT); servono gli abbonamenti già attivi.",
+      "Su GitHub: 48.183 stelle e licenza MIT, repo creata a settembre 2026."
+     ],
+     "why": "Ti fa sfruttare meglio gli abbonamenti che già paghi e funziona bene come contenuto Short sul risparmio.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle, date e licenza verificate su GitHub; le funzioni sono dichiarate dagli autori, non provate.",
+     "importance": 3,
+     "short_hook": "Finisce la quota di un abbonamento AI? Questo tool passa al prossimo.",
+     "primary_url": "https://github.com/yetone/magpie",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "magpie",
+       "url": "https://github.com/yetone/magpie",
+       "official": false,
+       "kind": "repo",
+       "item_id": "1569642c5401",
+       "meta": {
+        "stars": 48183,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "collected": 29,
+  "stories": 10,
+  "discarded": 18,
+  "dropped_broken_links": [
+   "Giovanni Beggiato: live su una Company Brain per un'azienda di 70 persone"
+  ],
+  "source_errors": [],
+  "window_hours": 26,
+  "model": "sonnet",
+  "checks": {
+   "links_tested": 11,
+   "links_ok": 8,
+   "links_unverifiable": 2,
+   "repos_verified": 4,
+   "badges": {
+    "ufficiale": 3,
+    "da_verificare": 3,
+    "dal_repo": 4
+   },
+   "write_attempts": 1
+  },
+  "claude": {
+   "selezione": {
+    "secs": 5.9,
+    "turns": 2,
+    "input_tokens": 16508,
+    "cache_read_tokens": 0,
+    "output_tokens": 845,
+    "equivalent_api_usd": 0.074478
+   },
+   "scrittura": {
+    "secs": 31.9,
+    "turns": 2,
+    "input_tokens": 18576,
+    "cache_read_tokens": 0,
+    "output_tokens": 4906,
+    "equivalent_api_usd": 0.12336,
+    "attempts": 1
+   },
+   "scelte": {
+    "secs": 10.8,
+    "turns": 2,
+    "input_tokens": 15345,
+    "cache_read_tokens": 0,
+    "output_tokens": 1298,
+    "equivalent_api_usd": 0.074356
+   }
+  }
+ }
+}
