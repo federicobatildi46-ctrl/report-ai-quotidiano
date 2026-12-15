@@ -1,0 +1,20 @@
+[
+ {
+  "role": "user",
+  "text": "Rendi l'hook più accattivante",
+  "at": "2026-12-15T14:39:41+00:00"
+ },
+ {
+  "role": "assistant",
+  "text": "Ho aperto con una presa di posizione (coerente con la variante B dell'esperimento): rompe l'idea che serva un ingegnere, quindi crea uno stacco che ferma lo scroll. Subito dopo arrivano i numeri di ElevenLabs, che danno specificità e prova. Tutto il resto del post è rimasto uguale.",
+  "post": "Per avere un agente AI in azienda non ti serve un ingegnere. 🤖\n\nElevenLabs gestisce oltre 30.000 ticket al mese e ne risolve il 68% senza nessuno dietro. A seguirlo sono 6 persone, nessuna ingegnere.\n\nOra fai il conto per il tuo studio, amico. Se ogni giorno qualcuno del team risponde alle stesse domande, sono ore che non fatturi. 📊\n\nL'ha raccontato ElevenLabs sul proprio supporto clienti, con il suo \"collega AI\" chiamato Architect.\n\nEcco cosa fa, in 3 punti:\n\n→ Obiettivo: gli dai un traguardo, ad esempio un tasso di risoluzione più alto.\n→ Proposte: analizza cosa succede nelle conversazioni e propone modifiche, provate prima in conversazioni simulate.\n→ Approvazione: il team controlla ogni cambio prima che parta. Propone l'AI, firma l'uomo.\n\nRisultato dichiarato da ElevenLabs: 260 aggiornamenti all'agente da agosto, fatti da persone non tecniche.\n\n⚠️ Chiariamo i limiti. Sono i loro numeri, sul loro supporto, e non li ho verificati in modo indipendente. Io Architect non l'ho ancora provato: la prima cosa che testerò è quanto tempo serve per partire con un caso piccolo.\n\nPerché conta per te, che leggi il mio post? 👇\n\nSe hai uno studio o un'attività con 10-20 persone, probabilmente ti riconosci qui (sono stime mie, da verificare sul tuo caso):\n\n→ 5-8 ore a settimana del team a rispondere alle stesse richieste\n→ 1 chiamata su 10 che resta senza risposta nelle ore di punta\n→ 2-3 ore a settimana a richiamare chi ha scritto e non ha avuto risposta\n\nCon un sistema su misura, costruito con Claude Code e agenti AI, il tempo in meno può arrivare al 40-60%. Per chi perde 6 ore a settimana sono circa 10-15 ore al mese restituite. ✅\n\nSono stime indicative: solo un'analisi del tuo caso toglie ogni dubbio.\n\nSe vuoi capire come si farebbe nella tua attività, scrivimi in DM.\n\nQuante ore a settimana il tuo team passa a rispondere alle stesse richieste? Scrivimi un numero nei commenti.\n\n#AgentiAI #IntelligenzaArtificiale #ElevenLabs #PMI #Automazione #ClaudeCode",
+  "changes": [
+   "Hook: da dato nudo a presa di posizione (\"non ti serve un ingegnere\") con tesi contrarian",
+   "Numeri di ElevenLabs (30.000 ticket, 68%, 6 persone) spostati subito sotto la tesi come prova",
+   "Ripetizione tolta: \"È quello che ha raccontato ElevenLabs\" diventa \"L'ha raccontato ElevenLabs\""
+  ],
+  "chars": 1977,
+  "too_long": false,
+  "at": "2026-12-15T14:39:41+00:00"
+ }
+]
