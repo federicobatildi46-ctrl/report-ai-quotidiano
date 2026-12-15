@@ -1,0 +1,573 @@
+{
+ "title": "Report automatico notizie e aggiornamenti AI",
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15T05:33:37.976195+00:00",
+ "reading_minutes": 7,
+ "in_breve": [
+  "Claude può creare widget personalizzati per la Home Screen del telefono; Claude Enterprise riceve un model router (Auto) in beta.",
+  "Kling 4.5 arriva in esclusiva su Higgsfield: video fino a 45 secondi, più scene e audio nativo, con bozza 480p per testare.",
+  "ElevenLabs lancia Dubbing v2.5, che doppia in oltre 90 lingue anche le canzoni, e potenzia ElevenAgents Architect con modalità auto-miglioramento."
+ ],
+ "picks": {
+  "linkedin": {
+   "item_id": "2026-12-15-08",
+   "score": 7,
+   "hook": "Un agente di supporto gestisce oltre 30.000 ticket al mese e ne risolve il 68% senza nessuno dietro. Il tuo studio quanti ne risolve da solo?",
+   "why": "Numeri reali su un agente che risolve richieste dei clienti, con approvazione umana: aggancia il pilastro PMI e un conto traducibile in ore per 10-20 persone.",
+   "target": "titolari di PMI con 10-20 persone che rispondono a mano a clienti",
+   "pain": "Il team perde ore a rispondere sempre alle stesse richieste e le chiamate e i messaggi dei clienti restano indietro.",
+   "angle": "Dal tempo perso in richieste ripetitive al caso ElevenLabs: 68% di ticket risolti end to end, con il team che approva ogni modifica. Un sistema su misura può fare lo stesso, con controllo umano. Variante A (hook notizia).",
+   "caveat": "",
+   "alternatives": [
+    {
+     "item_id": "2026-12-15-07",
+     "reason": "Doppiaggio in 90 lingue con numeri: utile per chi vuole localizzare video.",
+     "title": "ElevenLabs Dubbing v2.5: doppiaggio che mantiene l'emozione e canta"
+    },
+    {
+     "item_id": "2026-12-15-04",
+     "reason": "Routing tra modelli a costo neutro: aggancio costi, ma solo Enterprise.",
+     "title": "Claude Enterprise: model router Auto sceglie Haiku, Sonnet od Opus 5.5"
+    }
+   ],
+   "title": "ElevenAgents Architect: modalità auto-miglioramento, obiettivi e report",
+   "badge": "ufficiale",
+   "section": "elevenlabs"
+  },
+  "short": {
+   "item_id": "2026-12-15-11",
+   "score": 7,
+   "hook": "Trasforma una tua idea in un diagramma interattivo, gratis, in un file.",
+   "why": "Skill gratuita (Apache-2.0) con risultato visivo immediato e facile da provare; l'idea del link nei commenti funziona bene.",
+   "title": "Archify: skill che trasforma un'idea in un diagramma HTML interattivo",
+   "badge": "dal_repo",
+   "section": "virali"
+  }
+ },
+ "sections": [
+  {
+   "id": "claude",
+   "title": "Universo Claude",
+   "items": [
+    {
+     "id": "2026-12-15-01",
+     "subsection": "chat",
+     "subsection_label": "Chat (app claude.ai)",
+     "title": "Claude crea widget personalizzati per la Home Screen del telefono",
+     "summary": "Ora puoi chiedere a Claude di costruire widget per iPhone e Android, ad esempio per preparare una riunione o seguire un conto alla rovescia di lancio. Claude può leggere dati da un'app collegata e il widget si aggiorna anche ad app chiusa. La funzione è in beta.",
+     "key_points": [
+      "Richiede iOS 26.4 o successivo, oppure Android 12 o successivo.",
+      "Si aggiorna ogni 15-60 minuti; dopo 7 giorni senza aprire l'app si ferma.",
+      "Creazione e richieste dei widget contano nei limiti del tuo piano.",
+      "Non si possono condividere; la maggior parte dei connettori salute e finanza non è supportata."
+     ],
+     "why": "Puoi mostrare ai clienti dell'agenzia widget su misura creati con un solo prompt, e farne un contenuto video semplice da replicare.",
+     "badge": "ufficiale",
+     "badge_note": "Annuncio sul sito ufficiale Claude.com; funzione dichiarata in beta.",
+     "importance": 1,
+     "primary_url": "https://claude.com/resources/articles/make-widgets",
+     "sources": [
+      {
+       "name": "Claude.com",
+       "title": "Make your own phone widgets with Claude",
+       "url": "https://claude.com/resources/articles/make-widgets",
+       "official": true,
+       "kind": "article",
+       "item_id": "deab746a422b",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-15-03",
+     "subsection": "code",
+     "subsection_label": "Claude Code",
+     "title": "Claude Code v2.1.347: /eval-builder, protezione di rm e login aziendale",
+     "summary": "La release aggiunge /eval-builder (beta sui piani a pagamento) per testare /code-review sulle tue vecchie pull request. Arriva un controllo che impedisce rm sulla home, sul disco intero o su cartelle di sistema. Ci sono anche molte correzioni su auto mode, MCP e /compact.",
+     "key_points": [
+      "Se auto mode blocca un'azione: ctrl+x y per consentirla sempre, ctrl+x o una volta.",
+      "Il blocco di rm vale su macOS, Linux e WSL, non sui self-hosted runner.",
+      "/desktop e claude --desktop ora funzionano anche con API key o account Console.",
+      "Le MCP tasks si disattivano con CLAUDE_CODE_DISABLE_MCP_TASKS=1."
+     ],
+     "why": "Uso Claude Code ogni giorno: il blocco di rm e i permessi in auto mode rendono più sicure le automazioni che preparo per i clienti.",
+     "badge": "ufficiale",
+     "badge_note": "Note di rilascio ufficiali nel repository anthropics di Claude Code.",
+     "importance": 2,
+     "primary_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+     "sources": [
+      {
+       "name": "Claude Code (release)",
+       "title": "v2.1.347",
+       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+       "official": true,
+       "kind": "release",
+       "item_id": "737ae61bd9ce",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-15-04",
+     "subsection": "chat",
+     "subsection_label": "Chat (app claude.ai)",
+     "title": "Claude Enterprise: model router Auto sceglie Haiku, Sonnet od Opus 5.5",
+     "summary": "Il model router è in beta per Claude Enterprise. Una volta attivato dall'admin, Auto diventa il default e sceglie modello e livello di sforzo leggendo il primo messaggio della chat. Nei test di Anthropic il costo complessivo è rimasto circa neutro.",
+     "key_points": [
+      "Haiku 5.5 per compiti brevi, Sonnet 5.5 per il lavoro quotidiano, Opus 5.5 per analisi e strategia.",
+      "Dopo la scelta la chat resta sullo stesso modello per sfruttare la prompt cache.",
+      "Nessun costo aggiuntivo: si paga il modello scelto alla tariffa standard.",
+      "Chi usava già modelli piccoli ha tendenzialmente pagato un po' di più."
+     ],
+     "why": "È un esempio concreto di routing tra modelli per costo e qualità, utile da spiegare o replicare negli agenti AI per i clienti.",
+     "badge": "ufficiale",
+     "badge_note": "Annuncio sul sito ufficiale Claude.com; i dati sui costi vengono dai test di Anthropic.",
+     "importance": 2,
+     "primary_url": "https://claude.com/resources/articles/auto-model-router",
+     "sources": [
+      {
+       "name": "Claude.com",
+       "title": "Introducing a model router for Claude Enterprise",
+       "url": "https://claude.com/resources/articles/auto-model-router",
+       "official": true,
+       "kind": "article",
+       "item_id": "e71d04b4347b",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-15-05",
+     "subsection": "ecosistema",
+     "subsection_label": "Ecosistema a 360° — modelli, API, SDK, azienda",
+     "title": "Plugins API di Claude Platform esce dalla beta",
+     "summary": "La Plugins API non richiede più l'header beta ce-plugins-2026-09-01, ma serve un header anthropic-version valido. Le organizzazioni Enterprise possono usarla per fare l'inventario dei plugin, pubblicare nuove versioni dalle proprie pipeline e controllare chi li usa.",
+     "key_points": [
+      "I valori di content_scan.reason ora usano underscore, ad esempio credential_exposure.",
+      "Gli SDK e la CLI ant che inviano l'header ricevono ancora i trattini.",
+      "Controlla il codice che confronta questi valori prima di aggiornare."
+     ],
+     "why": "Se automatizzi plugin per un cliente Enterprise, devi verificare i confronti sui valori prima di aggiornare.",
+     "badge": "ufficiale",
+     "badge_note": "Release notes ufficiali di Claude Platform.",
+     "importance": 2,
+     "primary_url": "https://platform.claude.com/docs/en/release-notes/overview#december-14-2026",
+     "sources": [
+      {
+       "name": "Release notes Claude Platform",
+       "title": "Claude Platform — release notes — December 14, 2026",
+       "url": "https://platform.claude.com/docs/en/release-notes/overview#december-14-2026",
+       "official": true,
+       "kind": "changelog",
+       "item_id": "0893543b9478",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-15-06",
+     "subsection": "ecosistema",
+     "subsection_label": "Ecosistema a 360° — modelli, API, SDK, azienda",
+     "title": "Claude Agent SDK v0.2.194: attesa degli agenti in background",
+     "summary": "La nuova opzione wait_for_background_agents fa continuare receive_response() finché i sub-agent in background non finiscono, evitando di perdere il loro lavoro alla disconnect(). Arriva anche ask_when_auto_mode_cannot_check per far decidere a una persona.",
+     "key_points": [
+      "ask_when_auto_mode_cannot_check è disattivata di default.",
+      "Corretto ClosedResourceError alla disconnect durante il ciclo dei messaggi.",
+      "La CLI inclusa passa da 2.1.345 a 2.1.347."
+     ],
+     "why": "Se costruisci agenti con sub-agent per i clienti, questa opzione evita risultati persi e ti permette di inserire un controllo umano.",
+     "badge": "ufficiale",
+     "badge_note": "Release ufficiale nel repository anthropics dell'Agent SDK.",
+     "importance": 2,
+     "primary_url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.194",
+     "sources": [
+      {
+       "name": "Claude Agent SDK",
+       "title": "v0.2.194",
+       "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.194",
+       "official": true,
+       "kind": "release",
+       "item_id": "37ef7c6a4941",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-15-12",
+     "subsection": "ecosistema",
+     "subsection_label": "Ecosistema a 360° — modelli, API, SDK, azienda",
+     "title": "Enterprise Frontier Safeguards: copia delle conversazioni nel tuo cloud",
+     "summary": "Secondo uno Short di Riccardo Belli Contarini, Anthropic offre in beta alle aziende che usano Claude via API una copia cifrata delle conversazioni nel proprio S3 o Google Cloud Storage. Fonte unica, non ufficiale.",
+     "key_points": [
+      "Conservazione per al massimo 28 giorni.",
+      "Nessun costo oltre allo spazio cloud, secondo il creator."
+     ],
+     "why": "Può servire come argomento con clienti attenti alla privacy dei dati.",
+     "badge": "da_verificare",
+     "badge_note": "Una sola fonte non ufficiale (Short del creator); nessuna conferma ufficiale tra le fonti.",
+     "importance": 3,
+     "primary_url": "https://www.youtube.com/shorts/fz__SSIE89A",
+     "sources": [
+      {
+       "name": "YouTube · Riccardo Belli Contarini",
+       "title": "Enterprise Frontier Safeguards: Claude senza lasciare i dati ad Anthropic #Shorts",
+       "url": "https://www.youtube.com/shorts/fz__SSIE89A",
+       "official": false,
+       "kind": "short",
+       "item_id": "eb6f6445de7e",
+       "meta": {
+        "creator": "Riccardo Belli Contarini",
+        "duration": null
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "higgsfield",
+   "title": "Higgsfield",
+   "items": [
+    {
+     "id": "2026-12-15-02",
+     "subsection": "",
+     "subsection_label": "",
+     "title": "Kling 4.5 in esclusiva su Higgsfield: video fino a 45 secondi",
+     "summary": "Kling 4.5 genera clip da 3 a 45 secondi con più inquadrature e audio nativo in un solo passaggio. C'è una bozza 480p per provare l'idea prima del render finale in 1080p. Rispetto a Kling 4.0 rinuncia a References mode e montaggio video.",
+     "key_points": [
+      "Kling 4.0 arriva a 30 secondi; la 4.5 a 45.",
+      "Le immagini si usano solo come primo e ultimo fotogramma (Frames mode).",
+      "Punti deboli dichiarati da Higgsfield: realismo e CG, texture piatte, qualità variabile tra i batch.",
+      "Kling 4.0 resta migliore per References, editing video, fino a 10 keyframe e 4K."
+     ],
+     "why": "Per gli ads video dei clienti puoi testare l'idea in 480p a basso costo e produrre spot lunghi con più scene in una sola generazione.",
+     "badge": "ufficiale",
+     "badge_note": "Guida sul blog ufficiale Higgsfield; i giudizi sulla qualità sono dei test interni di Higgsfield.",
+     "importance": 1,
+     "primary_url": "https://higgsfield.ai/blog/kling-4-5-on-higgsfield",
+     "sources": [
+      {
+       "name": "Blog Higgsfield",
+       "title": "Kling 4.5 Exclusively on Higgsfield: Features, Pricing, and How to Get Started",
+       "url": "https://higgsfield.ai/blog/kling-4-5-on-higgsfield",
+       "official": true,
+       "kind": "article",
+       "item_id": "156936711f4c",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "elevenlabs",
+   "title": "ElevenLabs",
+   "items": [
+    {
+     "id": "2026-12-15-07",
+     "subsection": "",
+     "subsection_label": "",
+     "title": "ElevenLabs Dubbing v2.5: doppiaggio che mantiene l'emozione e canta",
+     "summary": "Eleven Dubbing v2.5 doppia in oltre 90 lingue mantenendo emozione e riconoscibilità del parlante. Secondo ElevenLabs è il primo modello di doppiaggio che sa cantare: gestisce anche la musica senza separare le voci.",
+     "key_points": [
+      "Nei test interni: errore sulle parole -60%, parti non doppiate -64%.",
+      "Voci duplicate -96% e accento dell'originale -51%.",
+      "Si passa un file audio o video completo e si ottiene il mix con voci localizzate.",
+      "Disponibile anche via Dubbing API; partner di lancio Vimeo, monday.com ed eToro."
+     ],
+     "why": "Puoi localizzare video e spot dei clienti in altre lingue, anche con musica, e farne un contenuto prima/dopo.",
+     "badge": "ufficiale",
+     "badge_note": "Annuncio sul blog ElevenLabs; i miglioramenti sono dati dei test interni dell'azienda.",
+     "importance": 2,
+     "primary_url": "https://elevenlabs.io/blog/eleven-dubbing-v2-5",
+     "sources": [
+      {
+       "name": "Blog ElevenLabs",
+       "title": "The world's first dubbing model that can sing",
+       "url": "https://elevenlabs.io/blog/eleven-dubbing-v2-5",
+       "official": true,
+       "kind": "article",
+       "item_id": "a3e56ad4ab5f",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-15-08",
+     "subsection": "",
+     "subsection_label": "",
+     "title": "ElevenAgents Architect: modalità auto-miglioramento, obiettivi e report",
+     "summary": "Architect, il collega AI di ElevenAgents, ora lavora verso un obiettivo che imposti, ad esempio un tasso di risoluzione più alto. In modalità self-improving analizza l'attività degli agenti e propone modifiche testate in conversazioni simulate, mentre il team approva ogni cambio.",
+     "key_points": [
+      "Genera report su richiesta o a cadenza, con modifiche proposte allegate.",
+      "Propone campagne outbound in Campaign Manager e Routines prima e dopo la conversazione.",
+      "Dati ElevenLabs: agente di supporto con oltre 30.000 ticket al mese, 68% risolti end to end.",
+      "Sei persone non ingegneri hanno rilasciato 260 aggiornamenti dell'agente da agosto."
+     ],
+     "why": "Mostra come far migliorare un agente vocale nel tempo con approvazione umana: un servizio concreto da proporre ai clienti.",
+     "badge": "ufficiale",
+     "badge_note": "Annuncio sul blog ElevenLabs; i numeri di supporto sono dichiarati dall'azienda.",
+     "importance": 2,
+     "primary_url": "https://elevenlabs.io/blog/new-in-elevenagents-architect",
+     "sources": [
+      {
+       "name": "Blog ElevenLabs",
+       "title": "New in ElevenAgents Architect: self-improving mode, goals, reports, and more",
+       "url": "https://elevenlabs.io/blog/new-in-elevenagents-architect",
+       "official": true,
+       "kind": "article",
+       "item_id": "46b5de8e67b3",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "creators",
+   "title": "Dai creator che seguo",
+   "items": [
+    {
+     "id": "2026-12-15-13",
+     "subsection": "Nick Saraev",
+     "subsection_label": "Nick Saraev",
+     "title": "Nick Saraev: video montati da Claude e corso gratuito",
+     "summary": "Nick Saraev dice di aver ottenuto oltre 30 milioni di visualizzazioni in 30 giorni con video montati senza intervento umano e di aver pubblicato gratis il corso. Dato dichiarato da lui, non verificato.",
+     "key_points": [
+      "Il corso copre libreria di motion graphics, linee guida di montaggio per Claude e skill di editing.",
+      "Confronta Neocloud, VPS dedicato e laptop.",
+      "Dichiara 20-50 centesimi per Short."
+     ],
+     "why": "È un'idea di flusso di video editing automatico con Claude, da studiare per i video dei clienti.",
+     "badge": "da_verificare",
+     "badge_note": "Una sola fonte non ufficiale (post LinkedIn del creator); i numeri sono dichiarati da lui.",
+     "importance": 3,
+     "primary_url": "https://www.linkedin.com/posts/nick-saraev_i-got-30m-views-in-the-last-30-days-with-activity-7538249022373797888-THGg",
+     "sources": [
+      {
+       "name": "LinkedIn · Nick Saraev",
+       "title": "Nick Saraev: I got 30M+ views in the last 30 days with videos edited by nobody. Just put the …",
+       "url": "https://www.linkedin.com/posts/nick-saraev_i-got-30m-views-in-the-last-30-days-with-activity-7538249022373797888-THGg",
+       "official": false,
+       "kind": "post",
+       "item_id": "516bb11e3ef8",
+       "meta": {
+        "creator": "Nick Saraev"
+       },
+       "link": "non_verificabile"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github",
+   "title": "GitHub: repo e skill per la mia agenzia",
+   "items": [
+    {
+     "id": "2026-12-15-10",
+     "subsection": "video",
+     "subsection_label": "Video editing e caroselli",
+     "title": "HyperFrames di HeyGen: editor video open source per agenti",
+     "summary": "HyperFrames è un editor video AI open source di HeyGen: scrivi HTML e ottieni un MP4, usando Claude Code, Codex o l'app Studio gratuita. Il repo è in forte crescita su GitHub Trending.",
+     "key_points": [
+      "104.891 stelle, licenza Apache-2.0, creato il 10/03/2026 (dati GitHub).",
+      "1.514 stelle in un giorno su GitHub Trending.",
+      "Si prova nel browser o con app per Mac, Windows e Linux.",
+      "Le funzioni sono dichiarate dagli autori, non ancora provate."
+     ],
+     "why": "Puoi creare video per i clienti con Claude Code scrivendo HTML, un flusso adatto a un tutorial.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle e licenza verificate su GitHub; le funzioni sono dichiarate dagli autori, non ancora provate.",
+     "importance": 2,
+     "primary_url": "https://github.com/heygen-com/hyperframes",
+     "sources": [
+      {
+       "name": "GitHub Trending",
+       "title": "heygen-com/hyperframes",
+       "url": "https://github.com/heygen-com/hyperframes",
+       "official": false,
+       "kind": "repo",
+       "item_id": "8a65a0a27ddd",
+       "meta": {
+        "stars": 104891,
+        "stars_verified": true,
+        "license": "Apache-2.0"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-15-14",
+     "subsection": "agenti",
+     "subsection_label": "Agenti AI e agenti vocali",
+     "title": "Freefall: agente vocale e schermo open source per macOS",
+     "summary": "Freefall è un agente a voce e schermo per macOS compatibile con vari modelli (OpenAI, Anthropic, Gemini, OpenRouter o locale). Il repo è nato oggi e si presenta come alternativa open source a «OpenAI Skydive».",
+     "key_points": [
+      "101 stelle, licenza MIT, creato il 15/12/2026 (dati GitHub).",
+      "Richiede macOS 14+ e Python 3.11+ o uv.",
+      "Ha una dry run e una modalità Demo senza chiave.",
+      "Esc due volte ferma tutto."
+     ],
+     "why": "È un esempio di agente vocale che controlla lo schermo, da osservare per agenti AI per i clienti.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle e licenza verificate su GitHub; le funzioni sono dichiarate dagli autori, non ancora provate.",
+     "importance": 3,
+     "primary_url": "https://github.com/walidboulanouar/freefall",
+     "sources": [
+      {
+       "name": "GitHub",
+       "title": "walidboulanouar/freefall",
+       "url": "https://github.com/walidboulanouar/freefall",
+       "official": false,
+       "kind": "repo",
+       "item_id": "2bfedaa4d0d7",
+       "meta": {
+        "stars": 101,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "virali",
+   "title": "Da provare: repo, skill e tool virali (idee per gli Shorts)",
+   "items": [
+    {
+     "id": "2026-12-15-11",
+     "subsection": "skill",
+     "subsection_label": "Skill e plugin per Claude",
+     "title": "Archify: skill che trasforma un'idea in un diagramma HTML interattivo",
+     "summary": "Archify è una skill per Claude Code, Cursor e Codex che trasforma un'idea o un piano in un diagramma interattivo in un solo file HTML da aprire nel browser.",
+     "key_points": [
+      "Cosa fa: crea un diagramma interattivo in un file HTML.",
+      "Come si prova: chiedi all'agente di installarlo leggendo llms.txt del repo tt-a1i/archify, poi chiedi un diagramma.",
+      "Costo: gratis, licenza Apache-2.0.",
+      "Stelle e licenza verificate su GitHub: 110.462 stelle."
+     ],
+     "why": "Piace a chi segue contenuti pratici su Claude Code e ti serve per mostrare ai clienti schemi di automazioni in pochi secondi.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle e licenza verificate su GitHub; le funzioni sono dichiarate dagli autori e dalla ricerca web, non ancora provate.",
+     "importance": 2,
+     "short_hook": "Questa skill trasforma un'idea in un diagramma interattivo. Gratis.",
+     "primary_url": "https://github.com/tt-a1i/archify",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "Archify",
+       "url": "https://github.com/tt-a1i/archify",
+       "official": false,
+       "kind": "repo",
+       "item_id": "4c39e73047dd",
+       "meta": {
+        "stars": 110462,
+        "stars_verified": true,
+        "license": "Apache-2.0"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-15-15",
+     "subsection": "app",
+     "subsection_label": "App e tool AI",
+     "title": "Locally Uncensored: app desktop locale per chat, immagini, video e codice",
+     "summary": "App desktop gratuita che riunisce chat, generazione di immagini e video e un agente per il codice, tutto in locale e senza Docker né cloud. Nel nome ci sono i modelli senza filtri: valuta tu i contenuti.",
+     "key_points": [
+      "Cosa fa: chat, immagini, video e agente di codice in locale.",
+      "Come si prova: scarica l'installer dalla pagina Releases (Windows, Linux, Mac Apple Silicon) e scegli un modello.",
+      "Costo: gratis (AGPL-3.0); cloud opzionale a pagamento.",
+      "9.119 stelle verificate su GitHub."
+     ],
+     "why": "Piace a chi vuole strumenti AI locali e gratuiti; è utile per prove senza costi cloud.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle e licenza verificate su GitHub; le funzioni sono dichiarate dagli autori, non ancora provate.",
+     "importance": 3,
+     "short_hook": "Chat, immagini e video AI sul tuo PC, senza cloud. Gratis.",
+     "primary_url": "https://github.com/PurpleDoubleD/locally-uncensored",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "Locally Uncensored",
+       "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+       "official": false,
+       "kind": "repo",
+       "item_id": "fd5e3c16af22",
+       "meta": {
+        "stars": 9119,
+        "stars_verified": true,
+        "license": "AGPL-3.0"
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "collected": 34,
+  "stories": 14,
+  "discarded": 19,
+  "dropped_broken_links": [
+   "Giovanni Beggiato: agente AI WhatsApp con Claude, Firecrawl e GoHighLevel"
+  ],
+  "source_errors": [],
+  "window_hours": 26,
+  "model": "sonnet",
+  "checks": {
+   "links_tested": 15,
+   "links_ok": 13,
+   "links_unverifiable": 1,
+   "repos_verified": 4,
+   "badges": {
+    "ufficiale": 8,
+    "da_verificare": 2,
+    "dal_repo": 4
+   },
+   "write_attempts": 1
+  },
+  "claude": {
+   "selezione": {
+    "secs": 9.1,
+    "turns": 2,
+    "input_tokens": 16208,
+    "cache_read_tokens": 0,
+    "output_tokens": 1154,
+    "equivalent_api_usd": 0.076368
+   },
+   "scrittura": {
+    "secs": 38.0,
+    "turns": 2,
+    "input_tokens": 23669,
+    "cache_read_tokens": 0,
+    "output_tokens": 5964,
+    "equivalent_api_usd": 0.154312,
+    "attempts": 1
+   },
+   "scelte": {
+    "secs": 8.4,
+    "turns": 2,
+    "input_tokens": 16385,
+    "cache_read_tokens": 0,
+    "output_tokens": 976,
+    "equivalent_api_usd": 0.075296
+   }
+  }
+ }
+}
