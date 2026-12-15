@@ -1,0 +1,88 @@
+{
+ "cover": {
+  "kicker": "SUPPORTO CLIENTI AI",
+  "title_big": "68%",
+  "title_rest": "dei ticket risolti senza umani",
+  "script_accent": "e il tuo studio?",
+  "search_bar": "Chi risponde ai tuoi clienti?",
+  "subject_en": "a giant vintage brass telephone receiver at monumental scale, taller than a building, with a tiny figure in a grey suit standing at its base holding a clipboard for scale, editorial collage style, single cut-out subject, framed with empty space at the top"
+ },
+ "slides": [
+  {
+   "title": "I numeri di ElevenLabs",
+   "lines": [
+    "Oltre 30.000 ticket al mese gestiti dall'agente.",
+    "Il 68% si risolve senza nessuno dietro.",
+    "A seguirlo sono 6 persone, nessuna ingegnere."
+   ],
+   "highlight": "Il 68% risolto senza nessuno dietro",
+   "tags": [
+    "ElevenLabs",
+    "30.000 ticket",
+    "68%"
+   ]
+  },
+  {
+   "title": "Come funziona Architect",
+   "lines": [
+    "Obiettivo: gli dai un traguardo, ad esempio più risoluzioni.",
+    "Proposte: analizza le conversazioni e suggerisce modifiche.",
+    "Prima le prova in conversazioni simulate."
+   ],
+   "highlight": "Il collega AI propone le modifiche",
+   "tags": [
+    "Architect",
+    "Obiettivo",
+    "Proposte"
+   ]
+  },
+  {
+   "title": "Propone l'AI, firma l'uomo",
+   "lines": [
+    "Il team controlla ogni cambio prima che parta.",
+    "260 aggiornamenti all'agente da agosto.",
+    "Fatti da persone non tecniche."
+   ],
+   "highlight": "260 aggiornamenti fatti da non tecnici",
+   "tags": [
+    "Approvazione",
+    "260 aggiornamenti",
+    "Human in the loop"
+   ]
+  }
+ ],
+ "pain": {
+  "kicker": "SE HAI UNO STUDIO DI 10-20 PERSONE",
+  "title": "Quanto ti costa aspettare",
+  "points": [
+   {
+    "figure": "5-8 h/sett.",
+    "text": "del team a rispondere alle stesse richieste"
+   },
+   {
+    "figure": "1 su 10",
+    "text": "chiamate senza risposta nelle ore di punta"
+   },
+   {
+    "figure": "2-3 h/sett.",
+    "text": "a richiamare chi non ha avuto risposta"
+   }
+  ],
+  "solution": "Con un sistema su misura con Claude Code e agenti AI",
+  "gain": "-40/60% tempo",
+  "gain_text": "Circa 10-15 ore al mese restituite a chi ne perde 6",
+  "note": "Stime indicative: solo un'analisi del tuo caso toglie ogni dubbio."
+ },
+ "cta": {
+  "title": "Vuoi farlo nella tua attività?",
+  "text": "Scrivimi in DM e vediamo come si farebbe nel tuo caso. Intanto, nei commenti: quante ore a settimana passa il tuo team a rispondere alle stesse richieste?",
+  "keyword": "DM"
+ },
+ "direction": "an everyday object at monumental scale (giant paper plane, oversized key, huge light bulb) with a tiny figure for scale",
+ "subject_job": {
+  "job_id": "94f6ebac-abbd-471f-91df-a49cd45b3c7b",
+  "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DOc5jLidAoXBBZq382X62VFg2o/hf_20261215_143856_94f6ebac-abbd-471f-91df-a49cd45b3c7b.png",
+  "model": "gpt_image_2_6",
+  "prompt": "a giant vintage brass telephone receiver at monumental scale, taller than a building, with a tiny figure in a grey suit standing at its base holding a clipboard for scale, editorial collage style, single cut-out subject, framed with empty space at the top. Black and white editorial photograph, isolated subject cut out on a fully transparent background, studio lighting, high contrast, fine film grain, sharp details, vintage magazine collage aesthetic. No text, no letters, no numbers, no logos, no watermark, no background, no frame."
+ }
+}
