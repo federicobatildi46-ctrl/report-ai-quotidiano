@@ -1,0 +1,551 @@
+{
+ "title": "Report automatico notizie e aggiornamenti AI",
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16T05:33:35.176900+00:00",
+ "reading_minutes": 7,
+ "in_breve": [
+  "Claude Code 2.1.348 aggiunge allegati negli hook UserPromptSubmit e corregge molti bug di auto mode e sessioni riprese.",
+  "Anthropic racconta che i suoi agenti superano i dipendenti: circa 43.000 agenti contemporanei contro 5.300 persone.",
+  "ElevenLabs lancia Voice Design v4: accenti regionali più precisi e voci coerenti, disponibile in ElevenCreative e via API."
+ ],
+ "picks": {
+  "short": {
+   "item_id": "2026-12-16-04",
+   "score": 8,
+   "hook": "Undici skill gratis per Claude gestiscono il tuo canale YouTube al posto tuo.",
+   "why": "Gratis (MIT), 10.236 stelle, si prova con due comandi e il risultato è subito visibile: ideale per la parola chiave nei commenti.",
+   "title": "youtube-agent-skill: 11 skill di Claude per gestire un canale YouTube",
+   "badge": "dal_repo",
+   "section": "virali"
+  }
+ },
+ "sections": [
+  {
+   "id": "claude",
+   "title": "Universo Claude",
+   "items": [
+    {
+     "id": "2026-12-16-01",
+     "subsection": "code",
+     "subsection_label": "Claude Code",
+     "title": "Claude Code v2.1.348: allegati negli hook e molti fix su auto mode",
+     "summary": "Claude Code 2.1.348 aggiunge `attachments` agli hook `UserPromptSubmit`, con il percorso di ogni immagine inviata. Corregge diversi bug dell'auto mode, dei server MCP HTTP e delle sessioni riprese, comprese regressioni della 2.1.347.",
+     "key_points": [
+      "Nuova variabile CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP ripristina ~/.claude.json danneggiato in `claude -p`.",
+      "Fullscreen: Shift+Left seleziona il testo, Ctrl+] apre il link sotto il cursore.",
+      "Su Windows blocca un `rm` della home digitato direttamente in Git Bash.",
+      "Corretto l'auto mode che bloccava modifiche a file comuni come package.json."
+     ],
+     "why": "Se usi `claude -p` nelle routine cloud e negli hook per i clienti, il ripristino della config e gli allegati negli hook sono utili subito.",
+     "badge": "ufficiale",
+     "badge_note": "Release notes ufficiali di Claude Code su GitHub (anthropics).",
+     "importance": 1,
+     "primary_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
+     "sources": [
+      {
+       "name": "Claude Code (release)",
+       "title": "v2.1.348",
+       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
+       "official": true,
+       "kind": "release",
+       "item_id": "528bc4edaf11",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-16-02",
+     "subsection": "ecosistema",
+     "subsection_label": "Ecosistema a 360° — modelli, API, SDK, azienda",
+     "title": "Claude Platform: tracing OpenTelemetry su Google Cloud e nuove restrizioni sandbox",
+     "summary": "Il 15 dicembre Claude Platform estende l'API tracing a Claude su Google Cloud, all'endpoint compatibile OpenAI e alle chiamate verso i server MCP. L'API inoltre rifiuta più chiamate dalle sandbox cloud di Managed Agents con rete limitata.",
+     "key_points": [
+      "Serve il ruolo roles/claude.admin per aggiungere una destinazione OpenTelemetry in Console o Admin API.",
+      "Le chiamate MCP (initialize, tools/list, tools/call) hanno uno span client dedicato.",
+      "Il nuovo Terraform provider ha breaking change: alcuni argomenti ora sono oggetti, non stringhe.",
+      "Le chiamate con chiave o token di un'altra organizzazione vengono rifiutate nelle sandbox limitate."
+     ],
+     "why": "Se costruirai agenti per clienti, tracing e restrizioni delle sandbox influiscono su monitoraggio e sicurezza; chi usa Terraform deve controllare il changelog prima di aggiornare.",
+     "badge": "ufficiale",
+     "badge_note": "Release notes ufficiali di Claude Platform (claude.com).",
+     "importance": 1,
+     "primary_url": "https://platform.claude.com/docs/en/release-notes/overview#december-15-2026",
+     "sources": [
+      {
+       "name": "Release notes Claude Platform",
+       "title": "Claude Platform — release notes — December 15, 2026",
+       "url": "https://platform.claude.com/docs/en/release-notes/overview#december-15-2026",
+       "official": true,
+       "kind": "changelog",
+       "item_id": "6c5231558459",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-16-05",
+     "subsection": "ecosistema",
+     "subsection_label": "Ecosistema a 360° — modelli, API, SDK, azienda",
+     "title": "Claude Platform: il tracing copre advisor tool e compaction",
+     "summary": "Il 16 dicembre l'API tracing include le chiamate dell'advisor tool al suo modello e le compaction nelle sessioni Managed Agents. Cambia dove leggere modello e token delle compaction.",
+     "key_points": [
+      "Le chiamate advisor hanno uno span anthropic.model_request con modello e token.",
+      "Modello e token delle compaction sono ora sugli span delle richieste al modello.",
+      "Vanno aggiornate le query che li leggevano dallo span anthropic.compaction."
+     ],
+     "why": "Se monitori agenti per un cliente, devi aggiornare le query di tracing per non perdere i dati sui costi in token.",
+     "badge": "ufficiale",
+     "badge_note": "Release notes ufficiali di Claude Platform (claude.com).",
+     "importance": 2,
+     "primary_url": "https://platform.claude.com/docs/en/release-notes/overview#december-16-2026",
+     "sources": [
+      {
+       "name": "Release notes Claude Platform",
+       "title": "Claude Platform — release notes — December 16, 2026",
+       "url": "https://platform.claude.com/docs/en/release-notes/overview#december-16-2026",
+       "official": true,
+       "kind": "changelog",
+       "item_id": "dcf9ca323acc",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-16-06",
+     "subsection": "ecosistema",
+     "subsection_label": "Ecosistema a 360° — modelli, API, SDK, azienda",
+     "title": "Anthropic: gli agenti interni superano i dipendenti, con team da 10 o più",
+     "summary": "Anthropic pubblica dati sull'uso interno di agenti. A ottobre 2026 la piattaforma più usata aveva circa 43.000 agenti contemporanei contro circa 5.300 dipendenti. Team più grandi completano i compiti più in fretta con poco calcolo in più.",
+     "key_points": [
+      "Circa tre quarti degli agenti lavora in team da 10 o più.",
+      "Lavoro da una settimana o più: dal 4% a circa 70% dell'output agenti (marzo-ottobre).",
+      "Test di progettazione di anticorpi: 100 agenti pari a 10 in circa metà tempo.",
+      "Ad agosto Claude ha guidato il 26% della R&D AI, da meno dell'1% a febbraio."
+     ],
+     "why": "Ti dà dati citabili per contenuti sui team di agenti e per spiegare ai clienti perché orchestrare più agenti conviene.",
+     "badge": "ufficiale",
+     "badge_note": "Pubblicato da Anthropic (anthropic.com); i dati sono interni, non verificati da terzi.",
+     "importance": 2,
+     "primary_url": "https://www.anthropic.com/institute/scaling-agents",
+     "sources": [
+      {
+       "name": "Anthropic",
+       "title": "Evidence from scaling agents at Anthropic",
+       "url": "https://www.anthropic.com/institute/scaling-agents",
+       "official": true,
+       "kind": "article",
+       "item_id": "ba69678fc758",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-16-10",
+     "subsection": "cowork",
+     "subsection_label": "Cowork",
+     "title": "Claude Science entra in Claude su web e desktop",
+     "summary": "Claude Science passa da app autonoma a Claude su web e desktop, con ricerca nei database scientifici, analisi lunghe, job GPU sui tuoi cluster e grafici riproducibili con il codice. Su Team ed Enterprise si può condividere il lavoro.",
+     "key_points": [
+      "L'app autonoma resta fino al 16 dicembre 2026 (Enterprise fino all'8 gennaio 2027).",
+      "Per migrare il lavoro: claude.ai/move-claude-science, dal computer usato.",
+      "In beta nei piani a pagamento, senza cambio di prezzo; si attiva su claude.ai/science."
+     ],
+     "why": "È un settore lontano dall'agenzia, ma mostra come Anthropic confeziona agenti verticali per professionisti.",
+     "badge": "ufficiale",
+     "badge_note": "Annuncio sul sito ufficiale Claude.com.",
+     "importance": 3,
+     "primary_url": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share",
+     "sources": [
+      {
+       "name": "Claude.com",
+       "title": "Making Claude Science easier to use and share",
+       "url": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share",
+       "official": true,
+       "kind": "article",
+       "item_id": "9956a96ff034",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "higgsfield",
+   "title": "Higgsfield",
+   "items": []
+  },
+  {
+   "id": "elevenlabs",
+   "title": "ElevenLabs",
+   "items": [
+    {
+     "id": "2026-12-16-03",
+     "subsection": "",
+     "subsection_label": "",
+     "title": "ElevenLabs lancia Voice Design v4 con accenti più precisi",
+     "summary": "ElevenLabs presenta Voice Design v4 in ElevenCreative: descrivi la voce a parole e ottieni una voce per Eleven v4, con accenti regionali più sfumati e tratti coerenti tra le generazioni. Si può anche rimodellare una voce esistente.",
+     "key_points": [
+      "Disponibile ora nella scheda Voice Creation di ElevenCreative e via ElevenAPI.",
+      "Il remix permette di cambiare accento, età o personaggio; \"studio quality\" toglie il rumore di fondo.",
+      "Test alla cieca di ElevenLabs: 2.646 confronti in sette lingue contro v3, Inworld e Qwen.",
+      "Contro v3, per naturalezza v4 è preferita nel 77% dei casi (dati dichiarati da ElevenLabs)."
+     ],
+     "why": "Per gli agenti vocali dell'agenzia puoi creare voci su misura con un accento credibile per il cliente, o provarle in un contenuto.",
+     "badge": "ufficiale",
+     "badge_note": "Annuncio sul blog ufficiale ElevenLabs; i risultati del test sono dichiarati dall'azienda.",
+     "importance": 1,
+     "primary_url": "https://elevenlabs.io/blog/voice-design-v4",
+     "sources": [
+      {
+       "name": "Blog ElevenLabs",
+       "title": "Introducing Voice Design v4",
+       "url": "https://elevenlabs.io/blog/voice-design-v4",
+       "official": true,
+       "kind": "article",
+       "item_id": "0ced037fccf7",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "creators",
+   "title": "Dai creator che seguo",
+   "items": [
+    {
+     "id": "2026-12-16-07",
+     "subsection": "Riccardo Belli Contarini",
+     "subsection_label": "Riccardo Belli Contarini",
+     "title": "Riccardo Belli Contarini: cinque usi di Claude in uno Short",
+     "summary": "Short del creator con cinque esempi d'uso di Claude e Claude Code, elencati nella descrizione. Sono esempi raccontati dal creator, non verificati qui.",
+     "key_points": [
+      "Pieter Levels si è rifatto gli strumenti al posto degli abbonamenti.",
+      "Un utente ha trovato un miner nascosto nel Mac.",
+      "Un appassionato ha trovato un pianeta candidato nei dati NASA.",
+      "Anthropic ha trovato un enzima in 21 ore."
+     ],
+     "why": "È una scaletta pronta di casi concreti da trasformare in un tuo Short o carosello sugli usi di Claude.",
+     "badge": "da_verificare",
+     "badge_note": "Una sola fonte non ufficiale (un creator); i casi non sono verificati.",
+     "importance": 2,
+     "primary_url": "https://www.youtube.com/shorts/3UAwzMdN_zM",
+     "sources": [
+      {
+       "name": "YouTube · Riccardo Belli Contarini",
+       "title": "Cinque usi folli di Claude che quasi nessuno conosce #Shorts",
+       "url": "https://www.youtube.com/shorts/3UAwzMdN_zM",
+       "official": false,
+       "kind": "short",
+       "item_id": "8913e85cbb08",
+       "meta": {
+        "creator": "Riccardo Belli Contarini",
+        "duration": null
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-16-11",
+     "subsection": "Nick Saraev",
+     "subsection_label": "Nick Saraev",
+     "title": "Nick Saraev: separare la chiamata di vendita dalla proposta",
+     "summary": "Nick Saraev dice di non chiedere la vendita in circa metà delle chiamate. La chiamata serve a farsi scegliere; la proposta con modulo di pagamento arriva lo stesso giorno. È la sua opinione, non un dato verificato.",
+     "key_points": [
+      "Motivi: scope difficile da definire, disagio nel chiedere soldi e nel metterli a disagio.",
+      "Secondo lui solo il 10-20% solleva obiezioni, di solito logistiche.",
+      "Il lead è già qualificato prima della chiamata."
+     ],
+     "why": "Puoi adottare questo schema per le vendite dei servizi AI dell'agenzia, dove definire lo scope è il rischio principale.",
+     "badge": "da_verificare",
+     "badge_note": "Solo un post di un creator, che promuove il suo corso: esperienza personale.",
+     "importance": 3,
+     "primary_url": "https://www.linkedin.com/posts/nick-saraev_sales-call-script-activity-7538611395773235200-e1Or",
+     "sources": [
+      {
+       "name": "LinkedIn · Nick Saraev",
+       "title": "Nick Saraev: I've sold several hundred thousand dollars of automation projects. about half th…",
+       "url": "https://www.linkedin.com/posts/nick-saraev_sales-call-script-activity-7538611395773235200-e1Or",
+       "official": false,
+       "kind": "post",
+       "item_id": "1b070d268322",
+       "meta": {
+        "creator": "Nick Saraev"
+       },
+       "link": "non_verificabile"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github",
+   "title": "GitHub: repo e skill per la mia agenzia",
+   "items": [
+    {
+     "id": "2026-12-16-08",
+     "subsection": "agenti",
+     "subsection_label": "Agenti AI e agenti vocali",
+     "title": "Due alternative open source a OpenAI Skydive: open-skydive e localdive",
+     "summary": "Due repo nate in questi giorni imitano il controllo del computer a voce di OpenAI Skydive. open-skydive è per Mac con qualsiasi modello compatibile; localdive vuole essere tutto locale su Mac, Windows e Linux.",
+     "key_points": [
+      "open-skydive: richiede Mac Apple silicon, 86 stelle, Apache-2.0.",
+      "open-skydive usa un endpoint compatibile Responses API e un server Dexter-1 opzionale.",
+      "localdive: 220 stelle, Apache-2.0, per Mac, Windows e Linux.",
+      "Con Dexter su MLX la latenza è di 700 ms o più: alcuni gesti falliscono."
+     ],
+     "why": "Sono utili per capire come funziona il controllo del computer a voce e valutare agenti vocali locali da proporre ai clienti.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle e licenza verificate su GitHub; le funzioni sono dichiarate dagli autori, non provate. Due repo diversi concordano sul tema.",
+     "importance": 2,
+     "primary_url": "https://github.com/Steelman-Labs/open-skydive",
+     "sources": [
+      {
+       "name": "GitHub",
+       "title": "Steelman-Labs/open-skydive",
+       "url": "https://github.com/Steelman-Labs/open-skydive",
+       "official": false,
+       "kind": "repo",
+       "item_id": "757faaa83d1d",
+       "meta": {
+        "stars": 86,
+        "stars_verified": true,
+        "license": "Apache-2.0"
+       },
+       "link": "ok"
+      },
+      {
+       "name": "GitHub",
+       "title": "EschatiaLabs/localdive",
+       "url": "https://github.com/EschatiaLabs/localdive",
+       "official": false,
+       "kind": "repo",
+       "item_id": "e31147b46104",
+       "meta": {
+        "stars": 220,
+        "stars_verified": true,
+        "license": "Apache-2.0"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-16-12",
+     "subsection": "curatori",
+     "subsection_label": "Dai curatori (Hacker News, Simon Willison)",
+     "title": "Simon Willison: plugin Datasette Agent con sandbox Fly Sprites 2.0",
+     "summary": "Simon Willison pubblica datasette-agent-sandbox-sprites 0.1a0, che fa eseguire codice agli agenti di Datasette in una sandbox Fly Sprites 2.0, uscito oggi. Sotto c'è l'astrazione datasette-agent-sandbox, anch'essa alpha.",
+     "key_points": [
+      "Entrambi i pacchetti sono alpha (0.1a0).",
+      "Serve per importare dati e pulizie che non si fanno solo con SQL.",
+      "Willison dichiara che Fly ha sponsorizzato il suo lavoro in passato."
+     ],
+     "why": "Ti mostra come dare agli agenti un ambiente isolato per eseguire codice, utile per agenti sicuri per i clienti.",
+     "badge": "da_verificare",
+     "badge_note": "Fonti dello stesso autore, non ufficiali: contano come una.",
+     "importance": 3,
+     "primary_url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+     "sources": [
+      {
+       "name": "Simon Willison",
+       "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+       "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+       "official": false,
+       "kind": "article",
+       "item_id": "003613e8777d",
+       "meta": {},
+       "link": "ok"
+      },
+      {
+       "name": "Simon Willison",
+       "title": "datasette-agent-sandbox-sprites 0.1a0",
+       "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+       "official": false,
+       "kind": "article",
+       "item_id": "b69a3a9d6ad2",
+       "meta": {},
+       "link": "ok"
+      },
+      {
+       "name": "Simon Willison",
+       "title": "datasette-agent-sandbox 0.1a0",
+       "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
+       "official": false,
+       "kind": "article",
+       "item_id": "9c20c375d21d",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "virali",
+   "title": "Da provare: repo, skill e tool virali (idee per gli Shorts)",
+   "items": [
+    {
+     "id": "2026-12-16-04",
+     "subsection": "skill",
+     "subsection_label": "Skill e plugin per Claude",
+     "title": "youtube-agent-skill: 11 skill di Claude per gestire un canale YouTube",
+     "summary": "Raccolta di undici skill per Claude che aiutano con script e hook, controllo di titoli e miniature, retention, estrazione di Shorts e analisi dei competitor. Non pubblica nulla da sola.",
+     "key_points": [
+      "Cosa fa: script con formule di hook, analisi retention, ricerca competitor.",
+      "Come si prova: in Claude Code '/plugin marketplace add Jakeschincariol/youtube-agent-skill', poi '/plugin install youtube-agent'.",
+      "Poi prova '/yt-script'; facoltativo compilare templates/voice.md.",
+      "Costo: gratis, licenza MIT; 10.236 stelle su GitHub."
+     ],
+     "why": "È un modo pronto per imparare le skill di Claude Code e proporre ai clienti creator un flusso per script e Shorts.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle e licenza verificate su GitHub; le funzioni sono dichiarate dall'autore e non provate. Il +175 stelle in un giorno viene da una newsletter, non verificato.",
+     "importance": 1,
+     "short_hook": "11 skill gratis per Claude gestiscono il tuo canale YouTube.",
+     "primary_url": "https://github.com/Jakeschincariol/youtube-agent-skill",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "youtube-agent-skill",
+       "url": "https://github.com/Jakeschincariol/youtube-agent-skill",
+       "official": false,
+       "kind": "repo",
+       "item_id": "a71a347c9700",
+       "meta": {
+        "stars": 10236,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-16-09",
+     "subsection": "app",
+     "subsection_label": "App e tool AI",
+     "title": "VidBee: scarica video da oltre 1000 siti, trascrive e riassume con l'AI",
+     "summary": "App open source che scarica video e audio da oltre 1000 siti, trascrive in locale con le etichette dei parlanti e poi riassume, traduce o permette di chattare sul contenuto con l'AI scelta.",
+     "key_points": [
+      "Cosa fa: download, trascrizione locale con parlanti, riassunto e traduzione.",
+      "Come si prova: scarica l'app desktop dalle release del repo e incolla il link di un video.",
+      "Costo: gratis, licenza MIT; 11.339 stelle su GitHub.",
+      "I passi esatti non sono stati letti dalla ricerca; segnale di tendenza debole."
+     ],
+     "why": "Ti fa riutilizzare video lunghi in post e Shorts, utile per i clienti con contenuti video da riciclare.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle e licenza verificate su GitHub; funzioni e passi di prova non verificati.",
+     "importance": 2,
+     "short_hook": "Questa app trascrive e riassume qualsiasi video. Gratis.",
+     "primary_url": "https://github.com/nexmoe/VidBee",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "VidBee",
+       "url": "https://github.com/nexmoe/VidBee",
+       "official": false,
+       "kind": "repo",
+       "item_id": "b05712e154a4",
+       "meta": {
+        "stars": 11339,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-16-13",
+     "subsection": "skill",
+     "subsection_label": "Skill e plugin per Claude",
+     "title": "blender-skills: 94 skill per agenti di codice che creano modelli 3D in Blender",
+     "summary": "Raccolta di 94 skill per agenti di codice con una pipeline MCP che porta un modello 3D da un blocco iniziale all'export per i motori di gioco in Blender.",
+     "key_points": [
+      "Cosa fa: skill e pipeline MCP in Blender per modelli 3D.",
+      "Come si prova: segui il README per collegare le skill all'agente; serve Blender.",
+      "Costo: gratis, licenza MIT; 8.192 stelle su GitHub.",
+      "I passi esatti non sono stati letti dalla ricerca."
+     ],
+     "why": "Un'idea di contenuto visivo per Shorts: un agente che crea un modello 3D da zero.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle e licenza verificate su GitHub; funzioni e passi non provati. Il +328 stelle al giorno viene da una newsletter.",
+     "importance": 3,
+     "short_hook": "Un agente AI crea modelli 3D in Blender. Gratis.",
+     "primary_url": "https://github.com/arjun988/blender-skills",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "blender-skills",
+       "url": "https://github.com/arjun988/blender-skills",
+       "official": false,
+       "kind": "repo",
+       "item_id": "ea474a256f6f",
+       "meta": {
+        "stars": 8192,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "collected": 39,
+  "stories": 13,
+  "discarded": 23,
+  "dropped_broken_links": [],
+  "source_errors": [],
+  "window_hours": 26,
+  "model": "sonnet",
+  "checks": {
+   "links_tested": 16,
+   "links_ok": 15,
+   "links_unverifiable": 1,
+   "repos_verified": 5,
+   "badges": {
+    "ufficiale": 6,
+    "da_verificare": 3,
+    "dal_repo": 4
+   },
+   "write_attempts": 1
+  },
+  "claude": {
+   "selezione": {
+    "secs": 6.8,
+    "turns": 2,
+    "input_tokens": 16478,
+    "cache_read_tokens": 0,
+    "output_tokens": 1015,
+    "equivalent_api_usd": 0.076058
+   },
+   "scrittura": {
+    "secs": 34.4,
+    "turns": 2,
+    "input_tokens": 22191,
+    "cache_read_tokens": 0,
+    "output_tokens": 5301,
+    "equivalent_api_usd": 0.14177,
+    "attempts": 1
+   },
+   "scelte": {
+    "secs": 10.4,
+    "turns": 2,
+    "input_tokens": 16205,
+    "cache_read_tokens": 0,
+    "output_tokens": 1259,
+    "equivalent_api_usd": 0.07740599999999999
+   }
+  }
+ }
+}
