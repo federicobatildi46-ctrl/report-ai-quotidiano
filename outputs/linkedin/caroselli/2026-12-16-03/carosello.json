@@ -1,0 +1,90 @@
+{
+ "cover": {
+  "kicker": "ELEVENLABS VOICE DESIGN",
+  "title_big": "VOCE v4",
+  "title_rest": "ma chi risponde al telefono?",
+  "script_accent": "conta l'accento?",
+  "search_bar": "Basta una bella voce?",
+  "subject_en": "a vintage 1970s cream rotary desk telephone with its handset lifted off, a coiled cord rising into a perfect sound-wave ribbon that ends in a small brass bell, editorial collage style, single cut-out subject, framed with empty space at the top"
+ },
+ "slides": [
+  {
+   "title": "Voce a parole",
+   "lines": [
+    "ElevenLabs lancia Voice Design v4.",
+    "Descrivi la voce e ottieni quella su misura.",
+    "Accenti regionali più sfumati, tratti coerenti tra generazioni.",
+    "Puoi anche rimodellare una voce che hai già."
+   ],
+   "highlight": "Descrivi una voce, ottieni una voce",
+   "tags": [
+    "ElevenLabs",
+    "Voice Design v4",
+    "Accenti"
+   ]
+  },
+  {
+   "title": "Numeri dichiarati",
+   "lines": [
+    "Test alla cieca: 2.646 confronti in 7 lingue.",
+    "Contro la v3, per naturalezza v4 vince nel 77%.",
+    "Dati di ElevenLabs, non verificati da me."
+   ],
+   "highlight": "Non verificati da me",
+   "tags": [
+    "2.646 confronti",
+    "77%",
+    "7 lingue"
+   ]
+  },
+  {
+   "title": "Serve il sistema",
+   "lines": [
+    "Una voce credibile serve se sa cosa dire.",
+    "Non ho ancora provato gli accenti italiani.",
+    "Primo test: agente che risponde, filtra, fissa appuntamenti.",
+    "Lui propone, io approvo."
+   ],
+   "highlight": "Human in the loop, sempre",
+   "tags": [
+    "Agente vocale",
+    "Appuntamenti",
+    "Human in the loop"
+   ]
+  }
+ ],
+ "pain": {
+  "kicker": "SE HAI UNO STUDIO O UN'ATTIVITÀ",
+  "title": "Quanto ti costa aspettare",
+  "points": [
+   {
+    "figure": "5-8 h/sett.",
+    "text": "Telefono e WhatsApp, sempre le stesse domande"
+   },
+   {
+    "figure": "1 su 5",
+    "text": "Chiamate che cadono nel vuoto mentre sei occupato"
+   },
+   {
+    "figure": "2-3 h/sett.",
+    "text": "Appuntamenti da fissare e spostare a mano"
+   }
+  ],
+  "solution": "Con un sistema su misura, voce compresa",
+  "gain": "10-15 h/mese",
+  "gain_text": "Fino al 40-60% di tempo in meno, restituito a te.",
+  "note": "Stime indicative su dati generici di settore: solo un'analisi del tuo caso toglie ogni dubbio."
+ },
+ "cta": {
+  "title": "Quante chiamate ti mangiano la settimana?",
+  "text": "Scrivimi \"VOCE\" in DM e ti faccio gratis una prima stima sul tuo caso.",
+  "keyword": "VOCE"
+ },
+ "direction": "vintage retro technology object (1970s TV, rotary phone, typewriter, cassette, radio) repurposed as a metaphor",
+ "subject_job": {
+  "job_id": "51f5e4c7-1b23-4d69-9af7-2a0b4083673d",
+  "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DOc5jLidAoXBBZq382X62VFg2o/hf_20261217_140216_51f5e4c7-1b23-4d69-9af7-2a0b4083673d.png",
+  "model": "gpt_image_2_6",
+  "prompt": "a vintage 1970s cream rotary desk telephone with its handset lifted off, a coiled cord rising into a perfect sound-wave ribbon that ends in a small brass bell, editorial collage style, single cut-out subject, framed with empty space at the top. Black and white editorial photograph, isolated subject cut out on a fully transparent background, studio lighting, high contrast, fine film grain, sharp details, vintage magazine collage aesthetic. No text, no letters, no numbers, no logos, no watermark, no background, no frame."
+ }
+}
