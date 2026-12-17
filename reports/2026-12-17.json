@@ -1,0 +1,444 @@
+{
+ "title": "Report automatico notizie e aggiornamenti AI",
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17T05:33:21.451649+00:00",
+ "reading_minutes": 5,
+ "in_breve": [
+  "Claude Code 2.1.349 porta eventi dai server MCP (beta) e il plugin Claude Platform; Anthropic pubblica la guida su come impostare sessioni lunghe e sicure.",
+  "Muse Image 2.0 e Muse Video 2.0 di Meta arrivano su Higgsfield: video fino a 30 secondi con audio, a 1 credito al secondo fino al 22 dicembre.",
+  "Claude si integra meglio in Microsoft 365 (Outlook disponibile su tutti i piani a pagamento) e ora si può accedere ai plugin con l'account Claude."
+ ],
+ "picks": {
+  "linkedin": {
+   "item_id": "2026-12-17-09",
+   "score": 8,
+   "hook": "Quante telefonate perde il tuo studio dopo le 18? Ognuna è un cliente che chiama il prossimo su Google.",
+   "why": "Agente vocale fuori orario: problema concreto per studi e PMI, fonte ufficiale, aggancio al pilastro che rende di più.",
+   "target": "titolari di studi e PMI con 10-20 persone che perdono chiamate fuori orario",
+   "pain": "Le chiamate fuori orario restano senza risposta e il cliente passa alla concorrenza.",
+   "angle": "Parti dalle chiamate perse dopo l'orario d'ufficio. ElevenLabs descrive come un'AI instrada, risponde alle FAQ, raccoglie lead e fissa appuntamenti. Chiudi con cosa verificare domani: quante chiamate perdi e quanto vale ciascuna.",
+   "caveat": "",
+   "alternatives": [
+    {
+     "item_id": "2026-12-17-04",
+     "reason": "Claude in Outlook: email e presentazioni per professionisti che vivono in Office.",
+     "title": "Claude per Microsoft 365: Outlook disponibile su tutti i piani a pagamento"
+    },
+    {
+     "item_id": "2026-12-17-06",
+     "reason": "Artifact vivi con routine: tracker e dashboard per le PMI.",
+     "title": "Come il team Claude Code usa gli Artifacts: effimeri contro vivi"
+    }
+   ],
+   "title": "Risposta fuori orario con l'AI: guida ElevenLabs al supporto 24/7",
+   "badge": "ufficiale",
+   "section": "elevenlabs"
+  },
+  "short": {
+   "item_id": "2026-12-17-08",
+   "score": 7,
+   "hook": "Dai a Claude una voce, effetti sonori e musica in un comando.",
+   "why": "Si installa con una riga, senza API key. Effetto wow immediato e voglia di commentare per ottenere il comando.",
+   "title": "ElevenLabs MCP: voci, effetti e musica dentro Claude, ChatGPT e Codex",
+   "badge": "ufficiale",
+   "section": "elevenlabs"
+  }
+ },
+ "sections": [
+  {
+   "id": "claude",
+   "title": "Universo Claude",
+   "items": [
+    {
+     "id": "2026-12-17-01",
+     "subsection": "code",
+     "subsection_label": "Claude Code",
+     "title": "Claude Code 2.1.349: eventi dai server MCP e plugin Claude Platform",
+     "summary": "La release 2.1.349 di Claude Code aggiunge l'iscrizione agli eventi dei server MCP, in beta opt-in, e il plugin Claude Platform che cerca nelle docs dell'API mentre lavori. Include anche molte correzioni su sessioni riprese, subagenti e permessi.",
+     "key_points": [
+      "Eventi MCP: beta opt-in su Pro, Max e Ultra.",
+      "Claude Platform si disattiva da /plugin; solo sessioni interattive da terminale.",
+      "Nuova variabile CLAUDE_CODE_WEB_SEARCH_MODEL per scegliere il modello delle ricerche web.",
+      "Corretti bug su subagenti, agenti in background e sessioni riprese dopo crash."
+     ],
+     "why": "Uso Claude Code ogni giorno: gli eventi MCP e il plugin con le docs API sono utili per costruire agenti e automazioni per i clienti.",
+     "badge": "ufficiale",
+     "badge_note": "Note di rilascio ufficiali nel repository anthropics di Claude Code.",
+     "importance": 1,
+     "primary_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+     "sources": [
+      {
+       "name": "Claude Code (release)",
+       "title": "v2.1.349",
+       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+       "official": true,
+       "kind": "release",
+       "item_id": "ec8b4b9ef15f",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-17-02",
+     "subsection": "code",
+     "subsection_label": "Claude Code",
+     "title": "Anthropic ripensa le best practice di Claude Code: conta il setup, non il prompt",
+     "summary": "Secondo la guida di Lydia Hallie, le buone pratiche si sono spostate dal prompt al setup. Con modelli che lavorano per ore, servono sessioni sicure, che restino sul compito e producano codice che supera i tuoi controlli.",
+     "key_points": [
+      "Indice: auto mode, regole deny, sandbox, sessioni nel cloud.",
+      "Si aggiungono controlli obbligatori via hook e la stessa CI su ogni PR.",
+      "Una sessione può avviarne altre; la guida include prompt da copiare.",
+      "Lettura stimata: 38 minuti."
+     ],
+     "why": "È una checklist per impostare sessioni lunghe e sicure, utile per le mie routine nel cloud e per i progetti dei clienti.",
+     "badge": "ufficiale",
+     "badge_note": "Articolo del blog ufficiale claude.dev, firmato da Lydia Hallie.",
+     "importance": 1,
+     "primary_url": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+     "sources": [
+      {
+       "name": "Blog Claude",
+       "title": "Rethinking Claude Code best practices / claude.dev Blog",
+       "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+       "official": true,
+       "kind": "article",
+       "item_id": "e1b04da98eb2",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-17-04",
+     "subsection": "chat",
+     "subsection_label": "Chat (app claude.ai)",
+     "title": "Claude per Microsoft 365: Outlook disponibile su tutti i piani a pagamento",
+     "summary": "Claude for Outlook è disponibile su tutti i piani a pagamento e si affianca a Excel, PowerPoint e Word. Migliorano le revisioni in Word e la creazione di presentazioni in PowerPoint.",
+     "key_points": [
+      "Outlook: puoi salvare feedback sullo stile delle bozze; supporta le riunioni ricorrenti.",
+      "Word: modifiche tracciate in un unico elenco, con barra laterale.",
+      "PowerPoint: segue i template aziendali e lavora su più slide insieme.",
+      "Enterprise: Compliance API, OpenTelemetry e chiavi gestite dal cliente."
+     ],
+     "why": "Posso proporlo a clienti professionisti che vivono in Office, per automatizzare email e presentazioni.",
+     "badge": "ufficiale",
+     "badge_note": "Annuncio sul sito ufficiale Claude.com.",
+     "importance": 2,
+     "primary_url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+     "sources": [
+      {
+       "name": "Claude.com",
+       "title": "Advancing Claude for Microsoft 365",
+       "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+       "official": true,
+       "kind": "article",
+       "item_id": "063456e38841",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-17-05",
+     "subsection": "ecosistema",
+     "subsection_label": "Ecosistema a 360° — modelli, API, SDK, azienda",
+     "title": "Accedi ai plugin con l'account Claude: login unico in beta",
+     "summary": "Gli utenti possono registrarsi e accedere ai plugin supportati con il proprio account Claude. Gli sviluppatori possono aggiungere Claude come opzione di accesso dal server MCP del plugin o dal login della loro app.",
+     "key_points": [
+      "Beta su Free, Pro, Max, Ultra e Team.",
+      "Plugin supportati: Airtable, Netlify, Supabase, Vercel, Webflow, Wix, Zapier e altri.",
+      "HubSpot e Plaud in arrivo.",
+      "Solo accesso: non include crediti o utilizzo del piano Claude."
+     ],
+     "why": "Se un giorno creo plugin o app per clienti, il login con Claude riduce l'abbandono in fase di registrazione.",
+     "badge": "ufficiale",
+     "badge_note": "Annuncio sul sito ufficiale Claude.com.",
+     "importance": 2,
+     "primary_url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+     "sources": [
+      {
+       "name": "Claude.com",
+       "title": "Let users sign up and connect to your plugin with their Claude account",
+       "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+       "official": true,
+       "kind": "article",
+       "item_id": "75512a333c88",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-17-06",
+     "subsection": "code",
+     "subsection_label": "Claude Code",
+     "title": "Come il team Claude Code usa gli Artifacts: effimeri contro vivi",
+     "summary": "Il team distingue gli artifact effimeri, utili per un momento, da quelli vivi, che restano una fonte di verità. Prima di crearne uno si chiede quanto resterà rilevante. Quelli vivi hanno un responsabile o una routine che li aggiorna.",
+     "key_points": [
+      "Esempio vivo: un Project Tracker con obiettivi, milestone e regole.",
+      "Esempio effimero: un meeting brief, mai riaperto dopo la riunione.",
+      "Gli artifact vivi usano dati live o routine, con l'ultimo aggiornamento visibile.",
+      "Degli effimeri conviene salvare ciò che serve prima di scartarli."
+     ],
+     "why": "Il modello vivo con routine è un'idea concreta per dashboard e tracker che posso offrire ai clienti.",
+     "badge": "ufficiale",
+     "badge_note": "Articolo sul sito ufficiale Claude.com.",
+     "importance": 2,
+     "primary_url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
+     "sources": [
+      {
+       "name": "Claude.com",
+       "title": "How the Claude Code team uses Artifacts",
+       "url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
+       "official": true,
+       "kind": "article",
+       "item_id": "0523dece6a19",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "higgsfield",
+   "title": "Higgsfield",
+   "items": [
+    {
+     "id": "2026-12-17-03",
+     "subsection": "",
+     "subsection_label": "",
+     "title": "Higgsfield porta Muse Image 2.0 e Muse Video 2.0 di Meta",
+     "summary": "I nuovi modelli di Meta per immagini e video sono disponibili su Higgsfield. Muse Video 2.0 genera clip fino a 30 secondi con audio nativo ed è forte nella recitazione dei personaggi. Fino al 22 dicembre costa 1 credito al secondo.",
+     "key_points": [
+      "Image: modifica o composizione da 2 a 10 riferimenti, 1K o 2K, PNG.",
+      "Video: clip da 4 a 30 secondi a 720p, sempre con audio.",
+      "Punti deboli: prompt brevi per le immagini; azione e oggetti nei video.",
+      "Promo a 1 credito al secondo fino al 22 dicembre 2026."
+     ],
+     "why": "Posso provarli per video e caroselli di clienti, con la promo ancora attiva per pochi giorni.",
+     "badge": "ufficiale",
+     "badge_note": "Annuncio sul blog ufficiale Higgsfield; i test citati sono quelli di Higgsfield, non indipendenti.",
+     "importance": 1,
+     "primary_url": "https://higgsfield.ai/blog/muse-2-0-on-higgsfield",
+     "sources": [
+      {
+       "name": "Blog Higgsfield",
+       "title": "Introducing Muse 2.0 on Higgsfield: Meta’s New Image and Video Model Family",
+       "url": "https://higgsfield.ai/blog/muse-2-0-on-higgsfield",
+       "official": true,
+       "kind": "article",
+       "item_id": "4fe84860e7da",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-17-07",
+     "subsection": "",
+     "subsection_label": "",
+     "title": "Generare immagini e video in Cursor e Codex con Higgsfield",
+     "summary": "Higgsfield si collega a Cursor (ora Grok Build) e a Codex con il plugin MCP o con CLI + Skills, senza API key. Basta accedere al proprio account e chiedere all'agente l'asset, indicando dove salvarlo nel progetto.",
+     "key_points": [
+      "Serve un piano Higgsfield a pagamento; i crediti sono gli stessi del web.",
+      "Plugin MCP per la chat; CLI + Skills per batch e terminale (richiede Node.js).",
+      "Circa 1 credito per un'immagine con GPT Image 2.6.",
+      "13 crediti per un video da 5 secondi a 720p con Seedance 2.0 Mini."
+     ],
+     "why": "Posso far generare asset (icone, video hero) direttamente nei progetti di siti per i clienti.",
+     "badge": "ufficiale",
+     "badge_note": "Guida sul blog ufficiale Higgsfield; i test sono di Higgsfield su piano Enterprise.",
+     "importance": 2,
+     "primary_url": "https://higgsfield.ai/blog/how-to-generate-ai-videos-and-images-in-cursor-and-codex",
+     "sources": [
+      {
+       "name": "Blog Higgsfield",
+       "title": "How to Generate AI Videos and Images in Cursor and Codex",
+       "url": "https://higgsfield.ai/blog/how-to-generate-ai-videos-and-images-in-cursor-and-codex",
+       "official": true,
+       "kind": "article",
+       "item_id": "54924637a609",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "elevenlabs",
+   "title": "ElevenLabs",
+   "items": [
+    {
+     "id": "2026-12-17-08",
+     "subsection": "",
+     "subsection_label": "",
+     "title": "ElevenLabs MCP: voci, effetti e musica dentro Claude, ChatGPT e Codex",
+     "summary": "Il server MCP di ElevenLabs collega il tuo assistente a voci, effetti sonori e musica, con un solo accesso OAuth e senza API key. Tutto usa i crediti del workspace ElevenLabs. Lo streamer xQc lo ha usato per aggiungere audio ai suoi giochi.",
+     "key_points": [
+      "Claude Code: claude mcp add --transport http elevenlabs https://api.elevenlabs.io/v1/mcp, poi /mcp.",
+      "Voci: scegli, progetta, clona (Instant da 1-2 minuti, Professional da 30+).",
+      "Include Voice Changer v2, SFX v3 ed Eleven Music v2.",
+      "Clona solo la tua voce o una con permesso."
+     ],
+     "why": "Lo collego a Claude Code per voiceover, effetti e agenti vocali, utili per video e Short dei clienti.",
+     "badge": "ufficiale",
+     "badge_note": "Due articoli del blog ufficiale ElevenLabs; il caso xQc è raccontato da ElevenLabs stessa.",
+     "importance": 2,
+     "primary_url": "https://elevenlabs.io/blog/get-started-with-elevenlabs-mcp",
+     "sources": [
+      {
+       "name": "Blog ElevenLabs",
+       "title": "How to get started with the ElevenLabs MCP",
+       "url": "https://elevenlabs.io/blog/get-started-with-elevenlabs-mcp",
+       "official": true,
+       "kind": "article",
+       "item_id": "493ba42dc163",
+       "meta": {},
+       "link": "ok"
+      },
+      {
+       "name": "Blog ElevenLabs",
+       "title": "How xQc used the ElevenLabs MCP to add voices, sound effects, and music to his games",
+       "url": "https://elevenlabs.io/blog/xqc-elevenlabs-mcp",
+       "official": true,
+       "kind": "article",
+       "item_id": "bd3f3d42e2e5",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-17-09",
+     "subsection": "",
+     "subsection_label": "",
+     "title": "Risposta fuori orario con l'AI: guida ElevenLabs al supporto 24/7",
+     "summary": "La guida spiega come un servizio di risposta AI gestisce le chiamate fuori orario: instrada, risponde alle FAQ, raccoglie lead e fissa appuntamenti. Confronta tre modelli: segreteria, servizio con operatori e AI.",
+     "key_points": [
+      "Citata una ricerca Five9: l'81% delle organizzazioni usa già AI nei contact center.",
+      "Autenticazione del chiamante tramite strumenti integrati, con escalation allo staff.",
+      "ROI: ricavi recuperati dalle chiamate contro costi di piano e operativi."
+     ],
+     "why": "È un caso d'uso da proporre a studi medici e piccole aziende come agente vocale per la mia agenzia.",
+     "badge": "ufficiale",
+     "badge_note": "Guida sul blog ufficiale ElevenLabs; contenuto in parte promozionale.",
+     "importance": 3,
+     "primary_url": "https://elevenlabs.io/blog/after-hours-answering-guide",
+     "sources": [
+      {
+       "name": "Blog ElevenLabs",
+       "title": "After-hours answering guide: How to provide 24/7 customer support",
+       "url": "https://elevenlabs.io/blog/after-hours-answering-guide",
+       "official": true,
+       "kind": "article",
+       "item_id": "7a386841ab5d",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "creators",
+   "title": "Dai creator che seguo",
+   "items": []
+  },
+  {
+   "id": "github",
+   "title": "GitHub: repo e skill per la mia agenzia",
+   "items": []
+  },
+  {
+   "id": "virali",
+   "title": "Da provare: repo, skill e tool virali (idee per gli Shorts)",
+   "items": [
+    {
+     "id": "2026-12-17-10",
+     "subsection": "app",
+     "subsection_label": "App e tool AI",
+     "title": "Cra: browser open source gratuito per Mac che replica Arc",
+     "summary": "Cra è un browser open source e gratuito, solo per Mac, che riprende le funzioni di Arc: spazi, tab fissati, barra comandi e split view. Importa la barra laterale di Arc.",
+     "key_points": [
+      "Cosa fa: spazi, tab fissati, barra comandi, split view.",
+      "Come si prova: scarica l'app da crabrowser.app (solo Mac).",
+      "Costo: gratis, open source con licenza MIT.",
+      "Il maker dice che Arc smette di funzionare il 22 dicembre."
+     ],
+     "why": "Piacerà a chi usa Arc e cerca un'alternativa gratuita: spunto per uno Short rivolto ai professionisti Mac.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle (1.100) e licenza MIT verificate su GitHub; le funzioni sono dichiarate dagli autori e la fonte è solo la ricerca web.",
+     "importance": 3,
+     "short_hook": "Arc sta per chiudere? Questo browser è gratis.",
+     "primary_url": "https://github.com/VictorKildahl/cra",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "Cra (browser open source stile Arc)",
+       "url": "https://github.com/VictorKildahl/cra",
+       "official": false,
+       "kind": "repo",
+       "item_id": "7a9fb1b1d7dd",
+       "meta": {
+        "stars": 1100,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "collected": 47,
+  "stories": 10,
+  "discarded": 36,
+  "dropped_broken_links": [],
+  "source_errors": [],
+  "window_hours": 26,
+  "model": "sonnet",
+  "checks": {
+   "links_tested": 11,
+   "links_ok": 11,
+   "links_unverifiable": 0,
+   "repos_verified": 1,
+   "badges": {
+    "ufficiale": 9,
+    "dal_repo": 1
+   },
+   "write_attempts": 1
+  },
+  "claude": {
+   "selezione": {
+    "secs": 5.4,
+    "turns": 2,
+    "input_tokens": 17486,
+    "cache_read_tokens": 0,
+    "output_tokens": 772,
+    "equivalent_api_usd": 0.07765999999999999
+   },
+   "scrittura": {
+    "secs": 26.7,
+    "turns": 2,
+    "input_tokens": 21930,
+    "cache_read_tokens": 0,
+    "output_tokens": 4041,
+    "equivalent_api_usd": 0.128126,
+    "attempts": 1
+   },
+   "scelte": {
+    "secs": 9.5,
+    "turns": 3,
+    "input_tokens": 16061,
+    "cache_read_tokens": 15245,
+    "output_tokens": 1200,
+    "equivalent_api_usd": 0.0777605
+   }
+  }
+ }
+}
