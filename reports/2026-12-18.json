@@ -1,0 +1,742 @@
+{
+ "title": "Report automatico notizie e aggiornamenti AI",
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18T05:33:55.258673+00:00",
+ "reading_minutes": 9,
+ "in_breve": [
+  "Claude Code 2.1.352 aggiunge `/code-review --stack`, regole deny/ask per singolo parametro MCP e molte correzioni, tra cui i risultati di `claude -p`.",
+  "Claude lancia in beta 'quick write' (dettatura in qualsiasi app del desktop) e la traduzione dal vivo; dettatura in 60 lingue, modalità vocale in 50.",
+  "ElevenLabs presenta Eleven Lipsync, primo modello di sincronizzazione labiale, e Apps in ElevenCreative; Freefall, agente open source a voce, ha già circa 27.000 stelle."
+ ],
+ "picks": {
+  "linkedin": {
+   "item_id": "2026-12-18-14",
+   "score": 6,
+   "hook": "ElevenLabs dice alle banche: non misurate l'agente vocale sul costo per chiamata. Nella tua azienda, quante telefonate ripetitive rubano ore al team?",
+   "why": "Parla di agenti che gestiscono chiamate, il tema che rende di più. Fonte ufficiale, con criteri pratici su cosa automatizzare per primo.",
+   "target": "titolari di PMI con 10-20 persone che rispondono a mano alle telefonate",
+   "pain": "Il team perde ore ogni giorno su telefonate e richieste semplici e ripetitive.",
+   "angle": "Parti dalle telefonate ripetitive che occupano il team. ElevenLabs consiglia di iniziare da richieste semplici e di misurare l'agente su risoluzione e fidelizzazione, non sul costo. Spiega cosa chiedere a chi propone un agente vocale.",
+   "caveat": "",
+   "alternatives": [
+    {
+     "item_id": "2026-12-18-10",
+     "reason": "Caso con numeri (118 a 15 giorni), ma da verificare e azienda da 70 persone.",
+     "title": "Giovanni Beggiato: un 'company brain' su GitHub per un'azienda di 70 persone"
+    },
+    {
+     "item_id": "2026-12-18-09",
+     "reason": "Flussi riusabili ogni settimana, ma è uno strumento creativo, meno vicino al problema.",
+     "title": "ElevenLabs lancia Apps in ElevenCreative: flussi creativi riutilizzabili"
+    }
+   ],
+   "title": "ElevenLabs: casi d'uso degli agenti AI in banca e cosa automatizzare",
+   "badge": "ufficiale",
+   "section": "elevenlabs"
+  },
+  "short": {
+   "item_id": "2026-12-18-12",
+   "score": 7,
+   "hook": "Un'AI che vede il tuo schermo e agisce mentre parli, gratis.",
+   "why": "Effetto wow immediato: agente a voce open source e gratuito, con modello Demo offline. Si prova subito su Mac e spinge a chiedere il link.",
+   "title": "Freefall e cloni open source di OpenAI Skydive: agenti a voce che usano il computer",
+   "badge": "dal_repo",
+   "section": "virali"
+  }
+ },
+ "sections": [
+  {
+   "id": "claude",
+   "title": "Universo Claude",
+   "items": [
+    {
+     "id": "2026-12-18-01",
+     "subsection": "code",
+     "subsection_label": "Claude Code",
+     "title": "Claude Code 2.1.352: /code-review --stack, regole MCP per parametro e molti fix",
+     "summary": "La release 2.1.352 aggiunge `/code-review --stack`, che rivede un branch e quelli su cui poggia in un'unica esecuzione. Introduce regole deny/ask su un singolo parametro di uno strumento MCP e correzioni importanti, tra cui i risultati di `claude -p`.",
+     "key_points": [
+      "Con `--comment`, ogni risultato va nella pull request del proprio branch.",
+      "Regole deny/ask su parametro MCP, es. `mcp__github__create_pull_request(repo:acme*)`.",
+      "`/diff` ora ha tab per più repository e supporta cartelle con più repo.",
+      "Corretto `claude -p` che restituiva solo l'ultima parte della risposta."
+     ],
+     "why": "Usando Claude Code ogni giorno, le regole MCP più fini e il fix di `claude -p` ti servono per le automazioni nel cloud da proporre ai clienti.",
+     "badge": "ufficiale",
+     "badge_note": "Note di rilascio ufficiali del repository anthropics/claude-code.",
+     "importance": 1,
+     "primary_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+     "sources": [
+      {
+       "name": "Claude Code (release)",
+       "title": "v2.1.352",
+       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+       "official": true,
+       "kind": "release",
+       "item_id": "094dcfd5072c",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-18-02",
+     "subsection": "chat",
+     "subsection_label": "Chat (app claude.ai)",
+     "title": "Claude: quick write per dettare in qualsiasi app, traduzione dal vivo e più lingue",
+     "summary": "Anthropic lancia in beta quick write nell'app desktop di Claude: tieni premuta una scorciatoia, parli e il testo appare nell'app in cui stai scrivendo. Arrivano anche la traduzione vocale dal vivo e più lingue per dettatura e modalità vocale.",
+     "key_points": [
+      "Quick write: beta su Free, Pro, Max e Ultra; non ancora su Team o Enterprise.",
+      "Non funziona nei terminali né nei campi password; l'audio non viene salvato.",
+      "Dettatura in 60 lingue (prima 23), modalità vocale in 50 (prima 15).",
+      "Traduzione dal vivo: beta su iPhone e Android, piani Pro, Max e Ultra."
+     ],
+     "why": "Quick write accelera la scrittura di post e script, e la traduzione dal vivo può diventare un caso d'uso concreto per clienti con interlocutori stranieri.",
+     "badge": "ufficiale",
+     "badge_note": "Annuncio sul sito ufficiale Claude.com.",
+     "importance": 1,
+     "primary_url": "https://claude.com/resources/articles/talk-instead-of-type",
+     "sources": [
+      {
+       "name": "Claude.com",
+       "title": "Talk instead of type with Claude in more apps and languages",
+       "url": "https://claude.com/resources/articles/talk-instead-of-type",
+       "official": true,
+       "kind": "article",
+       "item_id": "9f49091739d3",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-18-05",
+     "subsection": "ecosistema",
+     "subsection_label": "Ecosistema a 360° — modelli, API, SDK, azienda",
+     "title": "Anthropic: zero data retention con Enterprise Frontier Safeguards per i clienti di chi costruisce su Claude",
+     "summary": "Chi sviluppa prodotti sulla Claude Platform può ora offrire ai propri clienti idonei la zero data retention con Enterprise Frontier Safeguards, in beta pubblica. Include il monitoraggio automatico dell'uso improprio senza che Anthropic conservi i dati.",
+     "key_points": [
+      "Lo storage di input e output è del cliente o dell'azienda, con chiavi di cifratura proprie.",
+      "Nessuna revisione umana da parte di Anthropic o del cloud provider.",
+      "I dati non servono mai per addestrare modelli.",
+      "Servono requisiti di idoneità sia per l'azienda sia per i clienti."
+     ],
+     "why": "Se creerai agenti AI per studi legali o aziende regolamentate, è un argomento di privacy da citare ai clienti.",
+     "badge": "ufficiale",
+     "badge_note": "Annuncio su Claude.com confermato dalle release notes ufficiali della Claude Platform.",
+     "importance": 2,
+     "primary_url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+     "sources": [
+      {
+       "name": "Claude.com",
+       "title": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
+       "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+       "official": true,
+       "kind": "article",
+       "item_id": "7fa1ce9487df",
+       "meta": {},
+       "link": "ok"
+      },
+      {
+       "name": "Release notes Claude Platform",
+       "title": "Claude Platform — release notes — December 17, 2026",
+       "url": "https://platform.claude.com/docs/en/release-notes/overview#december-17-2026",
+       "official": true,
+       "kind": "changelog",
+       "item_id": "4cad293a34d1",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-18-06",
+     "subsection": "ecosistema",
+     "subsection_label": "Ecosistema a 360° — modelli, API, SDK, azienda",
+     "title": "Claude Conjectures: catalogo aperto di scoperte in biologia e fino a 100 milioni di dollari di fondi",
+     "summary": "Anthropic ha usato squadre di agenti Claude su dati genomici pubblici ottenendo decine di migliaia di candidate scoperte. Ne pubblica alcune centinaia in un catalogo aperto e stanzia fino a 100 milioni di dollari in grant.",
+     "key_points": [
+      "Le 'congetture' hanno forti evidenze ma non sono confermate da esperimenti.",
+      "Lavoro durato due mesi con squadre di migliaia di agenti.",
+      "Prime prove preliminari in laboratorio a supporto di quattro congetture.",
+      "Il catalogo è accompagnato da un modulo per richiedere i grant."
+     ],
+     "why": "È un esempio concreto di agenti che lavorano in parallelo e con verifica, utile come caso da raccontare in un contenuto.",
+     "badge": "ufficiale",
+     "badge_note": "Annuncio sul sito Anthropic, ripreso su Hacker News (546 punti) e nel podcast Inside Anthropic; i risultati restano da confermare sperimentalmente.",
+     "importance": 2,
+     "primary_url": "https://www.anthropic.com/conjectures",
+     "sources": [
+      {
+       "name": "Anthropic",
+       "title": "Introducing Claude Conjectures",
+       "url": "https://www.anthropic.com/conjectures",
+       "official": true,
+       "kind": "article",
+       "item_id": "98485e87b11c",
+       "meta": {},
+       "link": "ok"
+      },
+      {
+       "name": "Anthropic",
+       "title": "Inside Anthropic \\ Episode 3",
+       "url": "https://www.anthropic.com/podcast/the-latest-from-our-biology-team",
+       "official": true,
+       "kind": "article",
+       "item_id": "e65d155bfc51",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-18-07",
+     "subsection": "ecosistema",
+     "subsection_label": "Ecosistema a 360° — modelli, API, SDK, azienda",
+     "title": "Come sei team valutano i nuovi modelli: eval costruite sul lavoro reale",
+     "summary": "Claude.com racconta come sei aziende testano i nuovi modelli sul proprio lavoro invece di affidarsi ai benchmark pubblici, ormai saturi. Costruiscono eval da compiti reali e misurano velocità, costo e coerenza oltre all'accuratezza.",
+     "key_points": [
+      "Su un sottoinsieme di SWE-bench Pro: Opus 5.5 89,9%, Fable 5.2 93%.",
+      "Rogo: 928 compiti e 15.656 criteri di valutazione scritti da esperti.",
+      "Si provano tutti i livelli di effort e si controlla anche l'eval stessa."
+     ],
+     "why": "Puoi copiare il metodo per scegliere il modello giusto per l'agente di un cliente, testandolo sui suoi compiti reali.",
+     "badge": "ufficiale",
+     "badge_note": "Articolo sul sito ufficiale Claude.com; i risultati dei team sono riportati da Anthropic.",
+     "importance": 2,
+     "primary_url": "https://claude.com/resources/articles/how-teams-evaluate-new-models",
+     "sources": [
+      {
+       "name": "Claude.com",
+       "title": "How six teams evaluate new models",
+       "url": "https://claude.com/resources/articles/how-teams-evaluate-new-models",
+       "official": true,
+       "kind": "article",
+       "item_id": "f148e7650829",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-18-13",
+     "subsection": "code",
+     "subsection_label": "Claude Code",
+     "title": "Percorso verso un SDLC nativo AI: da dove iniziare con Claude Code",
+     "summary": "Claude.com amplia la sua guida sul ciclo di sviluppo software con AI, spiegando i prerequisiti e i tre passi per iniziare. Il consiglio è trovare la fase in cui il lavoro attende di più e correggerla con un solo team.",
+     "key_points": [
+      "Prerequisito: un team usa Claude Code su lavoro reale ogni settimana.",
+      "Claude Ship richiede repository GitHub e un piano Team o Enterprise.",
+      "Claude Ship non è disponibile con ZDR, configurazione HIPAA o chiavi gestite dal cliente."
+     ],
+     "why": "Dà un metodo graduale per proporre Claude Code a un cliente con un team di sviluppo.",
+     "badge": "ufficiale",
+     "badge_note": "Articolo sul sito ufficiale Claude.com.",
+     "importance": 3,
+     "primary_url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+     "sources": [
+      {
+       "name": "Claude.com",
+       "title": "The path to an AI-native SDLC: where and how to start",
+       "url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+       "official": true,
+       "kind": "article",
+       "item_id": "1aebd744c296",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "higgsfield",
+   "title": "Higgsfield",
+   "items": [
+    {
+     "id": "2026-12-18-03",
+     "subsection": "",
+     "subsection_label": "",
+     "title": "Higgsfield: come fare un trailer cinematografico con Cinema Studio 4.0 in 8 passi",
+     "summary": "La guida ufficiale di Higgsfield spiega come costruire un trailer di 45–60 secondi con Cinema Studio 4.0: scaletta in tre atti, riferimenti per personaggi e luoghi, un prompt a tempo per atto e clip da 15 secondi con audio.",
+     "key_points": [
+      "Cinema Studio 4.0 genera clip fino a 30 secondi con effetti, voce e musica.",
+      "Quattro scene da 15 s a 720p costano 420 crediti (600 con bozze a 480p).",
+      "Il piano Plus include 1.200 crediti al mese.",
+      "Usa storie originali: YouTube ha bannato canali con trailer AI non etichettati di film reali."
+     ],
+     "why": "È un flusso replicabile per creare trailer o video promozionali per i clienti e un tutorial pronto da trasformare in contenuto.",
+     "badge": "ufficiale",
+     "badge_note": "Guida pubblicata sul blog ufficiale Higgsfield; costi e funzioni sono dichiarati dall'azienda.",
+     "importance": 1,
+     "primary_url": "https://higgsfield.ai/blog/how-to-make-an-ai-movie-trailer",
+     "sources": [
+      {
+       "name": "Blog Higgsfield",
+       "title": "How to Make an AI Movie Trailer",
+       "url": "https://higgsfield.ai/blog/how-to-make-an-ai-movie-trailer",
+       "official": true,
+       "kind": "article",
+       "item_id": "960f3c3effd7",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-18-08",
+     "subsection": "",
+     "subsection_label": "",
+     "title": "Higgsfield: 10 prompt video cinematografici con impostazioni e costi",
+     "summary": "La guida di Higgsfield mostra 10 prompt per Cinema Studio 4.0, ognuno con il video prodotto e le impostazioni usate. Spiega una struttura fissa del prompt: stile e camera, scena, personaggi, azioni a tempo, luce e suono.",
+     "key_points": [
+      "A 1080p: 80 crediti per 5 s, 160 per 10 s, 240 per 15 s.",
+      "Servono in media circa 3 tentativi, ognuno da 4 generazioni.",
+      "Il prompt termina con esclusioni come «No text, no logos».",
+      "Il tracciamento del luogo tra i tagli è il problema più frequente nell'inseguimento."
+     ],
+     "why": "Ti dà un modello di prompt da riusare per video per i clienti e da mostrare in un contenuto formativo.",
+     "badge": "ufficiale",
+     "badge_note": "Guida sul blog ufficiale Higgsfield; i test sono stati fatti dall'azienda il 16/12/2026.",
+     "importance": 2,
+     "primary_url": "https://higgsfield.ai/blog/ai-video-prompts",
+     "sources": [
+      {
+       "name": "Blog Higgsfield",
+       "title": "AI Video Prompts: 10 Cinematic Video Prompt Examples",
+       "url": "https://higgsfield.ai/blog/ai-video-prompts",
+       "official": true,
+       "kind": "article",
+       "item_id": "18cc97eb16fc",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "elevenlabs",
+   "title": "ElevenLabs",
+   "items": [
+    {
+     "id": "2026-12-18-04",
+     "subsection": "",
+     "subsection_label": "",
+     "title": "ElevenLabs lancia Eleven Lipsync, il suo primo modello di lip sync",
+     "summary": "Eleven Lipsync prende un video e una nuova traccia audio e fa muovere le labbra di chi parla in sincronia con l'audio. Completa il doppiaggio automatico: ora si localizzano non solo l'audio ma anche il video.",
+     "key_points": [
+      "Disponibile oggi in ElevenAPI, ElevenCreative e nell'MCP ospitato di ElevenLabs.",
+      "Sincronizza solo chi parla; chi ascolta mantiene l'espressione originale.",
+      "Funziona con qualsiasi audio, purché ogni battuta mantenga la lunghezza originale.",
+      "Si abbina a Eleven Dubbing v2.5 per la localizzazione."
+     ],
+     "why": "Per l'agenzia è utile per doppiare video face-to-camera di un cliente in più lingue, o per un contenuto su doppiaggio AI.",
+     "badge": "ufficiale",
+     "badge_note": "Annuncio sul blog ufficiale ElevenLabs.",
+     "importance": 1,
+     "primary_url": "https://elevenlabs.io/blog/eleven-lipsync",
+     "sources": [
+      {
+       "name": "Blog ElevenLabs",
+       "title": "Introducing Eleven Lipsync, our first lip sync model",
+       "url": "https://elevenlabs.io/blog/eleven-lipsync",
+       "official": true,
+       "kind": "article",
+       "item_id": "fd799736359e",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-18-09",
+     "subsection": "",
+     "subsection_label": "",
+     "title": "ElevenLabs lancia Apps in ElevenCreative: flussi creativi riutilizzabili",
+     "summary": "Apps trasforma un flusso creativo ripetitivo in uno strumento personalizzato che chiunque nel team può usare, cambiando solo gli input. C'è una libreria di centinaia di App pronte, oppure se ne può far costruire una a Producer, l'agente di ElevenCreative.",
+     "key_points": [
+      "Esempi in libreria: Recast, Chimera, Dub & Sync.",
+      "Producer crea App su misura usando il brand kit.",
+      "Voci, musica ed effetti sono integrati nel flusso."
+     ],
+     "why": "Puoi impostare una volta il flusso per un cliente, ad esempio varianti di annunci, e riusarlo ogni settimana.",
+     "badge": "ufficiale",
+     "badge_note": "Annuncio sul blog ufficiale ElevenLabs.",
+     "importance": 2,
+     "primary_url": "https://elevenlabs.io/blog/elevencreative-apps",
+     "sources": [
+      {
+       "name": "Blog ElevenLabs",
+       "title": "Introducing Apps in ElevenCreative",
+       "url": "https://elevenlabs.io/blog/elevencreative-apps",
+       "official": true,
+       "kind": "article",
+       "item_id": "317a972bc5e9",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-18-14",
+     "subsection": "",
+     "subsection_label": "",
+     "title": "ElevenLabs: casi d'uso degli agenti AI in banca e cosa automatizzare",
+     "summary": "La guida di ElevenLabs sostiene che le banche dovrebbero misurare gli agenti vocali su risoluzione, vendita incrociata e fidelizzazione, non solo sul costo per chiamata. Propone di partire da richieste semplici come il cambio di indirizzo.",
+     "key_points": [
+      "Scegli i primi casi per importanza emotiva, complessità, conseguenze e fiducia.",
+      "Gli agenti devono leggere e aggiornare i sistemi della banca.",
+      "La fiducia cresce a fasi: chiamate simulate, poca parte del traffico, poi pieno volume."
+     ],
+     "why": "I criteri per scegliere cosa automatizzare valgono anche per gli agenti vocali che venderai a clienti di altri settori.",
+     "badge": "ufficiale",
+     "badge_note": "Guida sul blog ufficiale ElevenLabs; le raccomandazioni sono opinioni dell'azienda.",
+     "importance": 3,
+     "primary_url": "https://elevenlabs.io/blog/ai-agent-use-cases-banking",
+     "sources": [
+      {
+       "name": "Blog ElevenLabs",
+       "title": "AI agent use cases in banking: what to automate and how",
+       "url": "https://elevenlabs.io/blog/ai-agent-use-cases-banking",
+       "official": true,
+       "kind": "article",
+       "item_id": "0dee08ac4c6b",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "creators",
+   "title": "Dai creator che seguo",
+   "items": [
+    {
+     "id": "2026-12-18-10",
+     "subsection": "Giovanni Beggiato",
+     "subsection_label": "Giovanni Beggiato",
+     "title": "Giovanni Beggiato: un 'company brain' su GitHub per un'azienda di 70 persone",
+     "summary": "In un video live Beggiato mostra come ha mappato i flussi di Gobid, azienda italiana di aste industriali, per capire cosa automatizzare con l'AI. Spiega la differenza tra second brain e company brain e propone una roadmap su GitHub. Si tratta di un solo creator.",
+     "key_points": [
+      "Caso citato: un processo passato da 118 a 15 giorni all'anno.",
+      "Roadmap: skill e procedure standard, human in the loop, ambassador AI nei reparti.",
+      "Consiglia un pilot prima di estendere a tutta l'azienda."
+     ],
+     "why": "Il metodo di mappatura dei flussi e la roadmap sono utili per impostare un progetto di automazione per un cliente.",
+     "badge": "da_verificare",
+     "badge_note": "Unica fonte: video del creator Giovanni Beggiato; i dati citati non sono verificati.",
+     "importance": 2,
+     "primary_url": "https://www.youtube.com/watch?v=0W6vB000JS4",
+     "sources": [
+      {
+       "name": "YouTube · Giovanni Beggiato",
+       "title": "Ho Creato Una Company Brain Per Gestire 70 Persone (LIVE)",
+       "url": "https://www.youtube.com/watch?v=0W6vB000JS4",
+       "official": false,
+       "kind": "video",
+       "item_id": "f82683741e5f",
+       "meta": {
+        "creator": "Giovanni Beggiato",
+        "duration": null
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-18-11",
+     "subsection": "Riccardo Belli Contarini",
+     "subsection_label": "Riccardo Belli Contarini",
+     "title": "Riccardo Belli Contarini: test di 4 OCR open source su documenti difficili",
+     "summary": "Secondo Belli Contarini, quattro OCR open source provati su 10 documenti difficili funzionano bene. Ha preparato uno zip che controlla 83 librerie e isola il modello senza internet. Il resoconto è di un solo creator.",
+     "key_points": [
+      "Tre OCR su quattro ricostruiscono tutte le tabelle di un contratto fotografato male.",
+      "Unlimited OCR 2 di Baidu non legge la figura nelle planimetrie.",
+      "Test di sicurezza: 20 tentativi di uscire dalla gabbia senza internet."
+     ],
+     "why": "L'OCR locale può servire per clienti con contratti e documenti sensibili, e il tema sicurezza è un buon contenuto.",
+     "badge": "da_verificare",
+     "badge_note": "Unica fonte: post LinkedIn del creator; i risultati dei test non sono verificati.",
+     "importance": 2,
+     "primary_url": "https://www.linkedin.com/posts/riccardobellicontarini_il-lavoro-pi%C3%B9-noioso-del-mondo-lha-appena-activity-7539343029711605760-2Gt9",
+     "sources": [
+      {
+       "name": "LinkedIn · Riccardo Belli Contarini",
+       "title": "Riccardo Belli Contarini: Il lavoro più noioso del mondo l'ha appena automatizzato la Cina 🇨🇳 Gratis. Legg…",
+       "url": "https://www.linkedin.com/posts/riccardobellicontarini_il-lavoro-pi%C3%B9-noioso-del-mondo-lha-appena-activity-7539343029711605760-2Gt9",
+       "official": false,
+       "kind": "post",
+       "item_id": "03d22bfb4b98",
+       "meta": {
+        "creator": "Riccardo Belli Contarini"
+       },
+       "link": "non_verificabile"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-18-15",
+     "subsection": "Nick Saraev",
+     "subsection_label": "Nick Saraev",
+     "title": "Nick Saraev: come far aprire i tuoi DM freddi su Instagram",
+     "summary": "Saraev spiega che i DM freddi finiscono nelle richieste di messaggio e hanno due click da vincere: aprire l'anteprima e accettare. Sostiene che chi rivela tutto nell'anteprima perde il primo click. L'opinione è di un solo creator.",
+     "key_points": [
+      "Evita di far capire l'intera offerta dall'anteprima.",
+      "Secondo lui, meglio non usare «please».",
+      "I messaggi che si aprono sono quelli che non si risolvono dall'anteprima."
+     ],
+     "why": "Utile per il tuo outreach e per i clienti che usano Instagram per acquisire contatti.",
+     "badge": "da_verificare",
+     "badge_note": "Unica fonte: post LinkedIn di Nick Saraev; è un'opinione basata sulla sua esperienza.",
+     "importance": 3,
+     "primary_url": "https://www.linkedin.com/posts/nick-saraev_cold-dms-that-get-opened-activity-7539336213342699520-HvFK",
+     "sources": [
+      {
+       "name": "LinkedIn · Nick Saraev",
+       "title": "Nick Saraev: I get thousands of Instagram messages but 99% of them lose me before I've read a…",
+       "url": "https://www.linkedin.com/posts/nick-saraev_cold-dms-that-get-opened-activity-7539336213342699520-HvFK",
+       "official": false,
+       "kind": "post",
+       "item_id": "11117c4ada41",
+       "meta": {
+        "creator": "Nick Saraev"
+       },
+       "link": "non_verificabile"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github",
+   "title": "GitHub: repo e skill per la mia agenzia",
+   "items": [
+    {
+     "id": "2026-12-18-17",
+     "subsection": "claude",
+     "subsection_label": "Skill e tool per Claude",
+     "title": "google-gemini/gemini-skills: skill per usare le API Gemini negli agenti",
+     "summary": "Il repository raccoglie skill per costruire app con le API Gemini, pensate per colmare il ritardo di conoscenza dei modelli sulle novità. Secondo Google, la skill porta il codice corretto all'87% con Gemini 3 Flash e al 96% con Gemini 3.1 Pro.",
+     "key_points": [
+      "6.142 stelle, licenza Apache-2.0 (dati GitHub).",
+      "Skill per API, CLI, embeddings e RAG, Live API e video.",
+      "Segue lo standard agentskills.io."
+     ],
+     "why": "È un modello di come scrivere skill, utile se vuoi crearne per i flussi dei clienti.",
+     "badge": "ufficiale",
+     "badge_note": "Repository ufficiale google-gemini; stelle e licenza verificate su GitHub, i dati di performance sono dichiarati da Google.",
+     "importance": 3,
+     "primary_url": "https://github.com/google-gemini/gemini-skills",
+     "sources": [
+      {
+       "name": "github.com (via GitHub Trending)",
+       "title": "google-gemini/gemini-skills",
+       "url": "https://github.com/google-gemini/gemini-skills",
+       "official": true,
+       "kind": "repo",
+       "item_id": "4daf8da3273f",
+       "meta": {
+        "stars": 6142,
+        "stars_verified": true,
+        "license": "Apache-2.0"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-18-18",
+     "subsection": "design_web",
+     "subsection_label": "Design per siti e social",
+     "title": "svgdiagram: 1.073 template di diagrammi SVG che l'agente genera da JSON",
+     "summary": "svgdiagram offre 1.073 template di diagrammi in SVG che un agente AI può generare in locale da JSON, tramite CLI, server MCP, skill o SDK. Funziona senza chiavi API e senza browser.",
+     "key_points": [
+      "92 stelle, creato il 14/12/2026 (dati GitHub).",
+      "Licenza AGPL-3.0 con «Free Outputs»: controlla prima l'uso commerciale.",
+      "Richiede Node 20+ o Bun; esporta in chiaro, scuro e trasparente."
+     ],
+     "why": "Può servire per diagrammi e infografiche nei caroselli e nei siti dei clienti, ma verifica la licenza.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle e data verificate su GitHub; le funzioni sono dichiarate dagli autori e non provate.",
+     "importance": 3,
+     "primary_url": "https://github.com/tonyzedginidze/svgdiagram",
+     "sources": [
+      {
+       "name": "GitHub",
+       "title": "tonyzedginidze/svgdiagram",
+       "url": "https://github.com/tonyzedginidze/svgdiagram",
+       "official": false,
+       "kind": "repo",
+       "item_id": "0e58dc3545c8",
+       "meta": {
+        "stars": 92,
+        "stars_verified": true,
+        "license": "NOASSERTION"
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "virali",
+   "title": "Da provare: repo, skill e tool virali (idee per gli Shorts)",
+   "items": [
+    {
+     "id": "2026-12-18-12",
+     "subsection": "repo",
+     "subsection_label": "Repo GitHub",
+     "title": "Freefall e cloni open source di OpenAI Skydive: agenti a voce che usano il computer",
+     "summary": "Freefall è un agente open source a voce e schermo per Mac: gli parli, vede lo schermo e agisce mentre parli. Intorno nascono alternative open source ad OpenAI Skydive come Dive Makeup, OpenSkydive e Paraglide.",
+     "key_points": [
+      "Freefall: 26.964 stelle, creato il 15/12/2026, licenza MIT (dati GitHub).",
+      "Come si prova: DMG dalle release o `curl` dello script di installazione; modello «Demo» offline.",
+      "Costo: gratis; paghi solo l'uso di eventuali API.",
+      "Alternative: Dive Makeup (180 stelle), OpenSkydive (92), Paraglide (35)."
+     ],
+     "why": "Una novità virale e adatta a un Short, e mostra la direzione degli agenti vocali a cui puntare con l'agenzia.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle, date e licenza verificate su GitHub; le funzioni sono dichiarate dagli autori e non ancora provate.",
+     "importance": 2,
+     "short_hook": "Un agente AI open source che vede lo schermo e agisce mentre parli.",
+     "primary_url": "https://github.com/walidboulanouar/freefall",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "Freefall",
+       "url": "https://github.com/walidboulanouar/freefall",
+       "official": false,
+       "kind": "repo",
+       "item_id": "fabc7d36dd96",
+       "meta": {
+        "stars": 26964,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      },
+      {
+       "name": "GitHub",
+       "title": "web-casa/divemakeup",
+       "url": "https://github.com/web-casa/divemakeup",
+       "official": false,
+       "kind": "repo",
+       "item_id": "ca0d59acce42",
+       "meta": {
+        "stars": 180,
+        "stars_verified": true,
+        "license": "NOASSERTION"
+       },
+       "link": "ok"
+      },
+      {
+       "name": "GitHub",
+       "title": "Mars-CRM-Agent/OpenSkydive",
+       "url": "https://github.com/Mars-CRM-Agent/OpenSkydive",
+       "official": false,
+       "kind": "repo",
+       "item_id": "2ee7aa0ac0e7",
+       "meta": {
+        "stars": 92,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      },
+      {
+       "name": "GitHub",
+       "title": "priyanshusaini105/paraglide",
+       "url": "https://github.com/priyanshusaini105/paraglide",
+       "official": false,
+       "kind": "repo",
+       "item_id": "9ec2a540a35a",
+       "meta": {
+        "stars": 35,
+        "stars_verified": true,
+        "license": "Apache-2.0"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-18-16",
+     "subsection": "app",
+     "subsection_label": "App e tool AI",
+     "title": "Product Hunt: Gemini Live 1 e Gemini Live Duplex 1",
+     "summary": "Su Product Hunt compare Gemini Live 1 e Gemini Live Duplex 1, descritti come AI in tempo reale che vede, ascolta e parla contemporaneamente. La fonte non dà altri dettagli.",
+     "key_points": [],
+     "why": "Può interessare per gli agenti vocali, ma servono altre fonti per capire cosa offre.",
+     "badge": "da_verificare",
+     "badge_note": "Unica fonte: scheda Product Hunt con una descrizione di una riga.",
+     "importance": 3,
+     "short_hook": "Un'AI che vede, ascolta e parla nello stesso momento.",
+     "primary_url": "https://www.producthunt.com/products/google",
+     "sources": [
+      {
+       "name": "Product Hunt",
+       "title": "Gemini Live 1 & Gemini Live Duplex 1",
+       "url": "https://www.producthunt.com/products/google",
+       "official": false,
+       "kind": "article",
+       "item_id": "a797a71cd4a7",
+       "meta": {},
+       "link": "non_verificabile"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "collected": 39,
+  "stories": 18,
+  "discarded": 15,
+  "dropped_broken_links": [],
+  "source_errors": [],
+  "window_hours": 26,
+  "model": "sonnet",
+  "checks": {
+   "links_tested": 23,
+   "links_ok": 20,
+   "links_unverifiable": 3,
+   "repos_verified": 6,
+   "badges": {
+    "ufficiale": 12,
+    "da_verificare": 4,
+    "dal_repo": 2
+   },
+   "write_attempts": 1
+  },
+  "claude": {
+   "selezione": {
+    "secs": 8.8,
+    "turns": 2,
+    "input_tokens": 17031,
+    "cache_read_tokens": 0,
+    "output_tokens": 1400,
+    "equivalent_api_usd": 0.08212
+   },
+   "scrittura": {
+    "secs": 45.4,
+    "turns": 2,
+    "input_tokens": 34964,
+    "cache_read_tokens": 0,
+    "output_tokens": 6960,
+    "equivalent_api_usd": 0.209452,
+    "attempts": 1
+   },
+   "scelte": {
+    "secs": 12.2,
+    "turns": 2,
+    "input_tokens": 17852,
+    "cache_read_tokens": 0,
+    "output_tokens": 1614,
+    "equivalent_api_usd": 0.08754400000000001
+   }
+  }
+ }
+}
