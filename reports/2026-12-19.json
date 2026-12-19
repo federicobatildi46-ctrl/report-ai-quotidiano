@@ -1,0 +1,472 @@
+{
+ "title": "Report automatico notizie e aggiornamenti AI",
+ "date": "2026-12-19",
+ "generated_at": "2026-12-19T05:30:51.145392+00:00",
+ "reading_minutes": 6,
+ "in_breve": [
+  "Claude Code v2.1.353: skill dai server MCP disponibili per tutti, nuovo campo earlier_results in `claude -p` e molte correzioni a /rewind e sandbox.",
+  "Higgsfield porta Seedance 2.6 e 2.6 Flash: clip da 4 a 30 secondi con audio, fino a 4K e 50 riferimenti. Debutta anche Anime Studio.",
+  "Anthropic limita l'uso di Claude per la ricerca sul pretraining di LLM a partire dal prossimo modello Opus; non blocca il resto della ricerca AI."
+ ],
+ "picks": {
+  "short": {
+   "item_id": "2026-12-19-07",
+   "score": 8,
+   "hook": "Questa skill smonta qualsiasi video e ti dice come rifarlo.",
+   "why": "Gratis, si installa con due comandi e il risultato è un report visivo. Chi guarda vuole il link per provarla subito sui video virali.",
+   "title": "rea-video: skill che smonta un video inquadratura per inquadratura",
+   "badge": "dal_repo",
+   "section": "virali"
+  }
+ },
+ "sections": [
+  {
+   "id": "claude",
+   "title": "Universo Claude",
+   "items": [
+    {
+     "id": "2026-12-19-01",
+     "subsection": "code",
+     "subsection_label": "Claude Code",
+     "title": "Claude Code v2.1.353: skill MCP disponibili per tutti e più controllo in `claude -p`",
+     "summary": "La release rende generalmente disponibili le skill dai server MCP. Aggiunge `earlier_results` all'output JSON di `claude -p` e la scorciatoia `ctrl+x d` per negare un sito o comando bloccato. Corregge anche vari bug su /rewind, sandbox e comando find.",
+     "key_points": [
+      "`earlier_results` riporta le risposte dei turni precedenti quando il lavoro in background avvia un altro turno.",
+      "Correzione: `find` con `-prune` e `-delete` non cancella più file nella cartella esclusa.",
+      "Avvisi di ritiro per Opus 4.1: su Bedrock il ritiro è l'8 gennaio 2027.",
+      "/rewind non sovrascrive più file modificati solo nella conversazione precedente dopo /resume."
+     ],
+     "why": "Usi Claude Code ogni giorno: le skill MCP stabili e l'output JSON più ricco di `claude -p` servono direttamente alle automazioni nel cloud da offrire ai clienti.",
+     "badge": "ufficiale",
+     "badge_note": "Note di release ufficiali nel repository anthropics/claude-code.",
+     "importance": 1,
+     "primary_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+     "sources": [
+      {
+       "name": "Claude Code (release)",
+       "title": "v2.1.353",
+       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+       "official": true,
+       "kind": "release",
+       "item_id": "61bd75925466",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-19-03",
+     "subsection": "ecosistema",
+     "subsection_label": "Ecosistema a 360° — modelli, API, SDK, azienda",
+     "title": "Claude Platform: immagini da strumenti MCP (beta) e nuovi certificati TLS P-384",
+     "summary": "Con l'header beta mcp-client-2026-11-21, il connettore MCP permette a Claude di ricevere le immagini restituite da un tool. Cambiano anche i certificati TLS di API, Console e claude.ai, che passano a chiavi P-384.",
+     "key_points": [
+      "Le immagini compaiono nel blocco `mcp_tool_result` della risposta.",
+      "Se il client usa TLS 1.2 senza P-384, attiva TLS 1.3 (consigliato).",
+      "In futuro l'API Claude richiederà TLS 1.3; chi fissa i certificati deve controllare i pin.",
+      "Gli aggiornamenti dei plugin dell'organizzazione possono attendere la scansione del contenuto."
+     ],
+     "why": "Se costruisci agenti per clienti che usano strumenti MCP, ora possono restituire immagini; il cambio TLS può rompere client o proxy datati.",
+     "badge": "ufficiale",
+     "badge_note": "Release notes ufficiali di Claude Platform del 18 dicembre 2026.",
+     "importance": 2,
+     "primary_url": "https://platform.claude.com/docs/en/release-notes/overview#december-18-2026",
+     "sources": [
+      {
+       "name": "Release notes Claude Platform",
+       "title": "Claude Platform — release notes — December 18, 2026",
+       "url": "https://platform.claude.com/docs/en/release-notes/overview#december-18-2026",
+       "official": true,
+       "kind": "changelog",
+       "item_id": "3dbcd32f2b80",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-19-04",
+     "subsection": "ecosistema",
+     "subsection_label": "Ecosistema a 360° — modelli, API, SDK, azienda",
+     "title": "Anthropic amplia le protezioni sulla ricerca AI: blocco del pretraining dal prossimo Opus",
+     "summary": "Dal prossimo modello Opus, Claude bloccherà la ricerca sul pretraining degli LLM. Anthropic dice di aver modificato anche l'addestramento dei modelli pubblici per rallentare i progressi nella ricerca su LLM. Il resto della ricerca AI e del coding non è colpito.",
+     "key_points": [
+      "Non sono bloccati lavori su modelli non LLM, come modelli finanziari o antifrode.",
+      "I blocchi saranno visibili e si potrà continuare con un modello Claude precedente.",
+      "Anthropic ammette che i blocchi possono segnalare lavoro non voluto, soprattutto sul training di LLM.",
+      "I modelli di ricerca interni non hanno questi limiti."
+     ],
+     "why": "Per il tuo uso quotidiano e per i clienti cambia poco, ma è un tema da sapere e da raccontare nei tuoi contenuti sull'evoluzione dei modelli.",
+     "badge": "ufficiale",
+     "badge_note": "Articolo ufficiale firmato da Sam McCandlish sul sito Anthropic.",
+     "importance": 2,
+     "primary_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+     "sources": [
+      {
+       "name": "Anthropic",
+       "title": "Expanding our safeguards on AI research",
+       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+       "official": true,
+       "kind": "article",
+       "item_id": "1e81f7a864f1",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "higgsfield",
+   "title": "Higgsfield",
+   "items": [
+    {
+     "id": "2026-12-19-02",
+     "subsection": "",
+     "subsection_label": "",
+     "title": "Higgsfield lancia Seedance 2.6 e 2.6 Flash: video fino a 30 secondi con audio",
+     "summary": "Higgsfield ha aggiunto i due nuovi modelli video di ByteDance, che generano clip da 4 a 30 secondi con audio nello stesso passaggio. Funzionano in tre modalità: References, Extend ed Edit. La versione Flash è più veloce ed economica, ma arriva a 1080p.",
+     "key_points": [
+      "Seedance 2.6: 720p, 1080p o 4K; fino a 50 riferimenti (30 immagini, 10 video, 10 audio).",
+      "Flash: fino a 1080p e 20 riferimenti; crediti circa un terzo rispetto alla versione standard.",
+      "Crediti al secondo: 8 (720p), 18 (1080p), 32 (4K); Flash 3 (720p) e 6 (1080p).",
+      "Per iniziare: Video → Create Video → scegli il modello. Serve un piano che lo includa."
+     ],
+     "why": "Puoi usare Flash per bozze veloci e la versione piena per i render finali dei video social dei clienti, con formati 9:16 per Reels e TikTok.",
+     "badge": "ufficiale",
+     "badge_note": "Changelog e blog ufficiali di Higgsfield; le migliorie rispetto a Seedance 2.5 sono dichiarate da ByteDance.",
+     "importance": 1,
+     "primary_url": "https://higgsfield.ai/creator-hub/changelog#seedance-2-6-title",
+     "sources": [
+      {
+       "name": "Higgsfield What's new",
+       "title": "Seedance 2.6 and Seedance 2.6 Flash",
+       "url": "https://higgsfield.ai/creator-hub/changelog#seedance-2-6-title",
+       "official": true,
+       "kind": "changelog",
+       "item_id": "0abcc0547d7a",
+       "meta": {},
+       "link": "ok"
+      },
+      {
+       "name": "Blog Higgsfield",
+       "title": "Introducing Seedance 2.6 on Higgsfield",
+       "url": "https://higgsfield.ai/blog/seedance-2-6-on-higgsfield",
+       "official": true,
+       "kind": "article",
+       "item_id": "8d031f7c1ada",
+       "meta": {},
+       "link": "ok"
+      },
+      {
+       "name": "Blog Higgsfield",
+       "title": "How to Make Videos with Seedance 2.6",
+       "url": "https://higgsfield.ai/blog/how-to-make-videos-with-seedance-2-6",
+       "official": true,
+       "kind": "article",
+       "item_id": "966ef5d6088a",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-19-05",
+     "subsection": "",
+     "subsection_label": "",
+     "title": "Higgsfield Anime Studio: da sceneggiatura o idea a scene anime in 1080p",
+     "summary": "Higgsfield ha lanciato Anime Studio, che trasforma una sceneggiatura, un manga o un'idea in scene anime fino a 45 secondi in 1080p. Dividi la storia in episodi e scene, progetti i personaggi e imposti genere, tempo e lingua. Funziona anche in Claude e ChatGPT.",
+     "key_points": [
+      "Anime Cast disegna i personaggi con quattro controlli: Style, Body, Face e Hair.",
+      "31 stili artistici; riferimenti fino a 10 immagini; fino a 4 take per generazione.",
+      "Disponibile su higgsfield.ai/anime-studio e via Higgsfield MCP con il comando /anime.",
+      "Il costo dipende da durata e qualità."
+     ],
+     "why": "È uno strumento per fare contenuti serializzati con personaggi coerenti, utile per i tuoi video social o per un cliente che vuole una mascotte animata.",
+     "badge": "ufficiale",
+     "badge_note": "Articolo sul blog ufficiale di Higgsfield; funzioni dichiarate dall'azienda, non provate.",
+     "importance": 2,
+     "primary_url": "https://higgsfield.ai/blog/meet-higgsfield-anime-studio",
+     "sources": [
+      {
+       "name": "Blog Higgsfield",
+       "title": "Meet Higgsfield Anime Studio: Short Story to Anime Video",
+       "url": "https://higgsfield.ai/blog/meet-higgsfield-anime-studio",
+       "official": true,
+       "kind": "article",
+       "item_id": "9737ca2552c1",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "elevenlabs",
+   "title": "ElevenLabs",
+   "items": [
+    {
+     "id": "2026-12-19-06",
+     "subsection": "",
+     "subsection_label": "",
+     "title": "MyCoach IA: un coach vocale per esercitare una lingua straniera, costruito su ElevenAgents",
+     "summary": "MyConnecting, ente di formazione francese, ha creato con ElevenLabs MyCoach IA, un coach vocale per praticare a voce una lingua straniera. È attivo 24 ore su 24 e si adatta al livello e al lavoro di chi lo usa.",
+     "key_points": [
+      "Copre 10 lingue, tra cui italiano, inglese, spagnolo e giapponese.",
+      "Funziona con ElevenAgents, la piattaforma di ElevenLabs per agenti vocali.",
+      "Sessioni brevi, solo vocali, con scenari legati al ruolo (riunione, chiamata cliente).",
+      "Uso in affiancamento al formatore o in autonomia; demo su richiesta."
+     ],
+     "why": "È un caso d'uso concreto di agente vocale con memoria e scenari personalizzati, un modello da proporre ai clienti che formano personale.",
+     "badge": "ufficiale",
+     "badge_note": "Articolo sul blog ufficiale di ElevenLabs; è un caso cliente raccontato dall'azienda.",
+     "importance": 2,
+     "primary_url": "https://elevenlabs.io/blog/myconnecting-mycoach-ia",
+     "sources": [
+      {
+       "name": "Blog ElevenLabs",
+       "title": "Practice a new language out loud before the client call",
+       "url": "https://elevenlabs.io/blog/myconnecting-mycoach-ia",
+       "official": true,
+       "kind": "article",
+       "item_id": "413187d1ef8c",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-19-10",
+     "subsection": "",
+     "subsection_label": "",
+     "title": "Eleven Dubbing v2.5: un nuovo modello di traduzione pensato per i tempi del doppiaggio",
+     "summary": "ElevenLabs ha creato un modello di traduzione specifico per il doppiaggio, parte di Eleven Dubbing v2.5. Traduce in un solo passaggio, mantenendo il significato e rispettando la durata della battuta originale.",
+     "key_points": [
+      "Il precedente sistema usava due modelli: uno per la bozza, uno per criticarla.",
+      "Nei test alla cieca, madrelingua preferiscono le nuove traduzioni in nove lingue.",
+      "La pipeline automatizza traduzione, clonazione vocale, generazione del parlato e sincronizzazione."
+     ],
+     "why": "Se offri video multilingue ai clienti, capire come funziona il doppiaggio automatico aiuta a scegliere lo strumento e a spiegarne i limiti.",
+     "badge": "ufficiale",
+     "badge_note": "Articolo sul blog ufficiale di ElevenLabs; i risultati dei test sono dichiarati dall'azienda.",
+     "importance": 3,
+     "primary_url": "https://elevenlabs.io/blog/dubbing-translation",
+     "sources": [
+      {
+       "name": "Blog ElevenLabs",
+       "title": "How a dub knows how long each line has to be",
+       "url": "https://elevenlabs.io/blog/dubbing-translation",
+       "official": true,
+       "kind": "article",
+       "item_id": "97af5022e83e",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "creators",
+   "title": "Dai creator che seguo",
+   "items": []
+  },
+  {
+   "id": "github",
+   "title": "GitHub: repo e skill per la mia agenzia",
+   "items": []
+  },
+  {
+   "id": "virali",
+   "title": "Da provare: repo, skill e tool virali (idee per gli Shorts)",
+   "items": [
+    {
+     "id": "2026-12-19-07",
+     "subsection": "skill",
+     "subsection_label": "Skill e plugin per Claude",
+     "title": "rea-video: skill che smonta un video inquadratura per inquadratura",
+     "summary": "Skill per Claude Code e Codex che analizza un video e dice se è girato, generato con AI o fatto con codice, spiegando come rifarlo. Produce un report HTML o PDF.",
+     "key_points": [
+      "Cosa fa: analizza ogni inquadratura e produce un report HTML/PDF.",
+      "Come si prova: `claude plugin marketplace add JuneYaooo/rea-video`, poi `claude plugin install rea-video@rea-video`.",
+      "Costo: gratis, licenza Apache-2.0; servono ffmpeg e Python 3.10+.",
+      "Stelle: circa 17.100 l'8/12 (stackpicks.dev), poi 20.218 verificate su GitHub."
+     ],
+     "why": "Piacerà a chi crea video: ti fa capire come sono fatti i video virali per rifarli e proporli ai clienti.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle e licenza verificate su GitHub; le funzioni sono dichiarate dagli autori, non provate. Fonte unica non ufficiale.",
+     "importance": 2,
+     "short_hook": "Questa skill smonta qualsiasi video e ti dice come rifarlo. Gratis.",
+     "primary_url": "https://github.com/JuneYaooo/rea-video",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "rea-video",
+       "url": "https://github.com/JuneYaooo/rea-video",
+       "official": false,
+       "kind": "repo",
+       "item_id": "f9c541cb1520",
+       "meta": {
+        "stars": 20218,
+        "stars_verified": true,
+        "license": "Apache-2.0"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-19-08",
+     "subsection": "skill",
+     "subsection_label": "Skill e plugin per Claude",
+     "title": "unslop-anything: skill che corregge le interfacce che «sembrano fatte dall'AI»",
+     "summary": "Skill che trova nei siti e nelle app le interfacce dall'aspetto generico da AI, assegna un punteggio su 24 e applica stili come Material 3, Apple HIG o editoriale, mantenendo il colore del brand.",
+     "key_points": [
+      "Cosa fa: punteggio su 24 e applicazione di uno stile scelto.",
+      "Come si prova: `npx unslop-anything` (Node 18+), poi in Claude Code `/unslop-anything review my app`.",
+      "Costo: gratis, licenza MIT.",
+      "Stelle: 3.368 l'8/12 (stackpicks.dev), poi 4.587 verificate su GitHub."
+     ],
+     "why": "Ti serve per rifinire i siti web dei clienti, e il prima/dopo è un contenuto ideale per un carosello o uno Short.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle e licenza verificate su GitHub; le funzioni sono dichiarate dagli autori, non provate. Fonte unica non ufficiale.",
+     "importance": 2,
+     "short_hook": "Il tuo sito sembra fatto dall'AI? Questa skill lo sistema.",
+     "primary_url": "https://github.com/erkamyaman/unslop-anything",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "unslop-anything",
+       "url": "https://github.com/erkamyaman/unslop-anything",
+       "official": false,
+       "kind": "repo",
+       "item_id": "88a0c3026ad8",
+       "meta": {
+        "stars": 4587,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-19-09",
+     "subsection": "repo",
+     "subsection_label": "Repo GitHub",
+     "title": "Cinetic: film di lancio e motion design dal codice, guidati dal tuo agente",
+     "summary": "Cinetic v3 è una skill di motion design per agenti di coding. Dai all'agente un brief per un lancio, una demo o uno spiegone, e lo aiuta a scrivere lo script, animare, montare sulla musica e controllare l'export. Ottieni il film e il codice per modificarlo.",
+     "key_points": [
+      "Cosa fa: film di lancio e motion design generati da codice.",
+      "Come si prova: `npx skills add Leonxlnx/cinetic --skill cinetic-studio`; plugin per Claude Code con `/plugin marketplace add Leonxlnx/cinetic`.",
+      "Costo: gratis (licenza MIT); per il rendering locale servono Python 3.10+ e FFmpeg.",
+      "Stelle: 4.239 verificate su GitHub; 677 nuove oggi su GitHub Trending."
+     ],
+     "why": "Puoi creare video di lancio per i prodotti dei clienti direttamente da Claude Code, modificabili cambiando il codice.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle e licenza verificate su GitHub; le funzioni sono dichiarate dagli autori, non provate. Fonte unica non ufficiale.",
+     "importance": 2,
+     "short_hook": "Un agente AI che crea film di lancio da codice. Gratis.",
+     "primary_url": "https://github.com/Leonxlnx/cinetic",
+     "sources": [
+      {
+       "name": "GitHub Trending",
+       "title": "Leonxlnx/cinetic",
+       "url": "https://github.com/Leonxlnx/cinetic",
+       "official": false,
+       "kind": "repo",
+       "item_id": "9e6329419241",
+       "meta": {
+        "stars": 4239,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "collected": 46,
+  "stories": 10,
+  "discarded": 34,
+  "dropped_broken_links": [],
+  "source_errors": [
+   {
+    "source": "yt-giovannibeggiato",
+    "section": "creators",
+    "new": 0,
+    "baseline": false,
+    "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/videos.xml?channel_id=UCQbrJm-05Er6plcuNoVhuOw'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+    "secs": 0.3
+   },
+   {
+    "source": "yt-coco-satoru",
+    "section": "creators",
+    "new": 0,
+    "baseline": false,
+    "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/videos.xml?channel_id=UCcT3YpOH8BaU_LaFbmipGWg'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+    "secs": 0.4
+   },
+   {
+    "source": "yt-riccardobellicontarini",
+    "section": "creators",
+    "new": 0,
+    "baseline": false,
+    "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/videos.xml?channel_id=UC1e1Xt2nsUy9lqP_R7ES5yA'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+    "secs": 0.7
+   },
+   {
+    "source": "yt-nicksaraev",
+    "section": "creators",
+    "new": 0,
+    "baseline": false,
+    "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/videos.xml?channel_id=UCbo-KbSjJDG6JWQ_MTZ_rNA'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+    "secs": 0.4
+   }
+  ],
+  "window_hours": 26,
+  "model": "sonnet",
+  "checks": {
+   "links_tested": 12,
+   "links_ok": 12,
+   "links_unverifiable": 0,
+   "repos_verified": 3,
+   "badges": {
+    "ufficiale": 7,
+    "dal_repo": 3
+   },
+   "write_attempts": 1
+  },
+  "claude": {
+   "selezione": {
+    "secs": 5.7,
+    "turns": 2,
+    "input_tokens": 17363,
+    "cache_read_tokens": 0,
+    "output_tokens": 826,
+    "equivalent_api_usd": 0.077708
+   },
+   "scrittura": {
+    "secs": 29.9,
+    "turns": 2,
+    "input_tokens": 21374,
+    "cache_read_tokens": 0,
+    "output_tokens": 4754,
+    "equivalent_api_usd": 0.13303199999999998,
+    "attempts": 1
+   },
+   "scelte": {
+    "secs": 6.2,
+    "turns": 2,
+    "input_tokens": 15793,
+    "cache_read_tokens": 0,
+    "output_tokens": 705,
+    "equivalent_api_usd": 0.070218
+   }
+  }
+ }
+}
