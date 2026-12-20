@@ -1,0 +1,404 @@
+{
+ "title": "Report automatico notizie e aggiornamenti AI",
+ "date": "2026-12-20",
+ "generated_at": "2026-12-20T05:22:53.444532+00:00",
+ "reading_minutes": 4,
+ "in_breve": [
+  "Higgsfield lancia Anime Studio: scene anime da 3 a 45 secondi con audio, da copione o idea, incluso in tutti i piani a pagamento.",
+  "Kling 4.5 Preview su Higgsfield genera video multi-shot fino a 45 secondi con dialoghi e suoni da un unico prompt a elenco di inquadrature.",
+  "Popost, repo open source con oltre 6.300 stelle, trasforma il link di un video virale in una versione modificabile con un agente AI."
+ ],
+ "picks": {
+  "linkedin": {
+   "item_id": "2026-12-20-07",
+   "score": 6,
+   "hook": "Un'azienda con 92 dipendenti usa l'AI dal 2023. Dice che non parte dall'IT: parte dal titolare. Tu a che punto sei?",
+   "why": "Caso reale di azienda italiana con un primo passo pratico (mappare i processi), vicino alle PMI. Fact check debole, ma è l'unica notizia davvero adatta.",
+   "target": "titolari di PMI con 10-20 persone che non sanno da dove iniziare con l'AI",
+   "pain": "Il titolare compra strumenti AI ma nessuno in azienda li usa davvero, e i soldi spesi non tornano.",
+   "angle": "Molti titolari pensano che l'AI sia un compito per l'IT o per un dipendente curioso. Il CEO di Gobid dice che parte dal vertice e dalla mappatura dei processi. Un sistema su misura parte dallo stesso punto: cosa fate a mano ogni giorno.",
+   "caveat": "Fonte unica non ufficiale (intervista di Beggiato): controlla l'intervista originale, le citazioni del CEO e i dati su Gobid (92 dipendenti, AI dal 2023) prima di pubblicare. Gobid ha 92 dipendenti, quindi è più grande della tua nicchia: adatta il discorso a 10-20 persone. Il post parte da una presa di posizione (variante B, contrarian), non dalla notizia.",
+   "alternatives": [
+    {
+     "item_id": "2026-12-20-06",
+     "reason": "Flusso replicabile sui lead, ma è una stima dell'autore e promuove il suo corso.",
+     "title": "Nick Saraev: come qualificare liste di lead con Claude"
+    },
+    {
+     "item_id": "2026-12-20-03",
+     "reason": "Il costo per task tocca il margine, ma è un'opinione su una sola fonte.",
+     "title": "\"Non pagare le tariffe API di Claude\": un'analisi sui costi (opinione)"
+    }
+   ],
+   "title": "Giovanni Beggiato intervista il CEO di Gobid sull'AI in azienda",
+   "badge": "da_verificare",
+   "section": "creators"
+  },
+  "short": {
+   "item_id": "2026-12-20-05",
+   "score": 8,
+   "hook": "Incolli il link di un video virale e l'AI ne crea una tua versione.",
+   "why": "Effetto wow immediato, gratis e open source, si prova con un comando. Il link nei commenti funziona bene. Fonte non ancora provata da te.",
+   "title": "Popost: trasforma un video virale in una tua versione modificabile",
+   "badge": "dal_repo",
+   "section": "virali"
+  }
+ },
+ "sections": [
+  {
+   "id": "claude",
+   "title": "Universo Claude",
+   "items": [
+    {
+     "id": "2026-12-20-08",
+     "subsection": "ecosistema",
+     "subsection_label": "Ecosistema a 360° — modelli, API, SDK, azienda",
+     "title": "Tell HN: Opus 5.5 rifiuterebbe codice \"biology-adjacent\"",
+     "summary": "Un thread su Hacker News (1.269 punti) segnala che Opus 5.5 si rifiuterebbe di lavorare su codice legato alla biologia. Il contenuto della fonte non è disponibile, quindi i dettagli non sono verificabili.",
+     "key_points": [],
+     "why": "Se usi Claude per progetti di clienti in ambiti vicini alla biologia o alla sanità, tieni d'occhio la questione.",
+     "badge": "da_verificare",
+     "badge_note": "Solo un thread Hacker News, testo non disponibile; nessuna conferma ufficiale.",
+     "importance": 3,
+     "primary_url": "https://news.ycombinator.com/item?id=50968353",
+     "sources": [
+      {
+       "name": "Hacker News",
+       "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+       "url": "https://news.ycombinator.com/item?id=50968353",
+       "official": false,
+       "kind": "article",
+       "item_id": "ff3566dd5ebd",
+       "meta": {
+        "points": 1269,
+        "comments": "https://news.ycombinator.com/item?id=50968353"
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "higgsfield",
+   "title": "Higgsfield",
+   "items": [
+    {
+     "id": "2026-12-20-01",
+     "subsection": "",
+     "subsection_label": "",
+     "title": "Higgsfield lancia Anime Studio: scene anime da 3 a 45 secondi con audio",
+     "summary": "Higgsfield introduce Anime Studio, uno strumento per generare scene anime da copione, manga o idea, con suono incluso. Ogni anime vive in un progetto con sezione Script e AI Director. Si può usare anche da Claude e ChatGPT tramite il comando /anime-studio del Higgsfield MCP.",
+     "key_points": [
+      "Video a 480p o 1080p; più di 30 stili artistici, voci in giapponese o inglese.",
+      "Copione da PDF, TXT o Fountain, diviso in episodi e scene (passaggio facoltativo).",
+      "Scena da 10 secondi: 10 crediti a 480p, 25 a 1080p (circa 0,49 o 1,23 dollari sul piano Plus).",
+      "Incluso in tutti i piani Higgsfield a pagamento."
+     ],
+     "why": "Puoi provarlo per creare contenuti video anime per i clienti dell'agenzia o per Shorts, e il comando MCP si collega al tuo uso quotidiano di Claude.",
+     "badge": "ufficiale",
+     "badge_note": "Changelog e blog ufficiali di Higgsfield; i costi vengono dal blog ufficiale, non sono provati da noi.",
+     "importance": 1,
+     "primary_url": "https://higgsfield.ai/creator-hub/changelog#anime-studio-title",
+     "sources": [
+      {
+       "name": "Higgsfield What's new",
+       "title": "Anime Studio",
+       "url": "https://higgsfield.ai/creator-hub/changelog#anime-studio-title",
+       "official": true,
+       "kind": "changelog",
+       "item_id": "3121ca22c6ae",
+       "meta": {},
+       "link": "ok"
+      },
+      {
+       "name": "Blog Higgsfield",
+       "title": "How to Make AI Anime Videos",
+       "url": "https://higgsfield.ai/blog/how-to-make-anime-videos",
+       "official": true,
+       "kind": "article",
+       "item_id": "24ff90387a26",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-20-02",
+     "subsection": "",
+     "subsection_label": "",
+     "title": "Kling 4.5 Preview su Higgsfield: video multi-shot fino a 45 secondi",
+     "summary": "Su Higgsfield, Kling 4.5 Preview genera in una sola volta un video da 3 a 45 secondi con tagli, dialoghi, musica ed effetti. Si scrive un solo prompt come elenco temporizzato di inquadrature. Conviene testarlo in bozza 480p e poi rendere in 1080p.",
+     "key_points": [
+      "Costo: 2 crediti al secondo a 480p, 7,75 a 1080p (bozza da 15 s: 30 crediti, 1080p: 116,25).",
+      "Due modalità: Frames (inizio e fine) o Reference (fino a 10 immagini).",
+      "Prompt fino a 16.000 token; formati 16:9, 9:16, 1:1 e altri.",
+      "Forte su animazione e recitazione; realismo e CG più deboli, test comparativo non fatto."
+     ],
+     "why": "Il metodo della shot list e la bozza economica 480p sono utili per produrre video per clienti e creare contenuti su come usare Kling.",
+     "badge": "ufficiale",
+     "badge_note": "Guida sul blog ufficiale Higgsfield, con costi verificati il 19 dicembre 2026; la qualità non è stata testata.",
+     "importance": 2,
+     "primary_url": "https://higgsfield.ai/blog/kling-4-5-multi-shot-video",
+     "sources": [
+      {
+       "name": "Blog Higgsfield",
+       "title": "How to Generate Multi-Shot Videos With Kling 4.5: Step-by-Step Guide",
+       "url": "https://higgsfield.ai/blog/kling-4-5-multi-shot-video",
+       "official": true,
+       "kind": "article",
+       "item_id": "54d674988cad",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "elevenlabs",
+   "title": "ElevenLabs",
+   "items": []
+  },
+  {
+   "id": "creators",
+   "title": "Dai creator che seguo",
+   "items": [
+    {
+     "id": "2026-12-20-06",
+     "subsection": "Nick Saraev",
+     "subsection_label": "Nick Saraev",
+     "title": "Nick Saraev: come qualificare liste di lead con Claude",
+     "summary": "Nick Saraev propone un metodo per le liste di lead: scraper per creator da 1.000 a 10.000 iscritti, poi Claude con i tuoi criteri per scartare quelli non idonei. Secondo lui si passa da circa 10% a 80% di canali utili.",
+     "key_points": [
+      "Passi: scraper, qualifica con un modello economico, scarto dei non idonei.",
+      "Il dato 10%→80% è una stima sua, non misurata.",
+      "Il post promuove anche il suo corso Maker School."
+     ],
+     "why": "È un flusso replicabile per trovare clienti per l'agenzia o per fare un servizio di lead generation.",
+     "badge": "da_verificare",
+     "badge_note": "Solo un post del creator, che vende anche un corso; le percentuali sono sue stime.",
+     "importance": 3,
+     "primary_url": "https://www.linkedin.com/posts/nick-saraev_if-youre-building-your-lead-lists-manually-activity-7540060880235823104-XfY8",
+     "sources": [
+      {
+       "name": "LinkedIn · Nick Saraev",
+       "title": "Nick Saraev: If you’re building your lead lists manually then, my friend… you’re in for a wor…",
+       "url": "https://www.linkedin.com/posts/nick-saraev_if-youre-building-your-lead-lists-manually-activity-7540060880235823104-XfY8",
+       "official": false,
+       "kind": "post",
+       "item_id": "d96115803e9c",
+       "meta": {
+        "creator": "Nick Saraev"
+       },
+       "link": "non_verificabile"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-20-07",
+     "subsection": "Giovanni Beggiato",
+     "subsection_label": "Giovanni Beggiato",
+     "title": "Giovanni Beggiato intervista il CEO di Gobid sull'AI in azienda",
+     "summary": "Intervista al CEO di Gobid, piattaforma italiana di aste giudiziarie con 92 dipendenti, su come ha portato l'AI in azienda dal 2023. Spiega che deve partire dal CEO e che gli strumenti vanno dati a tutti i reparti.",
+     "key_points": [
+      "Servono ambassador interni e un budget per i token.",
+      "Primo passo pratico: mappare i processi.",
+      "Visione di azienda agentica con persone human in the loop."
+     ],
+     "why": "Dà argomenti concreti per parlare con imprenditori clienti dell'agenzia su come introdurre l'AI.",
+     "badge": "da_verificare",
+     "badge_note": "Una sola fonte (video del creator); le affermazioni sono del CEO intervistato.",
+     "importance": 3,
+     "primary_url": "https://www.youtube.com/watch?v=iC2kYiGSKCw",
+     "sources": [
+      {
+       "name": "YouTube · Giovanni Beggiato",
+       "title": "Perché l'AI NON ti ruberà il lavoro (CEO con 92 dipendenti)",
+       "url": "https://www.youtube.com/watch?v=iC2kYiGSKCw",
+       "official": false,
+       "kind": "video",
+       "item_id": "c00f8765500f",
+       "meta": {
+        "creator": "Giovanni Beggiato",
+        "duration": null
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github",
+   "title": "GitHub: repo e skill per la mia agenzia",
+   "items": [
+    {
+     "id": "2026-12-20-03",
+     "subsection": "curatori",
+     "subsection_label": "Dai curatori (Hacker News, Simon Willison)",
+     "title": "\"Non pagare le tariffe API di Claude\": un'analisi sui costi (opinione)",
+     "summary": "Un post su Hacker News (596 punti) sostiene che le API Anthropic costano troppo rispetto all'intelligenza offerta. Si basa sull'Intelligence Index di Artificial Analysis. Secondo l'autore, solo Fable 5.2 sta sulla frontiera costo-intelligenza.",
+     "key_points": [
+      "Autore: ha escluso Claude dal suo benchmark per il costo elevato.",
+      "Fonte dei dati: Intelligence Index di Artificial Analysis, 15 dicembre 2026.",
+      "L'autore stesso avverte che i consigli sui modelli cambiano in fretta."
+     ],
+     "why": "Se costruisci agenti e automazioni per clienti, il costo per task incide sul margine: vale confrontare i modelli prima di sceglierne uno.",
+     "badge": "da_verificare",
+     "badge_note": "Una sola fonte non ufficiale (blog personale); è un'opinione basata su un benchmark di terzi, non verificata.",
+     "importance": 2,
+     "primary_url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+     "sources": [
+      {
+       "name": "Hacker News",
+       "title": "Don't pay Claude API rates",
+       "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+       "official": false,
+       "kind": "article",
+       "item_id": "0959bf9aa9cb",
+       "meta": {
+        "points": 596,
+        "comments": "https://news.ycombinator.com/item?id=50971112"
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "virali",
+   "title": "Da provare: repo, skill e tool virali (idee per gli Shorts)",
+   "items": [
+    {
+     "id": "2026-12-20-04",
+     "subsection": "skill",
+     "subsection_label": "Skill e plugin per Claude",
+     "title": "animation-engine: skill gratuita per Shorts animati 9:16 con Claude Code",
+     "summary": "Skill gratuita per Claude Code o Codex che crea Short animati 9:16 in Python e ModernGL. Parte da una storia, aggiunge la voce con i tempi delle parole, imposta la camera e controlla il risultato.",
+     "key_points": [
+      "Cosa fa: storia in otto momenti, voce, brief di camera, una scena di test in bozza 540x960.",
+      "Come si prova: incolla la riga di installazione in Claude Code, poi digita /animation-engine.",
+      "Costo: gratuita; la voce usa l'API ElevenLabs (costi non indicati).",
+      "Verifica ambiente (Python, GPU, FFmpeg) con il comando doctor."
+     ],
+     "why": "Ti permette di imparare a produrre Shorts animati con Claude Code, che è anche un servizio video vendibile ai clienti.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle (75), data e licenza Apache-2.0 verificate su GitHub; le funzioni sono dichiarate dagli autori, non provate.",
+     "importance": 2,
+     "short_hook": "Questa skill crea uno Short animato da una sola storia. Gratis.",
+     "primary_url": "https://github.com/nocodehack/animation-engine",
+     "sources": [
+      {
+       "name": "GitHub",
+       "title": "nocodehack/animation-engine",
+       "url": "https://github.com/nocodehack/animation-engine",
+       "official": false,
+       "kind": "repo",
+       "item_id": "af339fc559bd",
+       "meta": {
+        "stars": 75,
+        "stars_verified": true,
+        "license": "Apache-2.0"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-20-05",
+     "subsection": "repo",
+     "subsection_label": "Repo GitHub",
+     "title": "Popost: trasforma un video virale in una tua versione modificabile",
+     "summary": "Repo open source: incolli il link di un video o post virale (TikTok, Instagram, YouTube) e l'agente AI crea una tua versione modificabile. Ha oltre 200 template e funziona con Claude Code, Codex e altri agenti.",
+     "key_points": [
+      "Cosa fa: da un link di riferimento crea una versione modificabile tua.",
+      "Come si prova: serve Node.js; `npm install -g popost && popost install`, poi condividi link e descrizione. Web app su popost.ai.",
+      "Costo: gratis; i modelli di immagini, video e voce possono costare.",
+      "Per i video servono FFmpeg e Chrome."
+     ],
+     "why": "Piacerà a chi crea contenuti social: puoi usarlo per produrre varianti di video per i clienti o per i tuoi Shorts.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle (6.318), creazione e aggiornamento verificati su GitHub; funzioni e classifica Trendshift dichiarate da ricerca web, non provate.",
+     "importance": 2,
+     "short_hook": "Incolli un video virale e l'AI ne fa una tua versione.",
+     "primary_url": "https://github.com/PopostAI/popost",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "Popost",
+       "url": "https://github.com/PopostAI/popost",
+       "official": false,
+       "kind": "repo",
+       "item_id": "590008752458",
+       "meta": {
+        "stars": 6318,
+        "stars_verified": true,
+        "license": "NOASSERTION"
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "collected": 30,
+  "stories": 8,
+  "discarded": 21,
+  "dropped_broken_links": [],
+  "source_errors": [
+   {
+    "source": "yt-coco-satoru",
+    "section": "creators",
+    "new": 0,
+    "baseline": false,
+    "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/videos.xml?channel_id=UCcT3YpOH8BaU_LaFbmipGWg'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+    "secs": 0.4
+   }
+  ],
+  "window_hours": 26,
+  "model": "sonnet",
+  "checks": {
+   "links_tested": 9,
+   "links_ok": 8,
+   "links_unverifiable": 1,
+   "repos_verified": 2,
+   "badges": {
+    "da_verificare": 4,
+    "ufficiale": 2,
+    "dal_repo": 2
+   },
+   "write_attempts": 1
+  },
+  "claude": {
+   "selezione": {
+    "secs": 4.8,
+    "turns": 2,
+    "input_tokens": 15757,
+    "cache_read_tokens": 0,
+    "output_tokens": 637,
+    "equivalent_api_usd": 0.06939400000000001
+   },
+   "scrittura": {
+    "secs": 22.1,
+    "turns": 2,
+    "input_tokens": 16618,
+    "cache_read_tokens": 0,
+    "output_tokens": 3314,
+    "equivalent_api_usd": 0.099608,
+    "attempts": 1
+   },
+   "scelte": {
+    "secs": 6.4,
+    "turns": 2,
+    "input_tokens": 14629,
+    "cache_read_tokens": 0,
+    "output_tokens": 796,
+    "equivalent_api_usd": 0.066472
+   }
+  }
+ }
+}
