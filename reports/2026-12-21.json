@@ -1,0 +1,304 @@
+{
+ "title": "Report automatico notizie e aggiornamenti AI",
+ "date": "2026-12-21",
+ "generated_at": "2026-12-21T05:33:10.684160+00:00",
+ "reading_minutes": 3,
+ "in_breve": [
+  "Anthropic bloccherà nel prossimo Opus l'aiuto al pretraining di nuovi modelli AI: dati, tokenizer, architetture, ottimizzatori e scaling.",
+  "Magnitude, motore open source (Apache-2.0), fa girare modelli AI in locale su Mac e PC e si collega a Claude Code e Codex senza costi per token.",
+  "VoiceStudio, alternativa open source e locale a ElevenLabs, ha 131.838 stelle su GitHub e clona e traduce voci in 646 lingue."
+ ],
+ "picks": {
+  "short": {
+   "item_id": "2026-12-21-03",
+   "score": 8,
+   "hook": "Un'alternativa gratuita a ElevenLabs che gira sul tuo computer.",
+   "why": "Clona voci, doppia video e crea audiolibri in locale, gratis e scaricabile subito. Ha 131.838 stelle ed effetto wow immediato, perfetta per il link nei commenti.",
+   "title": "VoiceStudio: alternativa open source e locale a ElevenLabs",
+   "badge": "dal_repo",
+   "section": "virali"
+  }
+ },
+ "sections": [
+  {
+   "id": "claude",
+   "title": "Universo Claude",
+   "items": [
+    {
+     "id": "2026-12-21-01",
+     "subsection": "ecosistema",
+     "subsection_label": "Ecosistema a 360° — modelli, API, SDK, azienda",
+     "title": "Anthropic: il prossimo Opus non aiuterà a fare il pretraining di nuovi modelli",
+     "summary": "Secondo CNBC, Anthropic ha annunciato che il prossimo Opus bloccherà il lavoro su dati di pretraining, tokenizer, architetture, ottimizzatori e scaling, a ogni dimensione di modello. Restano consentiti altri usi, come modelli finanziari, sistemi di raccomandazione e strumenti antifrode.",
+     "key_points": [
+      "Annuncio nel blog post di Sam McCandlish, co-fondatore, pubblicato venerdì sera.",
+      "Blocco previsto per il prossimo modello Opus, non ancora uscito.",
+      "Restano consentiti modelli finanziari, raccomandazioni e antifrode.",
+      "Alcuni dirigenti del settore criticano la scelta: rallenterebbe la ricerca legittima."
+     ],
+     "why": "Per i tuoi clienti cambia poco, perché agenti, siti e automazioni restano consentiti. Ma è un buon tema per un post sui limiti d'uso di Claude Code.",
+     "badge": "da_verificare",
+     "badge_note": "Una sola fonte non ufficiale (CNBC via Hacker News), che cita il blog di Anthropic; il post originale non è tra le fonti.",
+     "importance": 1,
+     "primary_url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+     "sources": [
+      {
+       "name": "Hacker News",
+       "title": "Anthropic to block Claude from being used to pretrain new AI models",
+       "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+       "official": false,
+       "kind": "article",
+       "item_id": "4981b8953507",
+       "meta": {
+        "points": 286,
+        "comments": "https://news.ycombinator.com/item?id=50984048"
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "higgsfield",
+   "title": "Higgsfield",
+   "items": []
+  },
+  {
+   "id": "elevenlabs",
+   "title": "ElevenLabs",
+   "items": []
+  },
+  {
+   "id": "creators",
+   "title": "Dai creator che seguo",
+   "items": [
+    {
+     "id": "2026-12-21-06",
+     "subsection": "Riccardo Belli Contarini",
+     "subsection_label": "Riccardo Belli Contarini",
+     "title": "Riccardo Belli Contarini: i test virali su GPT-6.3 Astra",
+     "summary": "In uno Short, Riccardo Belli Contarini dice che GPT-6.3 Astra, nuovo modello OpenAI, capisce video e audio. Nella sua guida passa in rassegna i test virali, indicando cosa ha retto alla verifica.",
+     "key_points": [],
+     "why": "Se vuoi fare un contenuto su Astra, distingui i test che reggono da quelli virali, come fa lui.",
+     "badge": "da_verificare",
+     "badge_note": "Una sola fonte non ufficiale, un creator; nessuna conferma da OpenAI tra le fonti.",
+     "importance": 3,
+     "primary_url": "https://www.youtube.com/shorts/L4tXR84exug",
+     "sources": [
+      {
+       "name": "YouTube · Riccardo Belli Contarini",
+       "title": "GPT-6.3 Astra: il modello di OpenAI che fa la spia #Shorts",
+       "url": "https://www.youtube.com/shorts/L4tXR84exug",
+       "official": false,
+       "kind": "short",
+       "item_id": "3da9f95c970a",
+       "meta": {
+        "creator": "Riccardo Belli Contarini",
+        "duration": null
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github",
+   "title": "GitHub: repo e skill per la mia agenzia",
+   "items": [
+    {
+     "id": "2026-12-21-04",
+     "subsection": "agenti",
+     "subsection_label": "Agenti AI e agenti vocali",
+     "title": "Chotu-TTS: sintesi vocale da 1 MB che gira su CPU e nel browser",
+     "summary": "Chotu-TTS è un modello di sintesi vocale in inglese da 0,99 MB, che gira offline su una sola CPU, in Python o nel browser. È pensato per agenti vocali basati su LLM e dispositivi edge.",
+     "key_points": [
+      "Circa 100 volte il tempo reale su un core CPU.",
+      "Otto voci miscelabili, inglese US e UK.",
+      "Licenza Apache-2.0 (uso commerciale consentito); demo online su Hugging Face.",
+      "Solo inglese; repo creata il 20 dicembre, 105 stelle."
+     ],
+     "why": "È una base leggera per prototipare agenti vocali per i clienti, anche se per l'italiano serve altro.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle e licenza verificate su GitHub; velocità e prestazioni sono dichiarate dagli autori, non provate. Fonte unica: GitHub.",
+     "importance": 3,
+     "primary_url": "https://github.com/zhu-j-faceonlive/Chotu-TTS",
+     "sources": [
+      {
+       "name": "GitHub",
+       "title": "zhu-j-faceonlive/Chotu-TTS",
+       "url": "https://github.com/zhu-j-faceonlive/Chotu-TTS",
+       "official": false,
+       "kind": "repo",
+       "item_id": "bbd0474fc9ec",
+       "meta": {
+        "stars": 105,
+        "stars_verified": true,
+        "license": "Apache-2.0"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-21-05",
+     "subsection": "social",
+     "subsection_label": "Social e contenuti (IG, TikTok, FB, YouTube, LinkedIn)",
+     "title": "Postory: scheduler social open source che usa Claude Code o modelli locali",
+     "summary": "Postory è uno scheduler social open source con AI integrata, per creare post, Short, immagini e caroselli. Si installa sul proprio server con chiavi proprie, oppure usa Claude Code, Codex o modelli locali.",
+     "key_points": [
+      "Reti supportate: Instagram, YouTube, X, LinkedIn, Threads, Facebook Pages e altre.",
+      "Self-hosting gratuito, licenza AGPL-3.0; esiste anche Postory Cloud.",
+      "Il README avverte che usare un abbonamento fuori dalle app ufficiali può violare i termini.",
+      "Progetto nuovo: 47 stelle, creato il 19 dicembre."
+     ],
+     "why": "Ti dà un'idea concreta di calendario editoriale con AI per i social dei clienti. Prima di usarlo, valuta il rischio sui termini degli abbonamenti.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle e licenza verificate su GitHub; le funzioni sono dichiarate dagli autori, non provate. Fonte unica: GitHub.",
+     "importance": 3,
+     "primary_url": "https://github.com/postory-io/postory",
+     "sources": [
+      {
+       "name": "GitHub",
+       "title": "postory-io/postory",
+       "url": "https://github.com/postory-io/postory",
+       "official": false,
+       "kind": "repo",
+       "item_id": "6a72091bec73",
+       "meta": {
+        "stars": 47,
+        "stars_verified": true,
+        "license": "AGPL-3.0"
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "virali",
+   "title": "Da provare: repo, skill e tool virali (idee per gli Shorts)",
+   "items": [
+    {
+     "id": "2026-12-21-02",
+     "subsection": "repo",
+     "subsection_label": "Repo GitHub",
+     "title": "Magnitude: modelli AI in locale su Mac e PC, collegabili a Claude Code",
+     "summary": "Magnitude è un motore open source che fa girare modelli AI in locale su normali Mac e PC, distribuendoli tra GPU, RAM e SSD. Si collega ad agenti come Claude Code e Codex, senza costi per token.",
+     "key_points": [
+      "Cosa fa: esegue modelli AI in locale, usando GPU, RAM e SSD.",
+      "Come si prova: scarica l'installer da magnitude.dev (Mac, Windows, Linux) e scegli un modello.",
+      "Costo: gratis, licenza Apache-2.0; dopo il download funziona anche offline.",
+      "Su GitHub: 23.482 stelle, repo creata il 12 giugno 2026."
+     ],
+     "why": "Puoi mostrare agli imprenditori un'AI che gira sul loro computer senza costi per token. È anche un'idea per uno Short su Claude Code gratis.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle e licenza verificate su GitHub; le funzioni sono dichiarate dagli autori, non ancora provate. Fonte unica: ricerca web.",
+     "importance": 2,
+     "short_hook": "Fai girare l'AI sul tuo PC, senza pagare un euro per token.",
+     "primary_url": "https://github.com/magnitudedev/magnitude",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "Magnitude",
+       "url": "https://github.com/magnitudedev/magnitude",
+       "official": false,
+       "kind": "repo",
+       "item_id": "2eefd8cd9e84",
+       "meta": {
+        "stars": 23482,
+        "stars_verified": true,
+        "license": "Apache-2.0"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-21-03",
+     "subsection": "repo",
+     "subsection_label": "Repo GitHub",
+     "title": "VoiceStudio: alternativa open source e locale a ElevenLabs",
+     "summary": "VoiceStudio è un'app open source che gira in locale e propone clonazione e design della voce, doppiaggio video, dettatura, trascrizione e audiolibri in 646 lingue. Si presenta come alternativa a ElevenLabs.",
+     "key_points": [
+      "Cosa fa: clona voci, doppia video, trascrive e crea audiolibri.",
+      "Come si prova: scarica dalla pagina Releases su GitHub o dal sito voicestudio.sh.",
+      "Costo: codice open source AGPL-3.0; esistono anche VoiceStudio Pro e Cloud.",
+      "Su GitHub: 131.838 stelle, 659 solo oggi."
+     ],
+     "why": "Puoi usarla per doppiare i video dei clienti in altre lingue o per voci di agenti vocali, con un bel contenuto da Short.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle e licenza verificate su GitHub; le funzioni sono dichiarate dagli autori, non ancora provate. Fonte unica: GitHub Trending.",
+     "importance": 2,
+     "short_hook": "Questa app clona la tua voce e doppia video in 646 lingue. In locale.",
+     "primary_url": "https://github.com/debpalash/VoiceStudio",
+     "sources": [
+      {
+       "name": "GitHub Trending",
+       "title": "debpalash/VoiceStudio",
+       "url": "https://github.com/debpalash/VoiceStudio",
+       "official": false,
+       "kind": "repo",
+       "item_id": "9c05f1c3dd79",
+       "meta": {
+        "stars": 131838,
+        "stars_verified": true,
+        "license": "AGPL-3.0"
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "collected": 23,
+  "stories": 6,
+  "discarded": 17,
+  "dropped_broken_links": [],
+  "source_errors": [],
+  "window_hours": 27,
+  "model": "sonnet",
+  "checks": {
+   "links_tested": 6,
+   "links_ok": 6,
+   "links_unverifiable": 0,
+   "repos_verified": 4,
+   "badges": {
+    "da_verificare": 2,
+    "dal_repo": 4
+   },
+   "write_attempts": 1
+  },
+  "claude": {
+   "selezione": {
+    "secs": 4.0,
+    "turns": 2,
+    "input_tokens": 14885,
+    "cache_read_tokens": 0,
+    "output_tokens": 500,
+    "equivalent_api_usd": 0.064536
+   },
+   "scrittura": {
+    "secs": 17.7,
+    "turns": 2,
+    "input_tokens": 16390,
+    "cache_read_tokens": 0,
+    "output_tokens": 2705,
+    "equivalent_api_usd": 0.092606,
+    "attempts": 1
+   },
+   "scelte": {
+    "secs": 6.4,
+    "turns": 2,
+    "input_tokens": 14012,
+    "cache_read_tokens": 0,
+    "output_tokens": 725,
+    "equivalent_api_usd": 0.063294
+   }
+  }
+ }
+}
