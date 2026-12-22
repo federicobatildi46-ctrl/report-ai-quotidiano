@@ -1,0 +1,760 @@
+{
+ "title": "Report automatico notizie e aggiornamenti AI",
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T04:01:25.295342+00:00",
+ "reading_minutes": 8,
+ "in_breve": [
+  "Anthropic lancia Claude Opus 5.6 e Sonnet 5.6, allo stesso prezzo per token dei precedenti; Sonnet 5.6 diventa il modello predefinito del piano gratuito.",
+  "Dal 21 dicembre al 3 gennaio i limiti d'uso arrivano fino al doppio per i piani a pagamento idonei: è il momento di sperimentare.",
+  "Arriva Claude 3D Builds: descrivi un oggetto e Claude crea un modello 3D da stampare, in beta per Pro, Max e Ultra."
+ ],
+ "picks": {
+  "linkedin": {
+   "item_id": "2026-12-22-12",
+   "score": 6,
+   "target": "titolari di piccole aziende e studi che vogliono iniziare ad automatizzare",
+   "pain": "Ore perse in lavoro ripetitivo, senza sapere quale compito affidare per primo a un agente AI.",
+   "angle": "Parti dal compito che sai spiegare passo per passo, non dal più confuso. I dati interni di Anthropic mostrano il divario: su quel compito si può costruire un sistema su misura, con un controllo umano.",
+   "hook": "Anthropic, sulla propria ricerca: lavoro ben definito molto automatizzato al 78%, quello vago al 14%. I tuoi compiti come sono?",
+   "why": "Fonte ufficiale, numeri chiari e una scelta pratica: cosa automatizzare per primo. Si aggancia al pilastro PMI, ma non è un caso di piccola impresa.",
+   "caveat": "",
+   "alternatives": [
+    {
+     "item_id": "2026-12-22-13",
+     "reason": "Sicurezza dei chatbot: rischio concreto di fughe di dati, ma più tecnico.",
+     "title": "NVIDIA garak: lo scanner che cerca falle nei chatbot AI"
+    },
+    {
+     "item_id": "2026-12-22-10",
+     "reason": "Verbali automatici delle riunioni: utile e semplice, ma fonte da verificare.",
+     "title": "Botato: il tuo agente AI dentro Meet e Teams"
+    }
+   ],
+   "title": "Anthropic mostra come l'AI sta cambiando la sua ricerca",
+   "badge": "ufficiale",
+   "section": "claude"
+  },
+  "short": {
+   "item_id": "2026-12-22-07",
+   "score": 8,
+   "hook": "Ti piace questo effetto? Fallo mettere sulla tua pagina dall'AI.",
+   "why": "Effetti visivi immediati e skill gratuite, con link da chiedere nei commenti. Serve un assistente di programmazione: provala prima di registrare.",
+   "title": "MengTo/Skills: skill di design per landing page con Claude Code",
+   "badge": "dal_repo",
+   "section": "virali"
+  }
+ },
+ "sections": [
+  {
+   "id": "claude",
+   "title": "Universo Claude",
+   "items": [
+    {
+     "id": "2026-12-22-01",
+     "subsection": "ecosistema",
+     "subsection_label": "Ecosistema a 360° — modelli, API, SDK, azienda",
+     "title": "Escono Claude Opus 5.6 e Sonnet 5.6, allo stesso prezzo",
+     "summary": "Anthropic ha lanciato Opus 5.6 e Sonnet 5.6, più capaci in coding, analisi, design e lavori visivi. Sonnet 5.6 è il nuovo modello predefinito del piano gratuito. In Claude Code i due modelli diventano predefiniti sulla maggior parte dei piani.",
+     "key_points": [
+      "API per milione di token: Opus $4/$20, Sonnet $2/$10.",
+      "Limiti d'uso fino al doppio dal 21 dicembre al 3 gennaio, piani idonei.",
+      "In Claude Code l'effort parte da medium: reimpostalo con /effort.",
+      "Il codice scritto per i 5.5 può rompersi: controlla la checklist di migrazione."
+     ],
+     "why": "Lo usi ogni giorno: ricontrolla effort e automazioni dei clienti prima di passare ai nuovi modelli, e fanne un contenuto di confronto.",
+     "badge": "ufficiale",
+     "badge_note": "Annuncio, note di rilascio e Claude Code di Anthropic. I benchmark sono in gran parte dichiarati da Anthropic; Simon Willison critica i nuovi blocchi sulla ricerca di pretraining.",
+     "importance": 1,
+     "primary_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+     "sources": [
+      {
+       "name": "Anthropic",
+       "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+       "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+       "official": true,
+       "kind": "article",
+       "item_id": "945597f48594",
+       "meta": {},
+       "link": "ok"
+      },
+      {
+       "name": "Release notes Claude Platform",
+       "title": "Claude Platform — release notes — December 21, 2026",
+       "url": "https://platform.claude.com/docs/en/release-notes/overview#december-21-2026",
+       "official": true,
+       "kind": "changelog",
+       "item_id": "17d5bcdb4aad",
+       "meta": {},
+       "link": "ok"
+      },
+      {
+       "name": "Claude Code (release)",
+       "title": "v2.1.354",
+       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+       "official": true,
+       "kind": "release",
+       "item_id": "a89e74b18c04",
+       "meta": {},
+       "link": "ok"
+      },
+      {
+       "name": "assets.claude.com (via Hacker News)",
+       "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
+       "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
+       "official": true,
+       "kind": "article",
+       "item_id": "b452148639ab",
+       "meta": {
+        "points": 176,
+        "comments": "https://news.ycombinator.com/item?id=50995436"
+       },
+       "link": "ok"
+      },
+      {
+       "name": "Simon Willison",
+       "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+       "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+       "official": false,
+       "kind": "article",
+       "item_id": "8afd950883a7",
+       "meta": {},
+       "link": "ok"
+      },
+      {
+       "name": "Simon Willison",
+       "title": "Quoting Artificial Analysis",
+       "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+       "official": false,
+       "kind": "article",
+       "item_id": "c051e19295ca",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-22-02",
+     "subsection": "code",
+     "subsection_label": "Claude Code",
+     "title": "La guida ufficiale per sfruttare al meglio Opus 5.6",
+     "summary": "Il blog di Claude spiega come affidare a Opus 5.6 lavori più grandi, partire da disegni e screenshot e tenere sotto controllo le sessioni lunghe. Il modello verifica di più, quindi diversi compiti durano più a lungo che con Opus 5.5.",
+     "key_points": [
+      "Dagli il problema completo, non un pezzo alla volta.",
+      "Metti in conto un secondo prompt di correzione.",
+      "La guida spiega come limitare i test eccessivi.",
+      "Include il confronto con Fable 5.2 e note per le API."
+     ],
+     "why": "Sono tecniche di prompting da applicare subito ai siti e alle animazioni per i clienti e da trasformare in un carosello di consigli.",
+     "badge": "ufficiale",
+     "badge_note": "Articolo di Addy Osmani sul blog di Claude; i risultati dei test sono dichiarati dall'autore.",
+     "importance": 1,
+     "primary_url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/",
+     "sources": [
+      {
+       "name": "Blog Claude",
+       "title": "Getting the most out of Opus 5.6 / claude.dev Blog",
+       "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/",
+       "official": true,
+       "kind": "article",
+       "item_id": "22f9f4477718",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-22-03",
+     "subsection": "chat",
+     "subsection_label": "Chat (app claude.ai)",
+     "title": "Claude 3D Builds: dall'idea all'oggetto stampabile in 3D",
+     "summary": "Claude ha un nuovo tipo di artifact per progettare oggetti 3D descrivendoli a parole, senza esperienza di CAD. Si modifica in chat, si prova in una simulazione fisica e si scaricano i file per la stampa 3D, oppure si usano sagome stampabili.",
+     "key_points": [
+      "In beta da oggi sui piani Claude Pro, Max e Ultra.",
+      "Si parte da descrizione, foto, schizzo o file CAD.",
+      "Ogni progetto consuma più di una chat normale.",
+      "Stress test solo indicativo: per pesi e sicurezza prova dal vero."
+     ],
+     "why": "È un'ottima demo visiva per un video e può servire a clienti artigiani o negozi per prototipi ed espositori.",
+     "badge": "ufficiale",
+     "badge_note": "Annuncio sul sito di Claude.",
+     "importance": 2,
+     "primary_url": "https://claude.com/resources/articles/claude-3d-builds",
+     "sources": [
+      {
+       "name": "Claude.com",
+       "title": "Turn ideas into physical objects with Claude 3D Builds",
+       "url": "https://claude.com/resources/articles/claude-3d-builds",
+       "official": true,
+       "kind": "article",
+       "item_id": "eccbada95826",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-22-11",
+     "subsection": "ecosistema",
+     "subsection_label": "Ecosistema a 360° — modelli, API, SDK, azienda",
+     "title": "Anthropic aggiorna la costituzione di Claude",
+     "summary": "Pubblicata la versione 2 del documento che descrive carattere e comportamento voluti per Claude. È più breve, simile alla precedente, e secondo Anthropic non cambia molto il comportamento quotidiano; aggiunge indicazioni sul lavoro autonomo e con altri agenti AI.",
+     "key_points": [
+      "Licenza CC0 1.0: chiunque può riutilizzarla liberamente."
+     ],
+     "why": "Puoi prenderne spunto per scrivere le regole di comportamento degli agenti che costruirai per i clienti.",
+     "badge": "ufficiale",
+     "badge_note": "Due pagine sul sito di Anthropic.",
+     "importance": 3,
+     "primary_url": "https://www.anthropic.com/news/updating-claudes-constitution",
+     "sources": [
+      {
+       "name": "Anthropic",
+       "title": "Updating Claude’s constitution",
+       "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+       "official": true,
+       "kind": "article",
+       "item_id": "ab58cf1a1316",
+       "meta": {},
+       "link": "ok"
+      },
+      {
+       "name": "Anthropic",
+       "title": "Claude’s Constitution",
+       "url": "https://www.anthropic.com/constitution/v1",
+       "official": true,
+       "kind": "article",
+       "item_id": "0272e7c44435",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-22-12",
+     "subsection": "ecosistema",
+     "subsection_label": "Ecosistema a 360° — modelli, API, SDK, azienda",
+     "title": "Anthropic mostra come l'AI sta cambiando la sua ricerca",
+     "summary": "Secondo i dati interni di Anthropic, gli umani guidano sempre più agenti AI che svolgono gran parte del lavoro, soprattutto sui compiti ben definiti. Nessuna area di ricerca è però completamente autonoma, e il prossimo grande pretraining viene rinviato.",
+     "key_points": [
+      "Spesa mediana per ricercatore in agenti: circa 100 volte rispetto a gennaio.",
+      "A ottobre, lavoro molto definito altamente automatizzato al 78%, quello vago al 14%."
+     ],
+     "why": "Il divario tra compiti chiari e vaghi ti aiuta a scegliere cosa automatizzare prima da un cliente.",
+     "badge": "ufficiale",
+     "badge_note": "Pubblicato da Anthropic; sono dati interni, non verificati da terzi.",
+     "importance": 3,
+     "primary_url": "https://www.anthropic.com/research/ai-changing-ai-research",
+     "sources": [
+      {
+       "name": "Anthropic",
+       "title": "How AI is changing AI research",
+       "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+       "official": true,
+       "kind": "article",
+       "item_id": "2c9a7b41a611",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "higgsfield",
+   "title": "Higgsfield",
+   "items": []
+  },
+  {
+   "id": "elevenlabs",
+   "title": "ElevenLabs",
+   "items": [
+    {
+     "id": "2026-12-22-04",
+     "subsection": "",
+     "subsection_label": "",
+     "title": "ElevenLabs Academy apre a tutti: corsi gratuiti sugli agenti vocali",
+     "summary": "ElevenLabs ha aperto la sua Academy con corsi per progettare, costruire e pubblicare agenti conversazionali. Il corso ElevenAgents 101 è gratuito con un account ElevenLabs e rilascia un certificato da aggiungere al profilo LinkedIn.",
+     "key_points": [
+      "8 moduli e 28 lezioni, con tutor AI in ogni corso.",
+      "Copre knowledge base, strumenti collegati, test e pubblicazione su voce e testo.",
+      "Due certificazioni aggiuntive sono riservate ai partner."
+     ],
+     "why": "Gli agenti vocali sono uno dei tuoi servizi futuri: formazione gratuita e un certificato da mostrare ai primi clienti.",
+     "badge": "ufficiale",
+     "badge_note": "Annuncio sul blog ufficiale di ElevenLabs.",
+     "importance": 2,
+     "primary_url": "https://elevenlabs.io/blog/elevenlabs-academy",
+     "sources": [
+      {
+       "name": "Blog ElevenLabs",
+       "title": "ElevenLabs Academy is now open to everyone",
+       "url": "https://elevenlabs.io/blog/elevenlabs-academy",
+       "official": true,
+       "kind": "article",
+       "item_id": "effc273a97cd",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "creators",
+   "title": "Dai creator che seguo",
+   "items": [
+    {
+     "id": "2026-12-22-05",
+     "subsection": "Nick Saraev",
+     "subsection_label": "Nick Saraev",
+     "title": "Nick Saraev: guida di una pagina per sopravvivere all'economia dell'AI",
+     "summary": "Nick Saraev ha trasformato un suo video di 5 minuti, che secondo lui ha fatto circa 1 milione di visualizzazioni su X, in una guida gratuita di una pagina con cinque idee da capire prima del 2027. È la sua opinione, da una sola fonte.",
+     "key_points": [
+      "Secondo lui l'AI batte prima i lavori con risposte verificabili.",
+      "Fiducia e gusto diventano il prodotto quando creare costa poco.",
+      "Conta usare l'AI per fare più lavoro, non meno."
+     ],
+     "why": "Offre spunti per post sul tuo posizionamento ed è un esempio di come riusare un video in un contenuto scaricabile.",
+     "badge": "da_verificare",
+     "badge_note": "Solo il post LinkedIn del creator; visualizzazioni e tesi non sono verificate.",
+     "importance": 2,
+     "primary_url": "https://www.linkedin.com/posts/nick-saraev_my-5-minute-video-on-surviving-the-ai-economy-activity-7540785711424348160-OKq3",
+     "sources": [
+      {
+       "name": "LinkedIn · Nick Saraev",
+       "title": "Nick Saraev: My 5-minute video on surviving the AI economy ended up doing ~1M views on X so I…",
+       "url": "https://www.linkedin.com/posts/nick-saraev_my-5-minute-video-on-surviving-the-ai-economy-activity-7540785711424348160-OKq3",
+       "official": false,
+       "kind": "post",
+       "item_id": "497fae01228c",
+       "meta": {
+        "creator": "Nick Saraev"
+       },
+       "link": "non_verificabile"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github",
+   "title": "GitHub: repo e skill per la mia agenzia",
+   "items": [
+    {
+     "id": "2026-12-22-06",
+     "subsection": "video",
+     "subsection_label": "Video editing e caroselli",
+     "title": "Scenario Skills: immagini, video, audio e 3D dal tuo agente AI",
+     "summary": "Scenario pubblica skill per Claude Code e altri agenti che scelgono il modello adatto, stimano il prezzo prima di spendere e mantengono coerenti personaggi e brand tramite il server MCP di Scenario. Ci sono anche skill per pilotare Blender, Unreal e Unity.",
+     "key_points": [
+      "5.772 stelle, licenza MIT, aggiornato il 20 dicembre 2026.",
+      "Installazione con il comando npx skills add scenario-labs/skills.",
+      "Le skill sugli strumenti 3D richiedono il programma installato sul PC."
+     ],
+     "why": "Puoi provarla per creare visual coerenti con il brand di un cliente per social e ads.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle e licenza verificate su GitHub; le funzioni sono dichiarate dagli autori, non provate.",
+     "importance": 2,
+     "primary_url": "https://github.com/scenario-labs/skills",
+     "sources": [
+      {
+       "name": "GitHub Trending",
+       "title": "scenario-labs/skills",
+       "url": "https://github.com/scenario-labs/skills",
+       "official": false,
+       "kind": "repo",
+       "item_id": "ab29d1fff5b2",
+       "meta": {
+        "stars": 5772,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-22-13",
+     "subsection": "agenti",
+     "subsection_label": "Agenti AI e agenti vocali",
+     "title": "NVIDIA garak: lo scanner che cerca falle nei chatbot AI",
+     "summary": "garak è uno strumento gratuito di NVIDIA che mette alla prova modelli e applicazioni AI cercando allucinazioni, fughe di dati, prompt injection e jailbreak. È in tendenza su GitHub.",
+     "key_points": [
+      "Oltre 190 test; supporta anche API Anthropic, OpenAI e modelli locali.",
+      "12.012 stelle, licenza Apache-2.0."
+     ],
+     "why": "Prima di consegnare un chatbot a un cliente puoi testarne la sicurezza e venderlo come valore aggiunto.",
+     "badge": "ufficiale",
+     "badge_note": "Repository ufficiale NVIDIA; stelle e licenza verificate su GitHub.",
+     "importance": 3,
+     "primary_url": "https://github.com/NVIDIA/garak",
+     "sources": [
+      {
+       "name": "github.com (via GitHub Trending)",
+       "title": "NVIDIA/garak",
+       "url": "https://github.com/NVIDIA/garak",
+       "official": true,
+       "kind": "repo",
+       "item_id": "763f2093fc8d",
+       "meta": {
+        "stars": 12012,
+        "stars_verified": true,
+        "license": "Apache-2.0"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-22-14",
+     "subsection": "agenti",
+     "subsection_label": "Agenti AI e agenti vocali",
+     "title": "Ui_Nexus_Agent: Claude Code e Codex si scrivono tra loro",
+     "summary": "Un progetto per Windows che permette alle chat di Claude Code, Codex e Antigravity sullo stesso PC di scambiarsi messaggi usando il titolo della chat.",
+     "key_points": [
+      "Richiede Windows e Node.js 24; 100 stelle, licenza MIT.",
+      "Un aggiornamento delle app può rompere la consegna dei messaggi."
+     ],
+     "why": "Può servirti per far collaborare più agenti mentre sviluppi, con la cautela dovuta a un progetto molto nuovo.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle e licenza verificate su GitHub; le funzioni sono dichiarate dall'autore.",
+     "importance": 3,
+     "primary_url": "https://github.com/khangvicky/Ui_Nexus_Agent",
+     "sources": [
+      {
+       "name": "GitHub",
+       "title": "khangvicky/Ui_Nexus_Agent",
+       "url": "https://github.com/khangvicky/Ui_Nexus_Agent",
+       "official": false,
+       "kind": "repo",
+       "item_id": "27f4556b124f",
+       "meta": {
+        "stars": 100,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-22-15",
+     "subsection": "agenti",
+     "subsection_label": "Agenti AI e agenti vocali",
+     "title": "HachiMic: studio vocale locale per agenti AI",
+     "summary": "Un progetto open source per clonare voci, doppiare frase per frase e far parlare il proprio agente, con la voce che resta sul computer. La documentazione principale è in cinese, con una versione inglese.",
+     "key_points": [
+      "Gira su Mac Apple Silicon e Windows 11 (anteprima).",
+      "161 stelle, licenza Apache-2.0; creato il 20 dicembre."
+     ],
+     "why": "Da tenere d'occhio per voiceover locali senza abbonamenti, usando solo voci per cui hai l'autorizzazione.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle e licenza verificate su GitHub; qualità e supporto all'italiano non sono verificati.",
+     "importance": 3,
+     "primary_url": "https://github.com/Hajimi0721owo/HachiMic",
+     "sources": [
+      {
+       "name": "GitHub",
+       "title": "Hajimi0721owo/HachiMic",
+       "url": "https://github.com/Hajimi0721owo/HachiMic",
+       "official": false,
+       "kind": "repo",
+       "item_id": "de567ea64d56",
+       "meta": {
+        "stars": 161,
+        "stars_verified": true,
+        "license": "Apache-2.0"
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "virali",
+   "title": "Da provare: repo, skill e tool virali (idee per gli Shorts)",
+   "items": [
+    {
+     "id": "2026-12-22-07",
+     "subsection": "skill",
+     "subsection_label": "Skill e plugin per Claude",
+     "title": "MengTo/Skills: skill di design per landing page con Claude Code",
+     "summary": "Una raccolta gratuita di skill che insegnano a Claude Code, Codex o Cursor a creare landing page, effetti animati, scene 3D e giochi. Scegli un effetto visto in una pagina di esempio e chiedi all'assistente di applicarlo alla tua.",
+     "key_points": [
+      "Cosa fa: aggiunge effetti come pioggia sui pulsanti o mappe 3D interattive.",
+      "Come si prova: dai un file SKILL.md a Claude Code con la tua pagina.",
+      "Costo: gratis, licenza MIT; serve un assistente di programmazione.",
+      "12.578 stelle; circa 310 skill secondo la ricerca web."
+     ],
+     "why": "Fa effetto sul tuo pubblico e ti serve per landing page dei clienti con un aspetto fuori dal comune.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle e licenza verificate su GitHub; le due fonti riportano lo stesso autore e i risultati non sono provati.",
+     "importance": 2,
+     "short_hook": "Effetti da sito premium? Basta dare un file a Claude.",
+     "primary_url": "https://github.com/MengTo/Skills",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "MengTo/Skills: skill di design per Claude Code",
+       "url": "https://github.com/MengTo/Skills",
+       "official": false,
+       "kind": "repo",
+       "item_id": "c0e748dce877",
+       "meta": {
+        "stars": 12578,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-22-08",
+     "subsection": "connettori",
+     "subsection_label": "Connettori e MCP",
+     "title": "Pitch in Claude: presentazioni modificabili con il tuo marchio",
+     "summary": "Collegando Pitch a Claude puoi chiedere di raccogliere informazioni dalle altre app collegate e creare una presentazione modificabile e in linea con il marchio, oppure di ritrovarne una già fatta.",
+     "key_points": [
+      "Cosa fa: crea e ritrova presentazioni Pitch direttamente dalla chat.",
+      "Come si prova: menu +, Add connector, Browser connectors, Pitch, accesso via email.",
+      "Costo: freemium, secondo Pitch funziona con ogni piano; alcune funzioni solo Business.",
+      "Limite: l'accesso con Apple non è supportato."
+     ],
+     "why": "Chi ti segue fa spesso presentazioni, e tu puoi usarlo per preventivi e proposte ai clienti dell'agenzia.",
+     "badge": "da_verificare",
+     "badge_note": "Una sola fonte dalla ricerca web; il lancio su Product Hunt non è verificato.",
+     "importance": 2,
+     "short_hook": "Chiedi una presentazione a Claude e poi la modifichi tu.",
+     "primary_url": "https://pitch.com/mcp",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "Pitch MCP: da Claude a una presentazione modificabile",
+       "url": "https://pitch.com/mcp",
+       "official": false,
+       "kind": "tool",
+       "item_id": "e449abcaddb8",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-22-09",
+     "subsection": "repo",
+     "subsection_label": "Repo GitHub",
+     "title": "Anarlog: appunti delle riunioni senza bot in chiamata",
+     "summary": "Un blocco note open source che registra l'audio delle riunioni dal tuo computer, senza far entrare bot nella chiamata, e può trascrivere direttamente sul dispositivo. È un'alternativa a Granola.",
+     "key_points": [
+      "Cosa fa: registra, trascrive e tiene gli appunti in locale.",
+      "Come si prova: anarlog.so/download; su Mac brew install --cask anarlog.",
+      "Costo: piano Free a 0 $, Pro 14 $ al mese.",
+      "Limiti: Windows e Linux in beta; italiano non indicato."
+     ],
+     "why": "Utile per le chiamate con i clienti e per uno Short sulla privacy, dopo aver provato l'italiano.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle (12.668) e licenza MIT verificate su GitHub; funzioni e prezzi vengono dalla ricerca web, non provati.",
+     "importance": 2,
+     "short_hook": "Appunti delle riunioni, senza bot che ti spiano in chiamata.",
+     "primary_url": "https://github.com/fastrepl/anarlog",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "Anarlog: appunti delle riunioni senza bot in chiamata",
+       "url": "https://github.com/fastrepl/anarlog",
+       "official": false,
+       "kind": "repo",
+       "item_id": "1d1e6b20a53e",
+       "meta": {
+        "stars": 12668,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-22-10",
+     "subsection": "app",
+     "subsection_label": "App e tool AI",
+     "title": "Botato: il tuo agente AI dentro Meet e Teams",
+     "summary": "Botato fa entrare un agente AI in una chiamata Google Meet o Teams: lo chiami per nome e risponde in chat o a voce. A fine riunione ricevi riassunto, decisioni, cose da fare e trascrizione.",
+     "key_points": [
+      "Cosa fa: partecipa alla riunione e produce il verbale.",
+      "Come si prova: su bota.to scegli l'agente e invia il link della riunione.",
+      "Costo: 3 riunioni gratis, poi 10 $ al mese o 99 $ l'anno.",
+      "Limite: un partecipante deve ammetterlo nella chiamata."
+     ],
+     "why": "È un esempio concreto di agente vocale da mostrare a chi ti segue e da valutare per i clienti con molte riunioni.",
+     "badge": "da_verificare",
+     "badge_note": "Una sola fonte dalla ricerca web; funzioni e voti su Product Hunt non sono verificati.",
+     "importance": 2,
+     "short_hook": "Chiami l'AI per nome durante la riunione, e ti risponde.",
+     "primary_url": "https://bota.to/",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "Botato: porta il tuo agente AI dentro Meet e Teams",
+       "url": "https://bota.to/",
+       "official": false,
+       "kind": "tool",
+       "item_id": "1cc8aa791824",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-22-16",
+     "subsection": "app",
+     "subsection_label": "App e tool AI",
+     "title": "Suno Spin: canzoni AI continue da guidare con i cursori",
+     "summary": "Nell'app di Suno ora puoi ascoltare canzoni generate una dopo l'altra e cambiare genere, voce, strumenti, testo o velocità muovendo dei cursori, senza scrivere prompt.",
+     "key_points": [
+      "Cosa fa: crea musica a flusso continuo regolabile al volo.",
+      "Come si prova: aggiorna l'app Suno (1.101 o successiva) e apri Spin.",
+      "Costo: secondo la stampa circa 30 minuti al mese gratis.",
+      "Limiti: brani gratuiti solo non commerciali; quelli non salvati si perdono."
+     ],
+     "why": "Si presta a una demo immediata; per i video dei clienti serve però un piano che consenta l'uso commerciale.",
+     "badge": "da_verificare",
+     "badge_note": "Una sola fonte dalla ricerca web; limiti del piano gratuito e posizione su Product Hunt non verificati.",
+     "importance": 3,
+     "short_hook": "Cambi genere a una canzone muovendo un cursore.",
+     "primary_url": "https://suno.com",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "Suno Spin: un flusso di canzoni AI da pilotare con i cursori",
+       "url": "https://suno.com",
+       "official": false,
+       "kind": "tool",
+       "item_id": "4fc675d46e95",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-22-17",
+     "subsection": "app",
+     "subsection_label": "App e tool AI",
+     "title": "OsmoDive: comandi il Mac a voce e l'AI clicca per te",
+     "summary": "Un agente open source per macOS: parli e lui clicca, scrive e scorre al posto tuo. Usa il tuo piano Claude o ChatGPT, un modello locale oppure una chiave API. È una versione iniziale e può sbagliare.",
+     "key_points": [
+      "Cosa fa: esegue comandi vocali nelle app del Mac.",
+      "Come si prova: serve Xcode con Swift 6.2, poi Support/install.",
+      "Costo: gratis, licenza MIT; serve un'AI a scelta.",
+      "Limite: tieni attiva la conferma per le azioni rischiose."
+     ],
+     "why": "Il video del Mac che obbedisce alla voce attira, e ti fa capire come funzionano gli agenti che usano il computer.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle (78) e licenza verificate su GitHub; le funzioni sono dichiarate dall'autore, non provate.",
+     "importance": 3,
+     "short_hook": "Parli al Mac e l'AI clicca al posto tuo.",
+     "primary_url": "https://github.com/shreyvaughn/osmodive",
+     "sources": [
+      {
+       "name": "GitHub",
+       "title": "shreyvaughn/osmodive",
+       "url": "https://github.com/shreyvaughn/osmodive",
+       "official": false,
+       "kind": "repo",
+       "item_id": "d21591578d93",
+       "meta": {
+        "stars": 78,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "collected": 39,
+  "stories": 17,
+  "discarded": 13,
+  "dropped_broken_links": [],
+  "source_errors": [
+   {
+    "source": "yt-giovannibeggiato",
+    "section": "creators",
+    "new": 0,
+    "baseline": false,
+    "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/videos.xml?channel_id=UCQbrJm-05Er6plcuNoVhuOw'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+    "secs": 0.5
+   },
+   {
+    "source": "yt-coco-satoru",
+    "section": "creators",
+    "new": 0,
+    "baseline": false,
+    "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/videos.xml?channel_id=UCcT3YpOH8BaU_LaFbmipGWg'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+    "secs": 0.5
+   },
+   {
+    "source": "yt-riccardobellicontarini",
+    "section": "creators",
+    "new": 0,
+    "baseline": false,
+    "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/videos.xml?channel_id=UC1e1Xt2nsUy9lqP_R7ES5yA'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+    "secs": 0.4
+   },
+   {
+    "source": "yt-nicksaraev",
+    "section": "creators",
+    "new": 0,
+    "baseline": false,
+    "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/videos.xml?channel_id=UCbo-KbSjJDG6JWQ_MTZ_rNA'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+    "secs": 0.5
+   }
+  ],
+  "window_hours": 26,
+  "model": "sonnet",
+  "checks": {
+   "links_tested": 23,
+   "links_ok": 22,
+   "links_unverifiable": 1,
+   "repos_verified": 7,
+   "badges": {
+    "ufficiale": 7,
+    "da_verificare": 4,
+    "dal_repo": 6
+   },
+   "write_attempts": 1
+  },
+  "claude": {
+   "selezione": {
+    "secs": 12.7,
+    "turns": 2,
+    "input_tokens": 16922,
+    "cache_read_tokens": 0,
+    "output_tokens": 2079,
+    "equivalent_api_usd": 0.08847400000000001
+   },
+   "scrittura": {
+    "secs": 39.5,
+    "turns": 2,
+    "input_tokens": 41061,
+    "cache_read_tokens": 0,
+    "output_tokens": 7088,
+    "equivalent_api_usd": 0.23512,
+    "attempts": 1
+   },
+   "scelte": {
+    "secs": 12.1,
+    "turns": 2,
+    "input_tokens": 17280,
+    "cache_read_tokens": 0,
+    "output_tokens": 1625,
+    "equivalent_api_usd": 0.08536600000000001
+   }
+  }
+ }
+}
