@@ -1,0 +1,646 @@
+{
+ "title": "Report automatico notizie e aggiornamenti AI",
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T05:35:17.420296+00:00",
+ "reading_minutes": 7,
+ "in_breve": [
+  "Claude Opus 5.6 conserva i dati per 30 giorni sull'API self-serve; nulla cambia per Free, Pro, Max e Ultra.",
+  "La skill ufficiale claude-api di Anthropic ora usa Claude Opus 5.6 come modello predefinito e Sonnet 5.6 come Sonnet attuale.",
+  "Higgsfield spiega come creare video con audio da 4 a 30 secondi in 720p usando Muse Video 2 di Meta."
+ ],
+ "picks": {
+  "linkedin": {
+   "item_id": "2026-12-23-01",
+   "score": 6,
+   "target": "Titolari di studi e PMI che usano l'AI con dati dei clienti",
+   "pain": "Si mettono dati dei clienti negli strumenti AI senza sapere dire dove finiscono e per quanto tempo restano.",
+   "angle": "Un cliente chiede dove finiscono i suoi dati. Con Opus 5.6 la risposta dipende dal piano. Domani controlla quali strumenti li ricevono, con quale account e per quanto. Un sistema su misura parte da questa mappa.",
+   "hook": "Claude Opus 5.6, API self-serve: i dati restano 30 giorni.\nSe un cliente ti chiede dove finiscono i suoi, sai rispondere?",
+   "why": "Fonte ufficiale, tocca la fiducia dei clienti e offre un controllo da fare subito. Voto contenuto: è una notizia sull'API, senza ore o euro risparmiati.",
+   "caveat": "",
+   "alternatives": [
+    {
+     "item_id": "2026-12-23-03",
+     "reason": "Video recensione da una sola immagine: concreto per food e retail, ma non provato.",
+     "title": "Higgsfield: guida ai video con audio usando Muse Video 2 di Meta"
+    },
+    {
+     "item_id": "2026-12-23-08",
+     "reason": "Aggancio forte sui clienti che mancano, ma fonte unica con promozione di un corso.",
+     "title": "Nick Saraev: nel cold email conta misurare i numeri, non la «costanza»"
+    }
+   ],
+   "title": "Claude Opus 5.6: conservazione dei dati attiva di default sull'API",
+   "badge": "ufficiale",
+   "section": "claude"
+  },
+  "short": {
+   "item_id": "2026-12-23-05",
+   "score": 7,
+   "hook": "Scrivi un'idea ed esce un video con voce e sottotitoli.",
+   "why": "Risultato visibile in 3 secondi, gratis e senza installazione. Provalo prima di registrare: fonte unica, e la coda gratuita può dare errore.",
+   "title": "Agnes Video Generator: da un'idea a un video con voce e sottotitoli",
+   "badge": "dal_repo",
+   "section": "virali"
+  }
+ },
+ "sections": [
+  {
+   "id": "claude",
+   "title": "Universo Claude",
+   "items": [
+    {
+     "id": "2026-12-23-01",
+     "subsection": "ecosistema",
+     "subsection_label": "Ecosistema a 360° — modelli, API, SDK, azienda",
+     "title": "Claude Opus 5.6: conservazione dei dati attiva di default sull'API",
+     "summary": "Anthropic ha chiarito le regole di Opus 5.6: per chi usa la Claude Platform in self-serve i dati restano 30 giorni. Per i piani Free, Pro, Max e Ultra, Claude Code compreso, non cambia nulla. Le aziende enterprise possono avere la Zero Data Retention.",
+     "key_points": [
+      "Dopo 30 giorni i dati vengono cancellati, salvo casi limitati.",
+      "Senza account team si può richiedere la ZDR dal Verification Portal.",
+      "Con Enterprise Frontier Safeguards il cliente cifra e conserva i propri dati.",
+      "Anthropic dichiara di non addestrare sui dati commerciali senza permesso esplicito."
+     ],
+     "why": "Prima di usare Opus 5.6 in un'automazione per un cliente, devi sapergli dire dove finiscono i suoi dati e per quanto.",
+     "badge": "ufficiale",
+     "badge_note": "Pagina di claude.com aggiornata il 22 dicembre, segnalata su Hacker News.",
+     "importance": 1,
+     "primary_url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+     "sources": [
+      {
+       "name": "claude.com (via Hacker News)",
+       "title": "Claude Opus 5.6 requires data retention by default",
+       "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+       "official": true,
+       "kind": "article",
+       "item_id": "6811fcdc06ea",
+       "meta": {
+        "points": 640,
+        "comments": "https://news.ycombinator.com/item?id=51009951"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-23-02",
+     "subsection": "ecosistema",
+     "subsection_label": "Ecosistema a 360° — modelli, API, SDK, azienda",
+     "title": "La skill claude-api passa a Claude Opus 5.6 e Sonnet 5.6",
+     "summary": "Anthropic ha aggiornato la skill ufficiale claude-api: Opus 5.6 diventa il modello predefinito e Sonnet 5.6 il Sonnet attuale. Arrivano anche strumenti asincroni e nuove guide per gli SDK.",
+     "key_points": [
+      "Nuove guide: Rust SDK, Managed Agents in C#, batch e Files API in Ruby.",
+      "Aggiunti profili utente, migrazione degli header beta e provider Terraform.",
+      "Aggiornati esempi SDK, disponibilità sulle piattaforme e guide sui blocchi di thinking."
+     ],
+     "why": "Se Claude Code scrive per te integrazioni API, aggiorna la skill per partire dai modelli e dagli esempi più recenti.",
+     "badge": "ufficiale",
+     "badge_note": "Commit nel repository ufficiale anthropics/skills.",
+     "importance": 1,
+     "primary_url": "https://github.com/anthropics/skills/commit/719bc4d770751e89b8937629f83a2f87bcdef070",
+     "sources": [
+      {
+       "name": "anthropics/skills",
+       "title": "Update claude-api skill: Claude Opus 5.6, Claude Sonnet 5.6, async to…",
+       "url": "https://github.com/anthropics/skills/commit/719bc4d770751e89b8937629f83a2f87bcdef070",
+       "official": true,
+       "kind": "commit",
+       "item_id": "e57a80b55914",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-23-07",
+     "subsection": "code",
+     "subsection_label": "Claude Code",
+     "title": "Un utente: Claude non completa un audit XSS senza «Defense Access»",
+     "summary": "Un utente racconta che Claude non ha voluto finire un controllo di vulnerabilità XSS sul suo stesso sito senza il «Defense Access». È una segnalazione singola, molto discussa su Hacker News, e non una comunicazione di Anthropic.",
+     "key_points": [
+      "Il post ha raccolto 1.699 punti su Hacker News.",
+      "La fonte non spiega cosa sia o come si ottenga il «Defense Access»."
+     ],
+     "why": "Se offrirai controlli di sicurezza sui siti dei clienti, verifica prima cosa Claude accetta di fare.",
+     "badge": "da_verificare",
+     "badge_note": "Testimonianza di un solo utente su comentr.com, senza conferma ufficiale.",
+     "importance": 2,
+     "primary_url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+     "sources": [
+      {
+       "name": "Hacker News",
+       "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+       "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+       "official": false,
+       "kind": "article",
+       "item_id": "af7638f9f352",
+       "meta": {
+        "points": 1699,
+        "comments": "https://news.ycombinator.com/item?id=51002442"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-23-14",
+     "subsection": "code",
+     "subsection_label": "Claude Code",
+     "title": "Claude Code: versioni 2.1.355, 2.1.356 e 2.1.357",
+     "summary": "Tre aggiornamenti tra il 22 e il 23 dicembre con sole correzioni di bug e miglioramenti di affidabilità.",
+     "key_points": [],
+     "why": "Aggiorna Claude Code se hai riscontrato problemi di stabilità.",
+     "badge": "ufficiale",
+     "badge_note": "Note di rilascio ufficiali di Anthropic.",
+     "importance": 3,
+     "primary_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
+     "sources": [
+      {
+       "name": "Claude Code (release)",
+       "title": "v2.1.357",
+       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
+       "official": true,
+       "kind": "release",
+       "item_id": "df95b5c1c1ae",
+       "meta": {},
+       "link": "ok"
+      },
+      {
+       "name": "Claude Code (release)",
+       "title": "v2.1.356",
+       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
+       "official": true,
+       "kind": "release",
+       "item_id": "47d03a74cfb4",
+       "meta": {},
+       "link": "ok"
+      },
+      {
+       "name": "Claude Code (release)",
+       "title": "v2.1.355",
+       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355",
+       "official": true,
+       "kind": "release",
+       "item_id": "a9331a9c2212",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "higgsfield",
+   "title": "Higgsfield",
+   "items": [
+    {
+     "id": "2026-12-23-03",
+     "subsection": "",
+     "subsection_label": "",
+     "title": "Higgsfield: guida ai video con audio usando Muse Video 2 di Meta",
+     "summary": "Higgsfield ha pubblicato una guida passo passo per Muse Video 2: carichi un'immagine di riferimento, descrivi azione, dialoghi e suoni, scegli durata e formato e generi. L'esempio è una recensione verticale di 15 secondi per una pasticceria inventata.",
+     "key_points": [
+      "Video da 4 a 30 secondi in 720p, con audio.",
+      "Edit video modifica una scena; Extend video crea una clip separata di seguito.",
+      "Immagine di partenza con Muse Image 2: 9:16, risoluzione 2K.",
+      "Serve il consenso di chi è riconoscibile nella foto."
+     ],
+     "why": "Puoi provare il formato recensione UGC per un cliente food o retail, partendo da una sola immagine.",
+     "badge": "ufficiale",
+     "badge_note": "Guida sul blog ufficiale di Higgsfield.",
+     "importance": 2,
+     "primary_url": "https://higgsfield.ai/blog/how-to-generate-videos-meta-muse",
+     "sources": [
+      {
+       "name": "Blog Higgsfield",
+       "title": "How to Generate Videos with Meta Muse: A Step-by-Step Guide",
+       "url": "https://higgsfield.ai/blog/how-to-generate-videos-meta-muse",
+       "official": true,
+       "kind": "article",
+       "item_id": "552e65aa7149",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "elevenlabs",
+   "title": "ElevenLabs",
+   "items": []
+  },
+  {
+   "id": "creators",
+   "title": "Dai creator che seguo",
+   "items": [
+    {
+     "id": "2026-12-23-08",
+     "subsection": "Nick Saraev",
+     "subsection_label": "Nick Saraev",
+     "title": "Nick Saraev: nel cold email conta misurare i numeri, non la «costanza»",
+     "summary": "Nick Saraev cita un diciottenne senza clienti dopo un anno di cold email. Secondo lui «costanza» è troppo vaga: bisogna contare email inviate, risposte, risposte positive e chiamate prenotate per trovare il collo di bottiglia.",
+     "key_points": [
+      "Il suo carosello indica gli intervalli attesi per ogni passaggio.",
+      "Il post promuove il suo corso Maker School, con garanzia di rimborso."
+     ],
+     "why": "Quando cercherai i primi clienti dell'agenzia, traccia questi quattro numeri fin dalla prima email.",
+     "badge": "da_verificare",
+     "badge_note": "Opinione di un solo creator, in un post che promuove anche il suo corso.",
+     "importance": 2,
+     "primary_url": "https://www.linkedin.com/posts/nick-saraev_a-year-of-cold-email-and-no-client-activity-7541148133200760832-ck_3",
+     "sources": [
+      {
+       "name": "LinkedIn · Nick Saraev",
+       "title": "Nick Saraev: An 18-year-old told me he’s been doing cold email for a full year and still hasn…",
+       "url": "https://www.linkedin.com/posts/nick-saraev_a-year-of-cold-email-and-no-client-activity-7541148133200760832-ck_3",
+       "official": false,
+       "kind": "post",
+       "item_id": "84a8ec10eaa8",
+       "meta": {
+        "creator": "Nick Saraev"
+       },
+       "link": "non_verificabile"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github",
+   "title": "GitHub: repo e skill per la mia agenzia",
+   "items": [
+    {
+     "id": "2026-12-23-04",
+     "subsection": "design_web",
+     "subsection_label": "Design per siti e social",
+     "title": "UI UX Pro Max: skill per dare un design professionale alle interfacce",
+     "summary": "Questa skill open source fornisce all'AI conoscenze di design per costruire interfacce su diverse piattaforme e framework. È tra i repository in tendenza su GitHub; le capacità sono quelle dichiarate dall'autore.",
+     "key_points": [
+      "167.589 stelle, licenza MIT, creata il 30 novembre 2025.",
+      "Dichiara 194 regole di ragionamento e 80 stili UI ricercabili.",
+      "Disponibile anche una CLI su npm: ui-ux-pro-max-cli."
+     ],
+     "why": "Puoi testarla in Claude Code per migliorare la grafica dei siti che proporrai ai clienti.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle, date e licenza verificate su GitHub; le funzioni sono dichiarate dall'autore, non provate.",
+     "importance": 2,
+     "primary_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+     "sources": [
+      {
+       "name": "GitHub Trending",
+       "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+       "official": false,
+       "kind": "repo",
+       "item_id": "c6cf066bb876",
+       "meta": {
+        "stars": 167589,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-23-09",
+     "subsection": "claude",
+     "subsection_label": "Skill e tool per Claude",
+     "title": "google/skills: le skill ufficiali di Google per gli agenti AI",
+     "summary": "Google mantiene un repository di Agent Skills per i suoi prodotti e tecnologie, Google Cloud compreso. Si installano con un comando, scegliendo quali skill, per quali agenti e se a livello di progetto o globale.",
+     "key_points": [
+      "Installazione: npx skills add google/skills (serve Node.js).",
+      "Aggiornamento: npx skills update, con opzione per rimuovere le skill obsolete.",
+      "26.813 stelle, licenza Apache-2.0.",
+      "Include skill per autenticazione, RAG, costruzione e deploy di agenti."
+     ],
+     "why": "Se un cliente usa Google Cloud, hai procedure pronte da dare a Claude Code.",
+     "badge": "ufficiale",
+     "badge_note": "Repository nell'account ufficiale Google; stelle e licenza verificate su GitHub.",
+     "importance": 2,
+     "primary_url": "https://github.com/google/skills",
+     "sources": [
+      {
+       "name": "github.com (via GitHub Trending)",
+       "title": "google/skills",
+       "url": "https://github.com/google/skills",
+       "official": true,
+       "kind": "repo",
+       "item_id": "268b574ced14",
+       "meta": {
+        "stars": 26813,
+        "stars_verified": true,
+        "license": "Apache-2.0"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-23-10",
+     "subsection": "agenti",
+     "subsection_label": "Agenti AI e agenti vocali",
+     "title": "NVIDIA NOCA: agente che usa desktop, browser e terminale in ambienti isolati",
+     "summary": "NVIDIA ha su GitHub NOCA, un toolkit sperimentale per studiare l'uso sicuro del computer da parte degli agenti. Esegue compiti su macchine isolate e permette di controllare approvazioni, azioni registrate e risultati. È pensato per ricercatori.",
+     "key_points": [
+      "9.352 stelle, licenza Apache-2.0, repository creato il 21 luglio 2026.",
+      "La sandbox è fornita da NVIDIA OpenShell, con controlli su file e rete.",
+      "Si possono cambiare i modelli usati per pianificare ed eseguire."
+     ],
+     "why": "È un riferimento per imparare come limitare un agente che controlla il computer, prima di proporlo a un cliente.",
+     "badge": "ufficiale",
+     "badge_note": "Repository nell'account ufficiale NVIDIA; è dichiarato sperimentale.",
+     "importance": 2,
+     "primary_url": "https://github.com/NVIDIA/NOCA",
+     "sources": [
+      {
+       "name": "github.com (via GitHub Trending)",
+       "title": "NVIDIA/NOCA",
+       "url": "https://github.com/NVIDIA/NOCA",
+       "official": true,
+       "kind": "repo",
+       "item_id": "5ae9756c7a5a",
+       "meta": {
+        "stars": 9352,
+        "stars_verified": true,
+        "license": "Apache-2.0"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-23-11",
+     "subsection": "agenti",
+     "subsection_label": "Agenti AI e agenti vocali",
+     "title": "freefall: agente a voce che legge lo schermo e clicca per te",
+     "summary": "freefall è un progetto Python che ascolta comandi vocali, legge lo schermo e clicca, presentato come alternativa open source a OpenAI Skydive. I risultati e il primato dichiarati vengono solo da test dell'autore.",
+     "key_points": [
+      "296 stelle, creato il 17 dicembre 2026; GitHub non rileva una licenza.",
+      "Il README dichiara MIT, dato non confermato dai dati GitHub.",
+      "Test propri: 96 comandi riconosciuti su 96, su una sola configurazione locale.",
+      "Cautela: progetto nuovissimo, controlla il codice prima di dargli il controllo del PC."
+     ],
+     "why": "Ti mostra la direzione degli agenti vocali sullo schermo, ma non è ancora da usare con clienti.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle e date verificate su GitHub; funzioni e test sono solo dichiarati dall'autore.",
+     "importance": 3,
+     "primary_url": "https://github.com/hawerjamon/freefall",
+     "sources": [
+      {
+       "name": "GitHub",
+       "title": "hawerjamon/freefall",
+       "url": "https://github.com/hawerjamon/freefall",
+       "official": false,
+       "kind": "repo",
+       "item_id": "c67494619b3c",
+       "meta": {
+        "stars": 296,
+        "stars_verified": true,
+        "license": "NOASSERTION"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-23-15",
+     "subsection": "claude",
+     "subsection_label": "Skill e tool per Claude",
+     "title": "t3code: controllare Claude Code e Codex dal telefono",
+     "summary": "t3code promette di gestire dal telefono o da un browser le sessioni di Claude Code e Codex aperte nel tuo terminale, abbinandole con un codice QR. Funzioni e test sono dichiarati solo dall'autore.",
+     "key_points": [
+      "460 stelle, creato il 18 dicembre 2026; GitHub non rileva una licenza.",
+      "Il README dichiara che i dati delle sessioni restano sul tuo computer.",
+      "Stesso canale Telegram di freefall: controlla il codice prima di eseguirlo."
+     ],
+     "why": "L'idea di seguire gli agenti da remoto è utile, ma qui c'è in gioco l'accesso al tuo terminale.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle e date verificate su GitHub; funzioni e sicurezza non verificate.",
+     "importance": 3,
+     "primary_url": "https://github.com/bharinosha/t3code",
+     "sources": [
+      {
+       "name": "GitHub",
+       "title": "bharinosha/t3code",
+       "url": "https://github.com/bharinosha/t3code",
+       "official": false,
+       "kind": "repo",
+       "item_id": "e7e191f69ee6",
+       "meta": {
+        "stars": 460,
+        "stars_verified": true,
+        "license": "NOASSERTION"
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "virali",
+   "title": "Da provare: repo, skill e tool virali (idee per gli Shorts)",
+   "items": [
+    {
+     "id": "2026-12-23-05",
+     "subsection": "app",
+     "subsection_label": "App e tool AI",
+     "title": "Agnes Video Generator: da un'idea a un video con voce e sottotitoli",
+     "summary": "Scrivi un'idea e ottieni un video a più scene con voce narrante e sottotitoli. C'è una versione web senza installazione e la pagina dichiara nessun watermark. Lo segnala una sola ricerca web, quindi va provato.",
+     "key_points": [
+      "Cosa fa: trasforma un testo in video a scene, narrato e sottotitolato.",
+      "Come si prova: video.lichuanyang.top, chiave gratuita da platform.agnes-ai.com, descrivi il video.",
+      "Costo: gratis con chiave API; in alternativa npx free-short-video.",
+      "Limite: coda gratuita condivisa, nelle ore di punta può dare errore."
+     ],
+     "why": "Chi ti segue può creare un video senza montaggio, e tu puoi usarlo per bozze di contenuti social.",
+     "badge": "dal_repo",
+     "badge_note": "1.327 stelle e licenza MIT verificate su GitHub; funzioni e assenza di watermark non provate.",
+     "importance": 2,
+     "short_hook": "Scrivi un'idea e ti esce il video, con voce e sottotitoli.",
+     "primary_url": "https://github.com/lcy362/agnes-video-generator",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "Agnes Video Generator",
+       "url": "https://github.com/lcy362/agnes-video-generator",
+       "official": false,
+       "kind": "repo",
+       "item_id": "b1e8aa86872e",
+       "meta": {
+        "stars": 1327,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-23-06",
+     "subsection": "connettori",
+     "subsection_label": "Connettori e MCP",
+     "title": "AgentWeb: un server MCP che fa agire Claude sui siti web",
+     "summary": "AgentWeb permette a Claude e ad altri agenti di compiere azioni sui siti, anche dove hai fatto l'accesso. L'agente agisce a tuo nome, quindi conviene iniziare da attività poco delicate. La fonte è una sola.",
+     "key_points": [
+      "Cosa fa: collega i tuoi account e l'agente esegue azioni sui siti.",
+      "Come si prova: scrivi «Read https://www.agentweb.us/install.md and set up AgentWeb for me».",
+      "Costo: 1.000 azioni gratis una tantum senza carta, poi 0,10 $ ciascuna.",
+      "Viralità: 105 voti su Product Hunt, secondo la ricerca web."
+     ],
+     "why": "Mostra un agente che fa cose al posto tuo, utile per demo di automazione senza costruire integrazioni.",
+     "badge": "da_verificare",
+     "badge_note": "Una sola fonte, trovata con ricerca web; funzioni e prezzi non provati.",
+     "importance": 2,
+     "short_hook": "Ora Claude può cliccare sui siti al posto tuo.",
+     "primary_url": "https://www.agentweb.us/",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "AgentWeb",
+       "url": "https://www.agentweb.us/",
+       "official": false,
+       "kind": "tool",
+       "item_id": "f287e0dde47e",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-23-12",
+     "subsection": "skill",
+     "subsection_label": "Skill e plugin per Claude",
+     "title": "transitions.dev: skill per dare animazioni fluide a siti e app",
+     "summary": "È una raccolta di transizioni CSS pronte, con una skill che permette a Claude Code, Cursor o Codex di applicarle al tuo progetto. Chiedi la transizione all'agente e la inserisce nell'interfaccia.",
+     "key_points": [
+      "Cosa fa: aggiunge animazioni a menu, finestre, notifiche, errori e altro.",
+      "Come si prova: npx skills add Jakubantalik/transitions.dev, poi chiedi una transizione.",
+      "Costo: freemium; npx transitions-dev add --free scarica quelle gratuite.",
+      "Limite: le transizioni Pro richiedono l'accesso; 43+ transizioni dichiarate, 7.582 stelle."
+     ],
+     "why": "Rende più curati i siti creati con l'AI e il prima/dopo si presta a uno Short molto visivo.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle e date verificate su GitHub; le due fonti riportano materiale dello stesso autore.",
+     "importance": 2,
+     "short_hook": "Il tuo sito fatto con l'AI può muoversi molto meglio.",
+     "primary_url": "https://github.com/Jakubantalik/transitions.dev",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "transitions.dev: skill per animazioni di interfaccia",
+       "url": "https://github.com/Jakubantalik/transitions.dev",
+       "official": false,
+       "kind": "repo",
+       "item_id": "5a87a27959a5",
+       "meta": {
+        "stars": 7582,
+        "stars_verified": true,
+        "license": "NOASSERTION"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-23-13",
+     "subsection": "app",
+     "subsection_label": "App e tool AI",
+     "title": "Raycast Agents: Claude Code e Codex in un'unica app per Mac",
+     "summary": "Raycast Agents riunisce Claude Code e Codex in una sola finestra e permette di cambiare modello a metà conversazione. Usa l'abbonamento Claude o ChatGPT che hai già. Annunciata il 17 dicembre, secondo la ricerca web.",
+     "key_points": [
+      "Cosa fa: un'unica finestra per i due agenti, con import dei progetti.",
+      "Come si prova: scarica Raycast Agents, accedi a Raycast e collega l'abbonamento o la chiave API.",
+      "Costo: gratis per uso personale, con abbonamento o chiave API.",
+      "Limite: solo Mac. 196 voti su Product Hunt, secondo la ricerca web."
+     ],
+     "why": "Se chi ti segue usa Mac e più agenti, è un modo semplice per non saltare tra strumenti.",
+     "badge": "da_verificare",
+     "badge_note": "Una sola fonte, raccolta con ricerca web; non provata.",
+     "importance": 2,
+     "short_hook": "Claude e Codex nella stessa finestra, con l'abbonamento che hai.",
+     "primary_url": "https://www.raycast.com/agents",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "Raycast Agents",
+       "url": "https://www.raycast.com/agents",
+       "official": false,
+       "kind": "tool",
+       "item_id": "5ba6f21ceca6",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "collected": 47,
+  "stories": 15,
+  "discarded": 29,
+  "dropped_broken_links": [],
+  "source_errors": [
+   {
+    "source": "yt-coco-satoru",
+    "section": "creators",
+    "new": 0,
+    "baseline": false,
+    "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/videos.xml?channel_id=UCcT3YpOH8BaU_LaFbmipGWg'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+    "secs": 0.2
+   },
+   {
+    "source": "yt-riccardobellicontarini",
+    "section": "creators",
+    "new": 0,
+    "baseline": false,
+    "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/videos.xml?channel_id=UC1e1Xt2nsUy9lqP_R7ES5yA'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+    "secs": 0.7
+   }
+  ],
+  "window_hours": 28,
+  "model": "sonnet",
+  "checks": {
+   "links_tested": 17,
+   "links_ok": 16,
+   "links_unverifiable": 1,
+   "repos_verified": 7,
+   "badges": {
+    "ufficiale": 6,
+    "da_verificare": 4,
+    "dal_repo": 5
+   },
+   "write_attempts": 1
+  },
+  "claude": {
+   "selezione": {
+    "secs": 12.2,
+    "turns": 2,
+    "input_tokens": 17106,
+    "cache_read_tokens": 0,
+    "output_tokens": 1920,
+    "equivalent_api_usd": 0.08762
+   },
+   "scrittura": {
+    "secs": 38.5,
+    "turns": 2,
+    "input_tokens": 22959,
+    "cache_read_tokens": 0,
+    "output_tokens": 6819,
+    "equivalent_api_usd": 0.160022,
+    "attempts": 1
+   },
+   "scelte": {
+    "secs": 10.8,
+    "turns": 2,
+    "input_tokens": 16752,
+    "cache_read_tokens": 0,
+    "output_tokens": 1517,
+    "equivalent_api_usd": 0.082174
+   }
+  }
+ }
+}
