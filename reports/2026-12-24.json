@@ -1,0 +1,561 @@
+{
+ "title": "Report automatico notizie e aggiornamenti AI",
+ "date": "2026-12-24",
+ "generated_at": "2026-12-24T05:34:51.923900+00:00",
+ "reading_minutes": 6,
+ "in_breve": [
+  "Secondo Notebookcheck, con Claude 5.6 il JSON conforme allo schema non è più garantito e le risposte fallite si pagano: da verificare.",
+  "Boris Cherny, del team di Claude Code, afferma che oggi quasi il 100% del codice unito in Anthropic è scritto da Claude.",
+  "blender-anything, skill gratuita per Claude Code, ricostruisce in 3D in Blender un luogo filmato con il telefono."
+ ],
+ "picks": {
+  "linkedin": {
+   "item_id": "2026-12-24-03",
+   "score": 6,
+   "target": "titolari di e-commerce, negozi e artigiani che vendono prodotti online",
+   "pain": "Servono immagini curate per sito, annunci e marketplace, e prepararle prodotto per prodotto porta via tempo e soldi.",
+   "angle": "Le foto prodotto che mancano rallentano chi vende online. Da uno scatto ben illuminato si possono creare varianti per negozio e annunci. Un sistema su misura aggiunge il passaggio decisivo: controllare ogni etichetta sul prodotto vero.",
+   "hook": "Higgsfield spiega come fare foto prodotto AI da uno scatto col telefono.\nHai articoli pronti, ma le foto per venderli ancora no?",
+   "why": "Fonte ufficiale, problema concreto per chi vende prodotti e servizio proponibile subito. Voto contenuto: mancano numeri, casi reali e una prova tua.",
+   "caveat": "",
+   "alternatives": [
+    {
+     "item_id": "2026-12-24-04",
+     "reason": "Avatar o volto vero: buono per prendere posizione, ma è un'opinione altrui.",
+     "title": "Nick Saraev: niente avatar AI, l'autenticità è l'unico vantaggio rimasto"
+    },
+    {
+     "item_id": "2026-12-24-11",
+     "reason": "Trascrivere riunioni fa risparmiare lavoro, ma la notizia è molto tecnica.",
+     "title": "ElevenLabs: come trascrivere file audio e video lunghi via API"
+    }
+   ],
+   "title": "Higgsfield: guida alle foto prodotto con l'AI da uno scatto col telefono",
+   "badge": "ufficiale",
+   "section": "higgsfield"
+  },
+  "short": {
+   "item_id": "2026-12-24-06",
+   "score": 7,
+   "hook": "Incolli il link del tuo sito ed esce il video di lancio.",
+   "why": "Risultato visivo immediato con la grafica del proprio sito. Codice MIT, ma serve un agente; video senza audio e con lampeggi iniziali.",
+   "title": "viral-hook-launch: dal link di un sito a un video di lancio di 7 secondi",
+   "badge": "dal_repo",
+   "section": "virali"
+  }
+ },
+ "sections": [
+  {
+   "id": "claude",
+   "title": "Universo Claude",
+   "items": [
+    {
+     "id": "2026-12-24-01",
+     "subsection": "ecosistema",
+     "subsection_label": "Ecosistema a 360° — modelli, API, SDK, azienda",
+     "title": "Claude 5.6: il JSON conforme allo schema non è più garantito",
+     "summary": "Secondo Notebookcheck, sui modelli successivi a Claude 5.5 l'output strutturato può non rispettare lo schema, e le risposte fallite vengono comunque addebitate. L'API diretta le segna come riuscite. La notizia cita la documentazione Anthropic, ma arriva da una sola fonte non ufficiale: da verificare.",
+     "key_points": [
+      "L'errore compare nel flag \"schema_enforcement_failed\" dentro la risposta.",
+      "Gli SDK ufficiali non riprovano né segnalano chiaramente il problema.",
+      "Anthropic suggerirebbe di raddoppiare circa max_tokens.",
+      "Non coinvolti: Claude 5.5, Fable 5.2 e Mythos Preview."
+     ],
+     "why": "Nelle automazioni per clienti, e nel tuo report che usa schemi JSON, valida sempre l'output e prevedi nuovi tentativi.",
+     "badge": "da_verificare",
+     "badge_note": "Una sola fonte (Notebookcheck, via Hacker News) che riporta la documentazione Anthropic; controlla la pagina ufficiale Structured Outputs.",
+     "importance": 1,
+     "primary_url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+     "sources": [
+      {
+       "name": "Hacker News",
+       "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+       "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+       "official": false,
+       "kind": "article",
+       "item_id": "580d9bef5162",
+       "meta": {
+        "points": 573,
+        "comments": "https://news.ycombinator.com/item?id=51022703"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-24-02",
+     "subsection": "code",
+     "subsection_label": "Claude Code",
+     "title": "Boris Cherny: in Anthropic quasi tutto il codice lo scrive Claude",
+     "summary": "Simon Willison riporta le parole di Boris Cherny: al lancio di Claude Code, febbraio 2025, Claude scriveva una piccola percentuale del codice unito in Anthropic, oggi quasi il 100%. Il team ha anche abbandonato le roadmap a lungo termine. È una dichiarazione riportata da una sola fonte.",
+     "key_points": [
+      "Dopo quindici mesi dal lancio era già oltre l'80%.",
+      "Cherny dice di non scrivere codice a mano da oltre un anno.",
+      "Le roadmap di sei mesi sono state sostituite da iterazioni rapide."
+     ],
+     "why": "È uno spunto forte per un post su come cambia il lavoro di chi sviluppa, citando l'autore.",
+     "badge": "da_verificare",
+     "badge_note": "Citazione di Boris Cherny riportata da Simon Willison; percentuali dichiarate dall'interessato, non verificate in modo indipendente.",
+     "importance": 2,
+     "primary_url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+     "sources": [
+      {
+       "name": "Simon Willison",
+       "title": "Quoting Boris Cherny",
+       "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+       "official": false,
+       "kind": "article",
+       "item_id": "1fee6f221105",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-24-10",
+     "subsection": "code",
+     "subsection_label": "Claude Code",
+     "title": "Claude Code v2.1.358: controllo migliore dei comandi rm su Windows",
+     "summary": "In auto mode su Windows, Claude Code ora verifica meglio i comandi rm in Git Bash quando il percorso non è scritto per intero, invece di chiedere conferma o rifiutare.",
+     "key_points": [],
+     "why": "Se usi Claude Code su Windows, aggiorna per avere meno interruzioni nelle sessioni in auto mode.",
+     "badge": "ufficiale",
+     "badge_note": "Note di rilascio ufficiali di Claude Code.",
+     "importance": 3,
+     "primary_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+     "sources": [
+      {
+       "name": "Claude Code (release)",
+       "title": "v2.1.358",
+       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+       "official": true,
+       "kind": "release",
+       "item_id": "102c55218715",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "higgsfield",
+   "title": "Higgsfield",
+   "items": [
+    {
+     "id": "2026-12-24-03",
+     "subsection": "",
+     "subsection_label": "",
+     "title": "Higgsfield: guida alle foto prodotto con l'AI da uno scatto col telefono",
+     "summary": "Higgsfield spiega come usare Marketing Studio per trasformare una foto ben illuminata di un prodotto reale in immagini da negozio, annunci o marketplace. Si sceglie lo stile, si descrivono sfondo e luce, poi si controlla ogni etichetta confrontandola con il prodotto vero.",
+     "key_points": [
+      "Tre stili: Product shot, Ads (Meta e Google) e Marketplace.",
+      "L'uso commerciale richiede un piano a pagamento.",
+      "Amazon vuole sfondo bianco puro per l'immagine principale.",
+      "Non è garantita la conformità alle regole dei singoli marketplace."
+     ],
+     "why": "È un servizio che puoi proporre subito a un cliente con e-commerce, partendo dalle sue foto del telefono.",
+     "badge": "ufficiale",
+     "badge_note": "Guida pubblicata sul blog ufficiale di Higgsfield.",
+     "importance": 2,
+     "primary_url": "https://higgsfield.ai/blog/how-to-make-product-photos-with-ai",
+     "sources": [
+      {
+       "name": "Blog Higgsfield",
+       "title": "How to Make Product Photos With AI",
+       "url": "https://higgsfield.ai/blog/how-to-make-product-photos-with-ai",
+       "official": true,
+       "kind": "article",
+       "item_id": "39a7c5deffc7",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "elevenlabs",
+   "title": "ElevenLabs",
+   "items": [
+    {
+     "id": "2026-12-24-11",
+     "subsection": "",
+     "subsection_label": "",
+     "title": "ElevenLabs: come trascrivere file audio e video lunghi via API",
+     "summary": "ElevenLabs ha pubblicato una guida per trascrivere registrazioni lunghe con Scribe v3 in modo asincrono: invii il file o il suo URL e ricevi il testo su un webhook, evitando connessioni interrotte.",
+     "key_points": [
+      "Nel codice: model_id scribe_v3 e webhook=True.",
+      "Si possono attivare riconoscimento dei parlanti e termini chiave."
+     ],
+     "why": "Utile per automatizzare la trascrizione di riunioni o video di un cliente e ricavarne contenuti.",
+     "badge": "ufficiale",
+     "badge_note": "Guida sul blog ufficiale di ElevenLabs.",
+     "importance": 3,
+     "primary_url": "https://elevenlabs.io/blog/transcribe-long-audio-video-files",
+     "sources": [
+      {
+       "name": "Blog ElevenLabs",
+       "title": "How to transcribe long audio and video files with an API",
+       "url": "https://elevenlabs.io/blog/transcribe-long-audio-video-files",
+       "official": true,
+       "kind": "article",
+       "item_id": "87c7c9e58766",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "creators",
+   "title": "Dai creator che seguo",
+   "items": [
+    {
+     "id": "2026-12-24-04",
+     "subsection": "Nick Saraev",
+     "subsection_label": "Nick Saraev",
+     "title": "Nick Saraev: niente avatar AI, l'autenticità è l'unico vantaggio rimasto",
+     "summary": "Nick Saraev spiega perché non usa un avatar AI di sé stesso: secondo lui chi lo segue vuole la persona vera, e proporre una simulazione sarebbe irrispettoso. È la sua opinione, espressa in un post LinkedIn.",
+     "key_points": [
+      "Dice di non scrivere il copione dei suoi video YouTube.",
+      "Con tanti contenuti AI, prevede che le imitazioni interesseranno poco."
+     ],
+     "why": "Ti dà un angolo per un contenuto e una domanda da porre ai clienti: avatar o volto vero?",
+     "badge": "da_verificare",
+     "badge_note": "Opinione personale da un solo post di Nick Saraev.",
+     "importance": 2,
+     "primary_url": "https://www.linkedin.com/posts/nick-saraev_i-get-questions-like-this-247-why-not-activity-7541510472961896448-2AhR",
+     "sources": [
+      {
+       "name": "LinkedIn · Nick Saraev",
+       "title": "Nick Saraev: I get questions like this 24/7: \"Why not use an AI avatar of yourself? Why are y…",
+       "url": "https://www.linkedin.com/posts/nick-saraev_i-get-questions-like-this-247-why-not-activity-7541510472961896448-2AhR",
+       "official": false,
+       "kind": "post",
+       "item_id": "21725d6aa788",
+       "meta": {
+        "creator": "Nick Saraev"
+       },
+       "link": "non_verificabile"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github",
+   "title": "GitHub: repo e skill per la mia agenzia",
+   "items": [
+    {
+     "id": "2026-12-24-05",
+     "subsection": "claude",
+     "subsection_label": "Skill e tool per Claude",
+     "title": "reverse-api-engineer: da un sito web a un client API tipizzato",
+     "summary": "Il repo cattura il traffico di rete mentre tu, o un agente, navighi un sito, poi un modello AI scrive un client funzionante per gli endpoint usati. Si integra con Claude Code, Codex, Cursor e OpenCode, evitando di copiare a mano le richieste dagli strumenti del browser.",
+     "key_points": [
+      "8.885 stelle su GitHub, licenza MIT.",
+      "Installazione: uv tool install reverse-api-engineer.",
+      "Genera client in Python, TypeScript, Go, PHP e altri linguaggi.",
+      "Non supporta macOS Intel né Windows a 32 bit."
+     ],
+     "why": "Può servirti per automazioni su siti senza API pubblica; prima controlla che i termini del sito lo permettano.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle, date e licenza verificate su GitHub; le funzioni sono dichiarate dall'autore, non provate.",
+     "importance": 2,
+     "primary_url": "https://github.com/kalil0321/reverse-api-engineer",
+     "sources": [
+      {
+       "name": "GitHub Trending",
+       "title": "kalil0321/reverse-api-engineer",
+       "url": "https://github.com/kalil0321/reverse-api-engineer",
+       "official": false,
+       "kind": "repo",
+       "item_id": "9db07d0be7c6",
+       "meta": {
+        "stars": 8885,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "virali",
+   "title": "Da provare: repo, skill e tool virali (idee per gli Shorts)",
+   "items": [
+    {
+     "id": "2026-12-24-06",
+     "subsection": "skill",
+     "subsection_label": "Skill e plugin per Claude",
+     "title": "viral-hook-launch: dal link di un sito a un video di lancio di 7 secondi",
+     "summary": "Dai il link di un sito a un agente e ottieni un video di lancio di 7 secondi: la skill legge logo, colore, font e schermate, poi monta trenta scene con il logo fisso al centro. Il video esce in 1920x1080 a 60 fps.",
+     "key_points": [
+      "Cosa fa: video di lancio con la grafica presa dal tuo sito.",
+      "Come si prova: npx skills add atharvamhaske/viral-hook-launch, poi chiedi il video.",
+      "Costo: codice MIT; Remotion gratis per privati e piccole aziende.",
+      "Limiti: senza audio; lampeggi iniziali rischiosi per persone sensibili."
+     ],
+     "why": "Piacerà a chi ha un'attività o un progetto: un teaser per il proprio sito senza montare a mano.",
+     "badge": "dal_repo",
+     "badge_note": "114 stelle e licenza MIT verificate su GitHub; le funzioni sono dichiarate dall'autore, non ancora provate.",
+     "importance": 2,
+     "short_hook": "Incolli il link del tuo sito, esce un video di lancio.",
+     "primary_url": "https://github.com/atharvamhaske/viral-hook-launch",
+     "sources": [
+      {
+       "name": "GitHub",
+       "title": "atharvamhaske/viral-hook-launch",
+       "url": "https://github.com/atharvamhaske/viral-hook-launch",
+       "official": false,
+       "kind": "repo",
+       "item_id": "1b8c16b80534",
+       "meta": {
+        "stars": 114,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-24-07",
+     "subsection": "skill",
+     "subsection_label": "Skill e plugin per Claude",
+     "title": "blender-anything: filmi un luogo e Claude Code lo ricostruisce in 3D",
+     "summary": "Riprendi un posto con il telefono e Claude Code lo ricostruisce in Blender a grandezza reale, con la stessa luce. Per ogni oggetto indica se la misura è rilevata, stimata o ipotizzata, così sai quanto fidarti del risultato.",
+     "key_points": [
+      "Cosa fa: trasforma un video in una scena 3D in Blender.",
+      "Come si prova: /plugin marketplace add TiElixir/blender-anything, poi installa il plugin.",
+      "Costo: MIT, serve un agente come Claude Code con abbonamento o crediti.",
+      "Requisiti: Blender 5, ffmpeg, Python 3.10+; 2.101 stelle su GitHub."
+     ],
+     "why": "È molto visivo per uno Short e utile da proporre ad arredatori, agenti immobiliari o negozi.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle, date e licenza verificate su GitHub; la qualità della ricostruzione non è stata provata.",
+     "importance": 2,
+     "short_hook": "Filmi la tua stanza e l'AI la ricrea in 3D.",
+     "primary_url": "https://github.com/TiElixir/blender-anything",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "blender-anything",
+       "url": "https://github.com/TiElixir/blender-anything",
+       "official": false,
+       "kind": "repo",
+       "item_id": "d5df28e298e5",
+       "meta": {
+        "stars": 2101,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-24-08",
+     "subsection": "app",
+     "subsection_label": "App e tool AI",
+     "title": "Playyy: grafiche, slide, documenti e siti su un'unica tela AI",
+     "summary": "Chiedi all'AI una grafica, una presentazione, un documento o un sito, poi clicchi su un elemento e descrivi la modifica da fare. Le presentazioni si possono esportare in PowerPoint o PDF. La segnalazione viene da una ricerca web, non ancora verificata.",
+     "key_points": [
+      "Cosa fa: crea e modifica contenuti diversi in un solo spazio.",
+      "Come si prova: playyy.ai, «Get started», accedi e descrivi cosa vuoi.",
+      "Costo: freemium senza carta; piano gratuito solo per uso personale.",
+      "Riportato primo su Product Hunt il 23/12, con classifica non definitiva."
+     ],
+     "why": "Piace a chi prepara presentazioni e post senza grafico; per i clienti verifica prima la licenza commerciale.",
+     "badge": "da_verificare",
+     "badge_note": "Una sola fonte (ricerca web); funzioni, prezzi e classifica non provati.",
+     "importance": 2,
+     "short_hook": "Clicchi su un elemento, dici cosa cambiare, fatto.",
+     "primary_url": "https://playyy.ai/",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "Playyy",
+       "url": "https://playyy.ai/",
+       "official": false,
+       "kind": "tool",
+       "item_id": "021243802523",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-24-09",
+     "subsection": "app",
+     "subsection_label": "App e tool AI",
+     "title": "Solmi: dalla canzone al videoclip con labiale sincronizzato",
+     "summary": "Carichi una canzone, anche creata con Suno, e ottieni un videoclip con testo riconosciuto e labiale sincronizzato, anche in verticale 9:16. Gratis si vede solo un'anteprima breve. La segnalazione viene da una ricerca web.",
+     "key_points": [
+      "Cosa fa: crea un videoclip cantato a partire da un MP3 o WAV.",
+      "Come si prova: registrati su solmi.ai, carica il file e scegli lo stile.",
+      "Costo: anteprima 20 secondi a 480p con watermark; video intero da 35 $/mese.",
+      "Limite: i link di Suno non si importano, scarica il file."
+     ],
+     "why": "Piacerà a chi gioca con la musica AI; per i clienti può diventare un jingle con video verticale.",
+     "badge": "da_verificare",
+     "badge_note": "Una sola fonte (ricerca web); segnale di popolarità modesto e risultato non provato.",
+     "importance": 2,
+     "short_hook": "La tua canzone diventa un videoclip con labiale.",
+     "primary_url": "https://solmi.ai/",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "Solmi",
+       "url": "https://solmi.ai/",
+       "official": false,
+       "kind": "tool",
+       "item_id": "6dc5e5434afb",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-24-12",
+     "subsection": "connettori",
+     "subsection_label": "Connettori e MCP",
+     "title": "Things si collega a Claude con un server MCP in beta",
+     "summary": "L'app di to-do Things ora permette a Claude di leggere e riorganizzare le tue liste parlando in chat. Il server locale su Mac ha accesso completo ai tuoi dati di Things, quindi valuta cosa ci tieni dentro.",
+     "key_points": [
+      "Cosa fa: gestisci le liste di cose da fare chiedendo a Claude.",
+      "Come si prova: Things per Mac 3.26 beta e estensione .mcpb in Claude Desktop.",
+      "Costo: app a pagamento con prova gratuita.",
+      "Alternativa: connettore personalizzato su claude.ai con Things Cloud."
+     ],
+     "why": "È un esempio semplice da mostrare di assistente AI collegato a un'app di tutti i giorni.",
+     "badge": "da_verificare",
+     "badge_note": "Informazione da ricerca web che rimanda a Cultured Code, non marcata come fonte ufficiale; funzione non provata.",
+     "importance": 3,
+     "short_hook": "Dici a Claude di riordinarti la giornata. Lo fa.",
+     "primary_url": "https://culturedcode.com/things/support/articles/8842121/",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "Things + Claude (server MCP ufficiale, beta)",
+       "url": "https://culturedcode.com/things/support/articles/8842121/",
+       "official": false,
+       "kind": "tool",
+       "item_id": "f0a2bae493ae",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-24-13",
+     "subsection": "app",
+     "subsection_label": "App e tool AI",
+     "title": "Speechless: detti al Mac muovendo solo le labbra",
+     "summary": "La webcam del Mac legge il movimento delle labbra e scrive il testo dove hai il cursore, con il microfono spento. Si detta senza emettere suono, ma per ora funziona soltanto in inglese.",
+     "key_points": [
+      "Cosa fa: scrive leggendo le labbra, senza audio.",
+      "Come si prova: scarica l'app, dai i permessi, tieni premuto Option destro.",
+      "Costo: gratis e open source secondo le schede di lancio.",
+      "Requisiti: Mac Apple silicon con macOS 14 o successivo."
+     ],
+     "why": "L'effetto sorpresa lo rende adatto a uno Short per chi lavora in ufficio o in luoghi affollati.",
+     "badge": "da_verificare",
+     "badge_note": "Una sola fonte (ricerca web); precisione, prezzo e licenza non verificati.",
+     "importance": 3,
+     "short_hook": "Scrivi al computer senza dire una parola.",
+     "primary_url": "https://speechless.ajt.dev/",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "Speechless",
+       "url": "https://speechless.ajt.dev/",
+       "official": false,
+       "kind": "tool",
+       "item_id": "d06afc566546",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "collected": 49,
+  "stories": 13,
+  "discarded": 36,
+  "dropped_broken_links": [],
+  "source_errors": [
+   {
+    "source": "yt-giovannibeggiato",
+    "section": "creators",
+    "new": 0,
+    "baseline": false,
+    "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/videos.xml?channel_id=UCQbrJm-05Er6plcuNoVhuOw'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+    "secs": 1.1
+   },
+   {
+    "source": "yt-coco-satoru",
+    "section": "creators",
+    "new": 0,
+    "baseline": false,
+    "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/videos.xml?channel_id=UCcT3YpOH8BaU_LaFbmipGWg'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+    "secs": 1.1
+   },
+   {
+    "source": "yt-riccardobellicontarini",
+    "section": "creators",
+    "new": 0,
+    "baseline": false,
+    "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/videos.xml?channel_id=UC1e1Xt2nsUy9lqP_R7ES5yA'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+    "secs": 1.1
+   }
+  ],
+  "window_hours": 26,
+  "model": "sonnet",
+  "checks": {
+   "links_tested": 13,
+   "links_ok": 12,
+   "links_unverifiable": 1,
+   "repos_verified": 3,
+   "badges": {
+    "da_verificare": 7,
+    "ufficiale": 3,
+    "dal_repo": 3
+   },
+   "write_attempts": 1
+  },
+  "claude": {
+   "selezione": {
+    "secs": 11.2,
+    "turns": 2,
+    "input_tokens": 17459,
+    "cache_read_tokens": 0,
+    "output_tokens": 1782,
+    "equivalent_api_usd": 0.08765200000000001
+   },
+   "scrittura": {
+    "secs": 34.8,
+    "turns": 2,
+    "input_tokens": 18468,
+    "cache_read_tokens": 0,
+    "output_tokens": 5993,
+    "equivalent_api_usd": 0.133798,
+    "attempts": 1
+   },
+   "scelte": {
+    "secs": 11.6,
+    "turns": 2,
+    "input_tokens": 16195,
+    "cache_read_tokens": 0,
+    "output_tokens": 1602,
+    "equivalent_api_usd": 0.08079599999999999
+   }
+  }
+ }
+}
