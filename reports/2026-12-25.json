@@ -1,0 +1,504 @@
+{
+ "title": "Report automatico notizie e aggiornamenti AI",
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T05:34:59.768150+00:00",
+ "reading_minutes": 6,
+ "in_breve": [
+  "Gemini DemoLab, del team Gemini di Google, offre skill gratuite per siti curati e ricerche con fonti, installabili anche in Claude Code.",
+  "Cinetic trasforma l'agente AI in un regista di motion design: descrivi il video di lancio e lui lo scrive, anima e monta.",
+  "Anthropic ha in anteprima uno strumento che limita file e rete accessibili ad agenti e server MCP, utile per lavorare in sicurezza."
+ ],
+ "picks": {
+  "short": {
+   "item_id": "2026-12-25-01",
+   "score": 7,
+   "hook": "Descrivi il video che vuoi e l'AI te lo monta.",
+   "why": "Risultato visivo immediato e link facile da chiedere. Serve Claude Code in abbonamento; provalo prima, le funzioni sono solo dichiarate.",
+   "title": "Cinetic: la skill che crea video di lancio in motion design",
+   "badge": "dal_repo",
+   "section": "virali"
+  }
+ },
+ "sections": [
+  {
+   "id": "claude",
+   "title": "Universo Claude",
+   "items": []
+  },
+  {
+   "id": "higgsfield",
+   "title": "Higgsfield",
+   "items": [
+    {
+     "id": "2026-12-25-10",
+     "subsection": "",
+     "subsection_label": "",
+     "title": "Higgsfield: 50.000 $ per il miglior episodio di Arena Zero",
+     "summary": "Higgsfield ha aperto un concorso per un episodio originale ambientato nel mondo della serie Arena Zero. Il premio in denaro va a un solo vincitore. Si partecipa da soli o in squadre fino a quattro persone, producendo tutto su Higgsfield.",
+     "key_points": [
+      "Scadenza: 6 gennaio 2027, ore 22:00 UTC; episodio di 5–15 minuti.",
+      "Iscrizione gratuita, ma le generazioni consumano crediti Higgsfield.",
+      "Episodio da pubblicare su YouTube e Instagram prima dell'invio.",
+      "Prompt e cronologia delle generazioni diventano pubblici all'invio."
+     ],
+     "why": "È un'occasione per allenarti nel video AI e raccontare il dietro le quinte sui social.",
+     "badge": "ufficiale",
+     "badge_note": "Annuncio sul blog ufficiale di Higgsfield.",
+     "importance": 3,
+     "primary_url": "https://higgsfield.ai/blog/arena-zero-contest-win-for-an-original",
+     "sources": [
+      {
+       "name": "Blog Higgsfield",
+       "title": "Arena Zero Contest: Win $50,000 for an Original Episode",
+       "url": "https://higgsfield.ai/blog/arena-zero-contest-win-for-an-original",
+       "official": true,
+       "kind": "article",
+       "item_id": "f9fa3c4f0434",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "elevenlabs",
+   "title": "ElevenLabs",
+   "items": []
+  },
+  {
+   "id": "creators",
+   "title": "Dai creator che seguo",
+   "items": [
+    {
+     "id": "2026-12-25-11",
+     "subsection": "Nick Saraev",
+     "subsection_label": "Nick Saraev",
+     "title": "Nick Saraev: meglio Claude da 20 $ che il college per molti",
+     "summary": "Secondo Nick Saraev, la grande maggioranza degli studenti starebbe molto meglio con un abbonamento Claude da 20 $ che con una laurea, salvo le professioni che la richiedono per legge. È un'opinione personale, non un dato verificato.",
+     "key_points": [
+      "Eccezione ammessa: medicina, legge e altri lavori che richiedono la laurea.",
+      "Consiglia la skill di Jane Street che fa da tutor socratico.",
+      "Le relazioni, dice, si costruiscono anche online, per esempio su X."
+     ],
+     "why": "È un tema divisivo da cui ricavare un post con la tua opinione su studio e AI.",
+     "badge": "da_verificare",
+     "badge_note": "Un solo post LinkedIn del creator: è un'opinione.",
+     "importance": 3,
+     "primary_url": "https://www.linkedin.com/posts/nick-saraev_i-think-the-vast-majority-of-students-would-activity-7541872916658003968-rXjx",
+     "sources": [
+      {
+       "name": "LinkedIn · Nick Saraev",
+       "title": "Nick Saraev: I think the vast majority of students would be far better off with a $20 Claude …",
+       "url": "https://www.linkedin.com/posts/nick-saraev_i-think-the-vast-majority-of-students-would-activity-7541872916658003968-rXjx",
+       "official": false,
+       "kind": "post",
+       "item_id": "67a04e6a1c27",
+       "meta": {
+        "creator": "Nick Saraev"
+       },
+       "link": "non_verificabile"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github",
+   "title": "GitHub: repo e skill per la mia agenzia",
+   "items": [
+    {
+     "id": "2026-12-25-05",
+     "subsection": "claude",
+     "subsection_label": "Skill e tool per Claude",
+     "title": "T3 Code: guida Claude Code e Codex anche dal telefono",
+     "summary": "T3 Code è un pannello open source che fa girare gli agenti di programmazione sul tuo computer e li controlla da desktop, web e telefono. Puoi avviare un lavoro alla scrivania e approvare il passo successivo dallo smartphone.",
+     "key_points": [
+      "Usa gli abbonamenti che hai già, senza rivendere token.",
+      "App per iOS e Android; accesso remoto via rete locale o Tailscale.",
+      "Su Windows: winget install T3Tools.T3Code; per provarlo, npx t3@latest.",
+      "Licenza MIT, 111.245 stelle verificate su GitHub."
+     ],
+     "why": "Usi Claude Code ogni giorno: potresti seguire e approvare i lavori per i clienti anche fuori ufficio.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle e licenza verificate su GitHub; le funzioni vengono dal README degli autori, non provate.",
+     "importance": 2,
+     "primary_url": "https://github.com/pingdotgg/t3code",
+     "sources": [
+      {
+       "name": "GitHub Trending",
+       "title": "pingdotgg/t3code",
+       "url": "https://github.com/pingdotgg/t3code",
+       "official": false,
+       "kind": "repo",
+       "item_id": "201061894c1c",
+       "meta": {
+        "stars": 111245,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-25-06",
+     "subsection": "agenti",
+     "subsection_label": "Agenti AI e agenti vocali",
+     "title": "Orca: una squadra di bot che lavora con il tuo abbonamento",
+     "summary": "Orca è uno strumento open source per far lavorare più bot usando Claude Code, Codex, Grok o Agy. Puoi chiedere a un bot da Slack, Linear o GitHub di correggere un bug e ritrovare una pull request testata, da controllare prima.",
+     "key_points": [
+      "Disponibile su macOS, Windows, Linux e telefono, anche con macchine remote.",
+      "Puoi passare da chat a terminale senza perdere il contesto.",
+      "Licenza MIT, 211.523 stelle verificate su GitHub."
+     ],
+     "why": "È un esempio concreto di agenti delegabili da Slack, da studiare per le automazioni della tua agenzia.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle e licenza verificate su GitHub; le funzioni sono dichiarate dagli autori, non provate.",
+     "importance": 2,
+     "primary_url": "https://github.com/stablyai/orca",
+     "sources": [
+      {
+       "name": "GitHub Trending",
+       "title": "stablyai/orca",
+       "url": "https://github.com/stablyai/orca",
+       "official": false,
+       "kind": "repo",
+       "item_id": "03c47eefbe9d",
+       "meta": {
+        "stars": 211523,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-25-07",
+     "subsection": "automazioni",
+     "subsection_label": "Automazioni e routine cloud",
+     "title": "Anthropic Sandbox Runtime: limiti di file e rete per agenti e MCP",
+     "summary": "Il repo di Anthropic, in tendenza su GitHub, offre uno strumento che limita a livello di sistema operativo quali file e siti possono raggiungere agenti, server MCP e comandi, senza usare container. È un'anteprima di ricerca: configurazione e API possono cambiare.",
+     "key_points": [
+      "Si installa con npm install -g @anthropic-ai/sandbox-runtime.",
+      "Esempio: srt può bloccare la lettura delle chiavi SSH.",
+      "Il README descrive il supporto per macOS e Linux.",
+      "Licenza Apache 2.0, 8.464 stelle verificate su GitHub."
+     ],
+     "why": "Ti serve per mettere in sicurezza gli agenti e i server MCP che userai con i dati dei clienti.",
+     "badge": "ufficiale",
+     "badge_note": "Repo ufficiale di Anthropic su GitHub; stelle, date e licenza verificate.",
+     "importance": 2,
+     "primary_url": "https://github.com/anthropics/sandbox-runtime",
+     "sources": [
+      {
+       "name": "github.com (via GitHub Trending)",
+       "title": "anthropics/sandbox-runtime",
+       "url": "https://github.com/anthropics/sandbox-runtime",
+       "official": true,
+       "kind": "repo",
+       "item_id": "bb8334d52a07",
+       "meta": {
+        "stars": 8464,
+        "stars_verified": true,
+        "license": "Apache-2.0"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-25-09",
+     "subsection": "automazioni",
+     "subsection_label": "Automazioni e routine cloud",
+     "title": "Horizon: un radar di notizie AI che genera briefing quotidiani",
+     "summary": "Horizon è un progetto open source in Python che costruisce un tuo radar di notizie con l'AI e genera briefing giornalieri in inglese e cinese. Secondo la fonte le lingue sono queste due: l'italiano non è citato.",
+     "key_points": [
+      "Licenza MIT, 17.183 stelle verificate su GitHub.",
+      "Ultimo aggiornamento il 24 dicembre 2026."
+     ],
+     "why": "Puoi confrontarlo con il tuo report e prendere idee per offrire rassegne automatiche ai clienti.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle e licenza verificate su GitHub; le funzioni sono dichiarate dagli autori, non provate.",
+     "importance": 3,
+     "primary_url": "https://github.com/Thysrael/Horizon",
+     "sources": [
+      {
+       "name": "GitHub Trending",
+       "title": "Thysrael/Horizon",
+       "url": "https://github.com/Thysrael/Horizon",
+       "official": false,
+       "kind": "repo",
+       "item_id": "0c9630cdf81e",
+       "meta": {
+        "stars": 17183,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "virali",
+   "title": "Da provare: repo, skill e tool virali (idee per gli Shorts)",
+   "items": [
+    {
+     "id": "2026-12-25-01",
+     "subsection": "skill",
+     "subsection_label": "Skill e plugin per Claude",
+     "title": "Cinetic: la skill che crea video di lancio in motion design",
+     "summary": "Una skill che trasforma il tuo agente AI in un regista di motion design. Descrivi il video che vuoi: scrive il copione, anima la grafica, monta a tempo di musica e produce un video di lancio cinematografico partendo dal codice. Le funzioni sono dichiarate dalla fonte.",
+     "key_points": [
+      "Cosa fa: copione, animazioni e montaggio musicale partendo dal codice.",
+      "Come si prova: /plugin marketplace add Leonxlnx/cinetic, poi /plugin install cinetic@cinetic.",
+      "Costo: gratis (MIT), ma serve un agente come Claude Code in abbonamento.",
+      "Limite: il rendering in locale richiede Python 3.10+ e FFmpeg."
+     ],
+     "why": "Puoi creare video di lancio per i clienti dell'agenzia e mostrare il risultato in uno Short.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle (12.459) e licenza MIT verificate su GitHub; funzioni dichiarate dalla fonte, non provate.",
+     "importance": 1,
+     "short_hook": "Scrivi un'idea e l'AI ti monta il video di lancio.",
+     "primary_url": "https://github.com/Leonxlnx/cinetic",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "Cinetic",
+       "url": "https://github.com/Leonxlnx/cinetic",
+       "official": false,
+       "kind": "repo",
+       "item_id": "ac4f503169e5",
+       "meta": {
+        "stars": 12459,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-25-02",
+     "subsection": "skill",
+     "subsection_label": "Skill e plugin per Claude",
+     "title": "Gemini DemoLab: le skill del team Gemini per siti e ricerche",
+     "summary": "Il team Gemini di Google ha pubblicato skill per creare siti curati, ricerche con fonti citate, grafici e siti con effetto profondità che si muove scorrendo la pagina. Funzionano anche con Claude Code. Attenzione: non è un prodotto ufficialmente supportato da Google.",
+     "key_points": [
+      "Cosa fa: skill per design web, ricerca approfondita, grafici e parallasse 2.5D.",
+      "Come si prova: /plugin marketplace add google-gemini/demolab, poi /plugin install demolab@demolab.",
+      "Costo: gratis (Apache 2.0); eventuali costi dei modelli Gemini non indicati.",
+      "Limite: i test di qualità dichiarati usano modelli Gemini 4, non Claude."
+     ],
+     "why": "Puoi provare la skill di design sul sito di un cliente e confrontare il prima e dopo in un contenuto.",
+     "badge": "ufficiale",
+     "badge_note": "Repo di google-gemini su GitHub; stelle (9.569) e licenza verificate. Le prestazioni sono valutazioni degli autori.",
+     "importance": 1,
+     "short_hook": "Il team di Google regala le sue skill per fare siti.",
+     "primary_url": "https://github.com/google-gemini/demolab",
+     "sources": [
+      {
+       "name": "github.com (via Ricerca web)",
+       "title": "Gemini DemoLab",
+       "url": "https://github.com/google-gemini/demolab",
+       "official": true,
+       "kind": "repo",
+       "item_id": "5f1d7f42b974",
+       "meta": {
+        "stars": 9569,
+        "stars_verified": true,
+        "license": "Apache-2.0"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-25-03",
+     "subsection": "app",
+     "subsection_label": "App e tool AI",
+     "title": "21st: insegna i tuoi gusti di design a Claude Code, Codex e Cursor",
+     "summary": "Salvi i design che ti piacciono spiegando perché, e l'agente li legge prima di disegnare. Puoi anche confrontare le varianti e commentare i singoli punti. Le informazioni arrivano da una sola ricerca web, quindi restano da verificare.",
+     "key_points": [
+      "Cosa fa: memorizza i tuoi gusti e li applica alle nuove interfacce.",
+      "Come si prova: npx -y @21st-dev/cli@latest setup nel progetto, poi riavvia l'agente.",
+      "Costo: gratis con 2 progetti e 2 sblocchi al giorno; Pro da 10 $/mese annuale.",
+      "Limite: per usare la funzione Taste serve un account."
+     ],
+     "why": "Ti aiuta a mantenere lo stile di ogni cliente quando fai disegnare pagine all'AI.",
+     "badge": "da_verificare",
+     "badge_note": "Una sola fonte non ufficiale (ricerca web); prezzi e posizione su Product Hunt non confermati.",
+     "importance": 2,
+     "short_hook": "Stanco dei siti AI tutti uguali? Insegnagli i tuoi gusti.",
+     "primary_url": "https://21st.dev/",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "21st",
+       "url": "https://21st.dev/",
+       "official": false,
+       "kind": "tool",
+       "item_id": "7c2013a0a38b",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-25-04",
+     "subsection": "app",
+     "subsection_label": "App e tool AI",
+     "title": "Fastdive: l'assistente vocale per Mac che vede lo schermo e clicca",
+     "summary": "Parli al Mac e l'assistente guarda lo schermo, clicca, scrive nelle tue app e disegna sopra ciò che spiega. Chiede conferma prima di inviare, pagare o cancellare. È un progetto appena nato, con funzioni non ancora provate.",
+     "key_points": [
+      "Cosa fa: agisce a voce sulle tue app e illustra sullo schermo.",
+      "Come si prova: brew install --cask velofy/tap/fastdive, poi concedi i permessi.",
+      "Costo: gratis, con il tuo abbonamento Claude o la tua chiave API.",
+      "Limite: solo Mac Apple Silicon con macOS 26; app non certificata Apple."
+     ],
+     "why": "È una demo immediata di agente vocale, utile da studiare per i servizi che vorrai vendere.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle (11) e licenza Apache 2.0 verificate su GitHub; funzioni dichiarate, non provate.",
+     "importance": 2,
+     "short_hook": "Parli al tuo Mac e lui clicca al posto tuo.",
+     "primary_url": "https://github.com/velofy/fastdive",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "Fastdive",
+       "url": "https://github.com/velofy/fastdive",
+       "official": false,
+       "kind": "repo",
+       "item_id": "bc24ce538b9f",
+       "meta": {
+        "stars": 11,
+        "stars_verified": true,
+        "license": "Apache-2.0"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-25-08",
+     "subsection": "app",
+     "subsection_label": "App e tool AI",
+     "title": "Skylight: la Dynamic Island su PC con i limiti di Claude Code",
+     "summary": "Aggiunge in cima allo schermo di Windows, Mac e Linux una barra in stile iPhone con musica e testi, limiti di utilizzo di Claude Code e Codex, domande dell'AI a cui rispondere al volo e timer di concentrazione. Progetto ancora piccolo.",
+     "key_points": [
+      "Cosa fa: mostra limiti, domande dell'AI, musica e timer.",
+      "Come si prova: scarica l'ultima release (su Windows 11, SkylightSetup.exe).",
+      "Costo: gratis e open source (MIT).",
+      "Limite: programmi non firmati, il sistema mostra un avviso al primo avvio."
+     ],
+     "why": "Tieni d'occhio i limiti di Claude Code mentre lavori, ed è un oggetto visivo adatto a uno Short.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle (32) e licenza MIT verificate su GitHub; funzioni dichiarate, non provate.",
+     "importance": 3,
+     "short_hook": "La Dynamic Island dell'iPhone, adesso sul tuo PC.",
+     "primary_url": "https://github.com/COPPSARY/skylight",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "Skylight",
+       "url": "https://github.com/COPPSARY/skylight",
+       "official": false,
+       "kind": "repo",
+       "item_id": "94a645a05f25",
+       "meta": {
+        "stars": 32,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "collected": 29,
+  "stories": 11,
+  "discarded": 17,
+  "dropped_broken_links": [],
+  "source_errors": [
+   {
+    "source": "yt-giovannibeggiato",
+    "section": "creators",
+    "new": 0,
+    "baseline": false,
+    "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/videos.xml?channel_id=UCQbrJm-05Er6plcuNoVhuOw'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+    "secs": 0.3
+   },
+   {
+    "source": "yt-coco-satoru",
+    "section": "creators",
+    "new": 0,
+    "baseline": false,
+    "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/videos.xml?channel_id=UCcT3YpOH8BaU_LaFbmipGWg'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+    "secs": 0.3
+   },
+   {
+    "source": "yt-riccardobellicontarini",
+    "section": "creators",
+    "new": 0,
+    "baseline": false,
+    "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/videos.xml?channel_id=UC1e1Xt2nsUy9lqP_R7ES5yA'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+    "secs": 0.4
+   },
+   {
+    "source": "yt-nicksaraev",
+    "section": "creators",
+    "new": 0,
+    "baseline": false,
+    "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/videos.xml?channel_id=UCbo-KbSjJDG6JWQ_MTZ_rNA'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+    "secs": 0.5
+   }
+  ],
+  "window_hours": 26,
+  "model": "sonnet",
+  "checks": {
+   "links_tested": 11,
+   "links_ok": 10,
+   "links_unverifiable": 1,
+   "repos_verified": 8,
+   "badges": {
+    "ufficiale": 3,
+    "da_verificare": 2,
+    "dal_repo": 6
+   },
+   "write_attempts": 1
+  },
+  "claude": {
+   "selezione": {
+    "secs": 11.1,
+    "turns": 2,
+    "input_tokens": 15702,
+    "cache_read_tokens": 0,
+    "output_tokens": 1614,
+    "equivalent_api_usd": 0.078944
+   },
+   "scrittura": {
+    "secs": 29.9,
+    "turns": 2,
+    "input_tokens": 21423,
+    "cache_read_tokens": 0,
+    "output_tokens": 5127,
+    "equivalent_api_usd": 0.136958,
+    "attempts": 1
+   },
+   "scelte": {
+    "secs": 12.1,
+    "turns": 2,
+    "input_tokens": 15719,
+    "cache_read_tokens": 0,
+    "output_tokens": 1571,
+    "equivalent_api_usd": 0.07858199999999999
+   }
+  }
+ }
+}
