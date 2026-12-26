@@ -1,0 +1,388 @@
+{
+ "title": "Report automatico notizie e aggiornamenti AI",
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26T05:34:43.193376+00:00",
+ "reading_minutes": 4,
+ "in_breve": [
+  "ElevenLabs offre in ElevenCreative le App: mini-strumenti pronti per compiti creativi ripetitivi, come doppiare video con labiale sincronizzato.",
+  "Un progetto open source trasforma vecchi Amazon Echo in assistenti vocali locali per Home Assistant, con rischio di bloccare il dispositivo.",
+  "Kalino è un nuovo agente vocale open source che controlla il computer: gli autori dichiarano risposte in 1,5 secondi."
+ ],
+ "picks": {
+  "linkedin": {
+   "item_id": "2026-12-26-03",
+   "score": 6,
+   "target": "Titolari di piccole aziende e professionisti che pagano molti abbonamenti software",
+   "pain": "Gli abbonamenti software si accumulano mese dopo mese e spesso nessuno controlla quali servono davvero o si possono sostituire.",
+   "angle": "Gli abbonamenti si sommano e nessuno li ricontrolla. Parti dall'elenco di Belli Contarini: domani segna costo e uso di ogni strumento, poi prova un'alternativa. Un sistema su misura si valuta dopo.",
+   "hook": "8 app a pagamento, 8 alternative open source: l'elenco di Belli Contarini.\nIntanto tu rinnovi abbonamenti che nessuno ricontrolla.",
+   "why": "Tocca un costo concreto e si inoltra facilmente al socio. Si aggancia al pilastro «AI nelle PMI: casi e conti», anche senza risparmi misurati.",
+   "caveat": "Fonte unica e corrispondenza delle funzioni non verificata: prova le alternative che citi e controlla licenze, limiti, costi di hosting e manutenzione. Gratis il codice non significa costo zero. Non promettere risparmi. Hook in variante A (notizia) dell'esperimento.",
+   "alternatives": [
+    {
+     "item_id": "2026-12-26-01",
+     "reason": "Fonte ufficiale, ma utile soprattutto a chi produce video o contenuti multilingue.",
+     "title": "ElevenCreative: le App fanno i lavori creativi ripetitivi in un clic"
+    },
+    {
+     "item_id": "2026-12-26-08",
+     "reason": "Agente vocale concreto, ma progetto giovane, non provato e più tecnico.",
+     "title": "Kalino: agente vocale open source che usa il computer al posto tuo"
+    }
+   ],
+   "title": "8 app a pagamento e le alternative open source indicate da Belli Contarini",
+   "badge": "da_verificare",
+   "section": "creators"
+  },
+  "short": {
+   "item_id": "2026-12-26-01",
+   "score": 7,
+   "hook": "Cambia il protagonista di un video con un clic.",
+   "why": "Prima e dopo si capisce subito, alcune App si provano senza account. Controlla prima che questa funzione sia accessibile gratis.",
+   "title": "ElevenCreative: le App fanno i lavori creativi ripetitivi in un clic",
+   "badge": "ufficiale",
+   "section": "elevenlabs"
+  }
+ },
+ "sections": [
+  {
+   "id": "claude",
+   "title": "Universo Claude",
+   "items": []
+  },
+  {
+   "id": "higgsfield",
+   "title": "Higgsfield",
+   "items": []
+  },
+  {
+   "id": "elevenlabs",
+   "title": "ElevenLabs",
+   "items": [
+    {
+     "id": "2026-12-26-01",
+     "subsection": "",
+     "subsection_label": "",
+     "title": "ElevenCreative: le App fanno i lavori creativi ripetitivi in un clic",
+     "summary": "ElevenLabs propone le App, mini-strumenti pronti per sostituire il protagonista di un video o doppiarlo con labiale sincronizzato. Puoi anche descrivere lo strumento che ti serve e un agente lo costruisce.",
+     "key_points": [
+      "Alcune App si provano senza account; le altre richiedono la registrazione",
+      "Piano gratuito: 10.000 crediti al mese, ogni avvio ne consuma",
+      "Non è specificato quali App siano incluse nel piano gratuito"
+     ],
+     "why": "Puoi provare il doppiaggio con labiale sui tuoi video e proporlo ai clienti che vogliono contenuti in altre lingue.",
+     "badge": "ufficiale",
+     "badge_note": "La funzione è descritta sul sito di ElevenLabs; la data del lancio (17/12) arriva dalla ricerca web.",
+     "importance": 1,
+     "primary_url": "https://elevenlabs.io/creative/apps",
+     "sources": [
+      {
+       "name": "elevenlabs.io (via Ricerca web)",
+       "title": "Apps in ElevenCreative (ElevenLabs)",
+       "url": "https://elevenlabs.io/creative/apps",
+       "official": true,
+       "kind": "tool",
+       "item_id": "7e0ec6371ee7",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "creators",
+   "title": "Dai creator che seguo",
+   "items": [
+    {
+     "id": "2026-12-26-02",
+     "subsection": "Coco",
+     "subsection_label": "Coco",
+     "title": "Coco: 5 siti di design per far creare pagine più belle a Claude Code",
+     "summary": "Coco segnala cinque risorse da usare come riferimento per l'AI quando crea pagine web, tra prompt, esempi di componenti, font e microinterazioni.",
+     "key_points": [
+      "MotionSites: oltre 1.000 prompt per siti 3D; Studio personalizza col tuo brand",
+      "CTA Gallery: esempi di bottoni, form e sezioni prezzi",
+      "Fontshare: font professionali gratis, anche per uso commerciale",
+      "60fps: raccolta di microinterazioni delle app più famose"
+     ],
+     "why": "Sono riferimenti pronti per alzare la qualità grafica dei siti che farai per i clienti con Claude Code.",
+     "badge": "da_verificare",
+     "badge_note": "Unica fonte: un video del creator Coco; numeri e condizioni d'uso non sono verificati.",
+     "importance": 2,
+     "primary_url": "https://www.youtube.com/shorts/tZ0XzZ2Am04",
+     "sources": [
+      {
+       "name": "YouTube · Coco",
+       "title": "5 siti di design da dare in pasto a Claude Code",
+       "url": "https://www.youtube.com/shorts/tZ0XzZ2Am04",
+       "official": false,
+       "kind": "short",
+       "item_id": "b579f4df257d",
+       "meta": {
+        "creator": "Coco",
+        "duration": null
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-26-03",
+     "subsection": "Riccardo Belli Contarini",
+     "subsection_label": "Riccardo Belli Contarini",
+     "title": "8 app a pagamento e le alternative open source indicate da Belli Contarini",
+     "summary": "Riccardo Belli Contarini propone otto alternative gratuite su GitHub a strumenti a pagamento. È il suo elenco: la corrispondenza delle funzioni non è verificata.",
+     "key_points": [
+      "VoiceStudio per ElevenLabs, AppFlowy per Notion, OpenWhispr per Wispr Flow",
+      "OpenProject per Asana, Cal.diy per Calendly, Chatwoot per Intercom",
+      "Cap per Loom e OpenSEO per Semrush"
+     ],
+     "why": "Può ridurre i costi degli strumenti della tua agenzia e darti spunto per un contenuto di confronto, dopo averli testati.",
+     "badge": "da_verificare",
+     "badge_note": "Unica fonte: uno Short del creator; le alternative non sono state provate.",
+     "importance": 2,
+     "primary_url": "https://www.youtube.com/shorts/6OBpOHSZCn8",
+     "sources": [
+      {
+       "name": "YouTube · Riccardo Belli Contarini",
+       "title": "8 app da non pagare più: le versioni gratis su GitHub #Shorts",
+       "url": "https://www.youtube.com/shorts/6OBpOHSZCn8",
+       "official": false,
+       "kind": "short",
+       "item_id": "fdb1053a8797",
+       "meta": {
+        "creator": "Riccardo Belli Contarini",
+        "duration": null
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github",
+   "title": "GitHub: repo e skill per la mia agenzia",
+   "items": [
+    {
+     "id": "2026-12-26-06",
+     "subsection": "agenti",
+     "subsection_label": "Agenti AI e agenti vocali",
+     "title": "Vecchi Echo trasformati in assistenti vocali locali, senza Alexa",
+     "summary": "echo-dot-assist sostituisce Alexa su alcuni Amazon Echo con un piccolo programma collegato a Home Assistant. Mantiene i microfoni e il riconoscimento della parola di attivazione di Amazon, senza usare il cloud.",
+     "key_points": [
+      "3.832 stelle, licenza MIT; supporta diversi Echo Dot, Echo e Show",
+      "Alcuni modelli richiedono di aprire il guscio e collegare fili",
+      "Rischio di bloccare l'Echo; codice scritto da un'AI, non revisionato"
+     ],
+     "why": "È un caso concreto di agente vocale locale da studiare e raccontare; non installarlo da clienti senza verifiche.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle, data e licenza verificate su GitHub; funzionamento dichiarato dall'autore, provato su pochi dispositivi.",
+     "importance": 2,
+     "primary_url": "https://github.com/Gamer92000/echo-dot-assist",
+     "sources": [
+      {
+       "name": "GitHub Trending",
+       "title": "Gamer92000/echo-dot-assist",
+       "url": "https://github.com/Gamer92000/echo-dot-assist",
+       "official": false,
+       "kind": "repo",
+       "item_id": "276a45a7a4d2",
+       "meta": {
+        "stars": 3832,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-26-08",
+     "subsection": "agenti",
+     "subsection_label": "Agenti AI e agenti vocali",
+     "title": "Kalino: agente vocale open source che usa il computer al posto tuo",
+     "summary": "Dici cosa vuoi e Kalino clicca, scrive e apre programmi, continuando ad ascoltare mentre lavora. Gli autori dichiarano risposte in 1,5 secondi e la possibilità di tenerlo in locale.",
+     "key_points": [
+      "Modelli: ChatGPT, Claude, DeepSeek o Qwen4 in locale",
+      "Indicati macOS 15+, Linux X11 e Windows x64",
+      "Versione 0.2.1 del 25/12; licenza Apache-2.0, 100 stelle"
+     ],
+     "why": "È un esempio di agente vocale da provare per capire cosa si può automatizzare a voce, prima di proporlo a un cliente.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle, date e licenza verificate su GitHub; velocità e funzioni sono dichiarate dagli autori.",
+     "importance": 3,
+     "primary_url": "https://github.com/anycua/kalino",
+     "sources": [
+      {
+       "name": "GitHub",
+       "title": "anycua/kalino",
+       "url": "https://github.com/anycua/kalino",
+       "official": false,
+       "kind": "repo",
+       "item_id": "7e606f28f503",
+       "meta": {
+        "stars": 100,
+        "stars_verified": true,
+        "license": "Apache-2.0"
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "virali",
+   "title": "Da provare: repo, skill e tool virali (idee per gli Shorts)",
+   "items": [
+    {
+     "id": "2026-12-26-04",
+     "subsection": "app",
+     "subsection_label": "App e tool AI",
+     "title": "Cherrypick: ritagli i dettagli di un design e ne fai un prompt per l'AI",
+     "summary": "Prendi i dettagli che ti piacciono da uno screenshot, aggiungi note e ottieni un'immagine o un prompt pronto. Così l'AI capisce lo stile che vuoi. La segnalazione viene da una sola fonte.",
+     "key_points": [
+      "Cosa fa: ritagli zone di uno screenshot, annoti, esporti PNG o prompt",
+      "Come si prova: apri il sito, incolla uno screenshot, seleziona e annota",
+      "Costo: gratis e open source; l'app base non richiede account",
+      "Limite: progetto ancora piccolo (15 stelle su GitHub secondo la ricerca web)"
+     ],
+     "why": "Piace a chi non sa descrivere uno stile a parole; tu puoi usarlo per raccogliere il gusto di un cliente prima di fare il sito.",
+     "badge": "da_verificare",
+     "badge_note": "Unica fonte dalla ricerca web; voti Product Hunt (91) e stelle non verificati.",
+     "importance": 2,
+     "short_hook": "Mostra all'AI lo stile che vuoi, senza spiegarlo a parole.",
+     "primary_url": "https://cherrypick.tolgahanbora.com",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "Cherrypick",
+       "url": "https://cherrypick.tolgahanbora.com",
+       "official": false,
+       "kind": "tool",
+       "item_id": "a272cfcb8eab",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-26-05",
+     "subsection": "connettori",
+     "subsection_label": "Connettori e MCP",
+     "title": "pixelart.studio: crei videogiochi in pixel art chiedendoli a Claude",
+     "summary": "È un server MCP open source che dà a Claude o Codex le guide e il codice di disegno per creare videogiochi in pixel art dalle tue richieste. C'è anche un editor nel browser senza agente.",
+     "key_points": [
+      "Cosa fa: descrivi un gioco e l'agente lo disegna col codice",
+      "Come si prova: apri pixelart.studio/app, oppure aggiungi il server MCP a Claude Code",
+      "Costo: il sito dice gratis per sempre; l'agente richiede il tuo abbonamento",
+      "Show HN: 80 punti in meno di un giorno"
+     ],
+     "why": "Un gioco creato a parole è un contenuto che incuriosisce e ti fa esercitare con i server MCP, utili anche per i clienti.",
+     "badge": "da_verificare",
+     "badge_note": "Le due fonti vengono dallo stesso autore del progetto; le funzioni non sono state provate.",
+     "importance": 2,
+     "short_hook": "Descrivi un videogioco a Claude e lui lo disegna.",
+     "primary_url": "https://pixelart.studio/",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "pixelart.studio: videogiochi in pixel art con il tuo agente AI",
+       "url": "https://pixelart.studio/",
+       "official": false,
+       "kind": "tool",
+       "item_id": "765d055beac2",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-26-07",
+     "subsection": "skill",
+     "subsection_label": "Skill e plugin per Claude",
+     "title": "Agent Sprite Forge: skill per creare grafica e giochi 2D da una richiesta",
+     "summary": "Da una richiesta a parole crea personaggi, mosse, mappe e persino giochi giocabili nel browser. Funziona come skill per Claude Code, Codex, Grok e Antigravity.",
+     "key_points": [
+      "Cosa fa: genera grafica 2D e giochi da provare nel browser",
+      "Come si prova: aggiungi il plugin in Claude Code e installa numpy, Pillow, scipy",
+      "Costo: gratis (MIT); le immagini dipendono dal tuo piano o provider",
+      "Limite: per le immagini serve CLI Codex, Grok, Antigravity o chiave API"
+     ],
+     "why": "Le animazioni di un personaggio creato a parole rendono bene in uno Short e ti fanno capire come si costruisce una skill.",
+     "badge": "dal_repo",
+     "badge_note": "7.524 stelle e licenza verificate su GitHub; le funzioni sono dichiarate dall'autore, non provate.",
+     "importance": 3,
+     "short_hook": "Scrivi un'idea e ottieni un videogioco da giocare subito.",
+     "primary_url": "https://github.com/0x0funky/agent-sprite-forge",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "Agent Sprite Forge",
+       "url": "https://github.com/0x0funky/agent-sprite-forge",
+       "official": false,
+       "kind": "repo",
+       "item_id": "735575ffd62f",
+       "meta": {
+        "stars": 7524,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "collected": 26,
+  "stories": 8,
+  "discarded": 16,
+  "dropped_broken_links": [],
+  "source_errors": [],
+  "window_hours": 26,
+  "model": "sonnet",
+  "checks": {
+   "links_tested": 8,
+   "links_ok": 8,
+   "links_unverifiable": 0,
+   "repos_verified": 3,
+   "badges": {
+    "ufficiale": 1,
+    "da_verificare": 4,
+    "dal_repo": 3
+   },
+   "write_attempts": 1
+  },
+  "claude": {
+   "selezione": {
+    "secs": 10.6,
+    "turns": 2,
+    "input_tokens": 15548,
+    "cache_read_tokens": 0,
+    "output_tokens": 1599,
+    "equivalent_api_usd": 0.078178
+   },
+   "scrittura": {
+    "secs": 22.4,
+    "turns": 2,
+    "input_tokens": 18490,
+    "cache_read_tokens": 0,
+    "output_tokens": 3851,
+    "equivalent_api_usd": 0.112466,
+    "attempts": 1
+   },
+   "scelte": {
+    "secs": 13.6,
+    "turns": 2,
+    "input_tokens": 14566,
+    "cache_read_tokens": 0,
+    "output_tokens": 1801,
+    "equivalent_api_usd": 0.07627
+   }
+  }
+ }
+}
