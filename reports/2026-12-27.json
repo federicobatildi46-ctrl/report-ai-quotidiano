@@ -1,0 +1,600 @@
+{
+ "title": "Report automatico notizie e aggiornamenti AI",
+ "date": "2026-12-27",
+ "generated_at": "2026-12-27T05:34:42.319588+00:00",
+ "reading_minutes": 7,
+ "in_breve": [
+  "Higgsfield pubblica una guida a Nano Banana 3 di Google, con 10 prompt, impostazioni e costi in crediti.",
+  "LinkedIn Skills offre 12 skill gratuite per Claude e Codex che preparano post e commenti, con la tua approvazione.",
+  "Su Hacker News un post molto votato invita chi usa Opus 5.6 a controllare progetti e skill con un altro provider."
+ ],
+ "picks": {
+  "short": {
+   "item_id": "2026-12-27-03",
+   "score": 7,
+   "hook": "Ripeti ancora le stesse cose a Claude e ChatGPT?",
+   "why": "Problema chiaro in 3 secondi, demo visiva tra assistenti e open source. Prima provalo: l'installazione richiede un account Cloudflare.",
+   "title": "Second Brain 4.2: una memoria condivisa tra Claude, ChatGPT e Cursor",
+   "badge": "dal_repo",
+   "section": "virali"
+  }
+ },
+ "sections": [
+  {
+   "id": "claude",
+   "title": "Universo Claude",
+   "items": [
+    {
+     "id": "2026-12-27-04",
+     "subsection": "ecosistema",
+     "subsection_label": "Ecosistema a 360° — modelli, API, SDK, azienda",
+     "title": "Opus 5.6: su Hacker News l'invito a controllare progetti e skill altrove",
+     "summary": "Un post Reddit molto votato su Hacker News consiglia a chi usa Opus 5.6 di ricontrollare progetti e skill con un provider diverso. La fonte disponibile riporta solo il titolo: motivi e prove non sono noti, quindi è da verificare.",
+     "key_points": [
+      "564 punti su Hacker News il 26 dicembre",
+      "Nessun dettaglio tecnico disponibile nel contenuto raccolto"
+     ],
+     "why": "Far rivedere il lavoro a un secondo modello è un controllo di qualità che puoi provare prima di consegnare a un cliente.",
+     "badge": "da_verificare",
+     "badge_note": "Una sola fonte non ufficiale (Reddit via Hacker News), di cui è disponibile solo il titolo.",
+     "importance": 2,
+     "primary_url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+     "sources": [
+      {
+       "name": "Hacker News",
+       "title": "If using Opus 5.6, check your projects and skills with a different provider",
+       "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+       "official": false,
+       "kind": "article",
+       "item_id": "719abc76e4f5",
+       "meta": {
+        "points": 564,
+        "comments": "https://news.ycombinator.com/item?id=51062162"
+       },
+       "link": "non_verificabile"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-27-13",
+     "subsection": "code",
+     "subsection_label": "Claude Code",
+     "title": "Claude Code Action: Claude dentro pull request e issue di GitHub",
+     "summary": "L'azione ufficiale di Anthropic, oggi in tendenza su GitHub, permette di menzionare @claude in pull request e issue per avere risposte, revisioni del codice e modifiche, eseguite sul tuo runner GitHub.",
+     "key_points": [
+      "Si configura aprendo claude ed eseguendo /install-github-app",
+      "Serve essere amministratore del repository",
+      "Il quickstart vale solo per utenti diretti dell'API Anthropic",
+      "11.069 stelle, +253 oggi, licenza MIT"
+     ],
+     "why": "Puoi imparare ad automatizzare nel cloud revisioni e manutenzione dei siti dei clienti.",
+     "badge": "ufficiale",
+     "badge_note": "Repository ufficiale Anthropic; stelle, date e licenza verificate su GitHub.",
+     "importance": 3,
+     "primary_url": "https://github.com/anthropics/claude-code-action",
+     "sources": [
+      {
+       "name": "github.com (via GitHub Trending)",
+       "title": "anthropics/claude-code-action",
+       "url": "https://github.com/anthropics/claude-code-action",
+       "official": true,
+       "kind": "repo",
+       "item_id": "3bde6a9e9c0e",
+       "meta": {
+        "stars": 11069,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "higgsfield",
+   "title": "Higgsfield",
+   "items": [
+    {
+     "id": "2026-12-27-01",
+     "subsection": "",
+     "subsection_label": "",
+     "title": "Nano Banana 3: la guida Higgsfield con 10 prompt e impostazioni testate",
+     "summary": "Higgsfield ha pubblicato 10 prompt provati su Nano Banana 3, il modello immagine di Google uscito l'8 dicembre, con impostazioni e tentativi necessari. Il prompt va costruito su soggetto, scena, luce, camera, stile e testo esatto da mostrare.",
+     "key_points": [
+      "Thinking High per testi e layout, Medium per le foto; il prezzo non cambia",
+      "Un'immagine costa da 1,25 crediti (1K) a 11 crediti (8K)",
+      "Fino a 14 immagini di riferimento; un ritratto base mantiene il personaggio coerente",
+      "Esporta anche SVG vettoriale, utile per loghi e icone modificabili"
+     ],
+     "why": "Puoi riusare questi prompt per grafiche, poster e caroselli dei clienti, stimando prima il costo per immagine.",
+     "badge": "ufficiale",
+     "badge_note": "Guida sul blog ufficiale Higgsfield; i test sono loro, prezzi controllati il 26/12 e soggetti a variazioni.",
+     "importance": 1,
+     "primary_url": "https://higgsfield.ai/blog/nano-banana-3-prompt-guide",
+     "sources": [
+      {
+       "name": "Blog Higgsfield",
+       "title": "Nano Banana 3 Prompt Guide: 10 Prompts and Settings That Work",
+       "url": "https://higgsfield.ai/blog/nano-banana-3-prompt-guide",
+       "official": true,
+       "kind": "article",
+       "item_id": "023490825f2f",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-27-12",
+     "subsection": "",
+     "subsection_label": "",
+     "title": "Come Higgsfield realizza film animati con l'AI",
+     "summary": "Higgsfield racconta il lavoro del suo team di circa 20 animatori. Per il film Kök Börü, il direttore artistico disegnava i volti in Photoshop, perché Soul 2.0 generava ogni volta un personaggio diverso.",
+     "key_points": [
+      "Moodboards di Soul 2.0 trasforma immagini di riferimento in uno stile riutilizzabile",
+      "Per Passport Rush il team ha costruito anteprime 3D animate"
+     ],
+     "why": "Mostra un metodo per tenere coerenti stile e personaggi nei video dei clienti, unendo AI e ritocco manuale.",
+     "badge": "ufficiale",
+     "badge_note": "Racconto sul blog ufficiale Higgsfield.",
+     "importance": 3,
+     "primary_url": "https://higgsfield.ai/blog/inside-higgsfield-4-how-we-make-animated-films",
+     "sources": [
+      {
+       "name": "Blog Higgsfield",
+       "title": "Inside Higgsfield #4: How We Make Animated Films",
+       "url": "https://higgsfield.ai/blog/inside-higgsfield-4-how-we-make-animated-films",
+       "official": true,
+       "kind": "article",
+       "item_id": "1697251d3479",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "elevenlabs",
+   "title": "ElevenLabs",
+   "items": []
+  },
+  {
+   "id": "creators",
+   "title": "Dai creator che seguo",
+   "items": [
+    {
+     "id": "2026-12-27-05",
+     "subsection": "Nick Saraev",
+     "subsection_label": "Nick Saraev",
+     "title": "Nick Saraev punta a 100 milioni di visualizzazioni al mese",
+     "summary": "Saraev dice che gli iscritti contano meno di prima, perché gli algoritmi non organizzano più il feed sulle iscrizioni. Il suo nuovo obiettivo sono 100 milioni di visualizzazioni in 30 giorni, partendo da circa 40 milioni attuali.",
+     "key_points": [
+      "Secondo lui: meno di 700.000 iscritti YouTube, circa 2 milioni di spettatori mensili",
+      "Strategia: pubblicare molto di più e ripubblicare ovunque, anche su Threads",
+      "I reel Instagram vanno anche su Facebook e su un canale YouTube",
+      "X gli avrebbe portato circa 5 milioni di visualizzazioni in 30 giorni"
+     ],
+     "why": "Il riuso dello stesso video su più piattaforme è applicabile subito al tuo piano contenuti e a quello dei clienti.",
+     "badge": "da_verificare",
+     "badge_note": "Post personale del creator: numeri dichiarati da lui e non verificati.",
+     "importance": 2,
+     "primary_url": "https://www.linkedin.com/posts/nick-saraev_40m-to-100m-views-activity-7542597603067224065-7NUm",
+     "sources": [
+      {
+       "name": "LinkedIn · Nick Saraev",
+       "title": "Nick Saraev: At the beginning of this year my big goal was to hit 1M subscribers on YouTube. …",
+       "url": "https://www.linkedin.com/posts/nick-saraev_40m-to-100m-views-activity-7542597603067224065-7NUm",
+       "official": false,
+       "kind": "post",
+       "item_id": "b83b8500647f",
+       "meta": {
+        "creator": "Nick Saraev"
+       },
+       "link": "non_verificabile"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-27-06",
+     "subsection": "Riccardo Belli Contarini",
+     "subsection_label": "Riccardo Belli Contarini",
+     "title": "Riccardo Belli Contarini: un video sull'AI portata in 130 aziende italiane",
+     "summary": "È uscito su YouTube un video con Antonio Guadagno su cosa funziona davvero quando si porta l'AI nelle aziende italiane, partendo da un'esperienza dichiarata di 130 imprese.",
+     "key_points": [],
+     "why": "Può darti spunti concreti su come proporre l'AI agli imprenditori, cioè ai futuri clienti della tua agenzia.",
+     "badge": "da_verificare",
+     "badge_note": "Solo il post del creator: il contenuto del video e il numero di aziende non sono verificati.",
+     "importance": 2,
+     "primary_url": "https://www.linkedin.com/posts/riccardobellicontarini_fuori-ora-su-youtube-con-antonio-guadagno-activity-7542552314297901057-zVIp",
+     "sources": [
+      {
+       "name": "LinkedIn · Riccardo Belli Contarini",
+       "title": "Riccardo Belli Contarini: Fuori ora su Youtube, con Antonio Guadagno Abbiamo Portato l'AI in 130 Aziende I…",
+       "url": "https://www.linkedin.com/posts/riccardobellicontarini_fuori-ora-su-youtube-con-antonio-guadagno-activity-7542552314297901057-zVIp",
+       "official": false,
+       "kind": "post",
+       "item_id": "d3825fbba703",
+       "meta": {
+        "creator": "Riccardo Belli Contarini"
+       },
+       "link": "non_verificabile"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-27-14",
+     "subsection": "Coco",
+     "subsection_label": "Coco",
+     "title": "llmfit: scopri quali modelli AI locali girano sul tuo computer",
+     "summary": "Secondo Coco, questa repo gratuita analizza il computer e ordina i modelli AI locali eseguibili dal più al meno adatto, su Windows, Mac e Linux.",
+     "key_points": [
+      "Stima spazio su disco e token al secondo per ogni modello"
+     ],
+     "why": "Utile per consigliare hardware a un cliente che vuole l'AI in locale, o per farci uno Short.",
+     "badge": "da_verificare",
+     "badge_note": "Una sola fonte: lo Short del creator.",
+     "importance": 3,
+     "primary_url": "https://www.youtube.com/shorts/1MTC2TKBmT0",
+     "sources": [
+      {
+       "name": "YouTube · Coco",
+       "title": "Con questa repo puoi scoprire il modello AI locale perfetto per il tuo computer!",
+       "url": "https://www.youtube.com/shorts/1MTC2TKBmT0",
+       "official": false,
+       "kind": "short",
+       "item_id": "35bd9cb42e28",
+       "meta": {
+        "creator": "Coco",
+        "duration": null
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github",
+   "title": "GitHub: repo e skill per la mia agenzia",
+   "items": [
+    {
+     "id": "2026-12-27-08",
+     "subsection": "video",
+     "subsection_label": "Video editing e caroselli",
+     "title": "OpenHeyGen: alternativa open source a HeyGen per video con avatar",
+     "summary": "Da testo, foto del presentatore e voce crea nel browser un video parlato con sottotitoli. È appena nato, in versione 0.1.0: le funzioni sono dichiarate dagli autori e non ancora provate da noi.",
+     "key_points": [
+      "Solo browser: monta audio su foto ferma, senza chiavi API",
+      "Il labiale richiede un modello locale o API esterne, anche a pagamento",
+      "Non ancora testati: provider in cloud e runner su Windows e Linux",
+      "29 stelle, licenza Apache-2.0, creato il 26 dicembre"
+     ],
+     "why": "Da tenere d'occhio per video con presentatore per i clienti, con consenso richiesto ed etichetta AI già prevista.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle, date e licenza verificate su GitHub; funzioni dichiarate dagli autori.",
+     "importance": 2,
+     "primary_url": "https://github.com/imagine-art/OpenHeyGen",
+     "sources": [
+      {
+       "name": "GitHub",
+       "title": "imagine-art/OpenHeyGen",
+       "url": "https://github.com/imagine-art/OpenHeyGen",
+       "official": false,
+       "kind": "repo",
+       "item_id": "597ea20b3191",
+       "meta": {
+        "stars": 29,
+        "stars_verified": true,
+        "license": "Apache-2.0"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-27-09",
+     "subsection": "automazioni",
+     "subsection_label": "Automazioni e routine cloud",
+     "title": "MinerU trasforma PDF e documenti Office in testo pronto per l'AI",
+     "summary": "MinerU converte PDF e file Office in Markdown o JSON da dare in pasto agli agenti. È tra i repository in tendenza su GitHub oggi.",
+     "key_points": [
+      "OCR su scansioni e immagini di documenti",
+      "Estrae testo, tabelle, formule e figure, citando pagina o blocco",
+      "86.506 stelle, +71 oggi"
+     ],
+     "why": "Utile per automazioni e agenti che devono leggere preventivi, contratti o cataloghi dei clienti.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle e date verificate su GitHub; funzioni dichiarate dagli autori.",
+     "importance": 2,
+     "primary_url": "https://github.com/opendatalab/MinerU",
+     "sources": [
+      {
+       "name": "GitHub Trending",
+       "title": "opendatalab/MinerU",
+       "url": "https://github.com/opendatalab/MinerU",
+       "official": false,
+       "kind": "repo",
+       "item_id": "9ea25a89ab20",
+       "meta": {
+        "stars": 86506,
+        "stars_verified": true,
+        "license": "NOASSERTION"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-27-10",
+     "subsection": "agenti",
+     "subsection_label": "Agenti AI e agenti vocali",
+     "title": "Future AGI: piattaforma open source per testare e migliorare gli agenti AI",
+     "summary": "Riunisce tracciamento, valutazioni, simulazioni e protezioni per applicazioni basate su modelli e agenti AI, usando i risultati per migliorare l'agente. Si può installare sui propri server o provare in cloud.",
+     "key_points": [
+      "Licenza Apache 2.0, installabile in autonomia",
+      "Il progetto propone anche un accesso cloud gratuito",
+      "6.594 stelle, +906 in un giorno"
+     ],
+     "why": "Quando venderai agenti, anche vocali, dovrai dimostrare che rispondono bene: qui puoi imparare a misurarlo.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle, date e licenza verificate su GitHub; funzioni dichiarate dagli autori.",
+     "importance": 2,
+     "primary_url": "https://github.com/future-agi/future-agi",
+     "sources": [
+      {
+       "name": "GitHub Trending",
+       "title": "future-agi/future-agi",
+       "url": "https://github.com/future-agi/future-agi",
+       "official": false,
+       "kind": "repo",
+       "item_id": "9245d849c502",
+       "meta": {
+        "stars": 6594,
+        "stars_verified": true,
+        "license": "Apache-2.0"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-27-11",
+     "subsection": "claude",
+     "subsection_label": "Skill e tool per Claude",
+     "title": "OpenFactory: Claude Code, Codex e Grok insieme in un unico terminale",
+     "summary": "Collega gli abbonamenti AI che paghi già e li fa lavorare insieme: un agente costruisce, i test controllano, un altro agente revisiona e tu decidi. È un progetto nato il 24 dicembre.",
+     "key_points": [
+      "Installazione: npm install -g @agentlylabs/openfactory",
+      "Mostra i limiti di ogni account e lascia scegliere chi risponde",
+      "Ruoli, flussi e limiti sono semplici file di tua proprietà",
+      "250 stelle, licenza MIT"
+     ],
+     "why": "Usi già Claude Code: puoi sperimentare la revisione incrociata tra modelli sui siti e sulle automazioni.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle, date e licenza verificate su GitHub; funzioni dichiarate dagli autori.",
+     "importance": 2,
+     "primary_url": "https://github.com/AgentlyLabs/OpenFactory",
+     "sources": [
+      {
+       "name": "GitHub",
+       "title": "AgentlyLabs/OpenFactory",
+       "url": "https://github.com/AgentlyLabs/OpenFactory",
+       "official": false,
+       "kind": "repo",
+       "item_id": "3adfa69a70ce",
+       "meta": {
+        "stars": 250,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-27-15",
+     "subsection": "claude",
+     "subsection_label": "Skill e tool per Claude",
+     "title": "AnywhereMCP: collega gli agenti AI al tuo server con permessi controllati",
+     "summary": "È un gateway MCP da installare sul proprio computer o server, che dà agli assistenti AI un accesso limitato al progetto, con approvazioni umane e memoria tra una sessione e l'altra.",
+     "key_points": [
+      "Ogni client ha token, scadenza e permessi propri",
+      "Approvazioni da console, Telegram o WhatsApp Business",
+      "Il bundle Linux è per x86-64; iniziare su una copia sacrificabile"
+     ],
+     "why": "È un buon esempio di come dare accesso agli agenti senza perdere il controllo, da studiare per le automazioni.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle (104), date e licenza MIT verificate su GitHub; funzioni e sicurezza dichiarate dall'autore.",
+     "importance": 3,
+     "primary_url": "https://github.com/farrashaykar/AnywhereMCP",
+     "sources": [
+      {
+       "name": "GitHub",
+       "title": "farrashaykar/AnywhereMCP",
+       "url": "https://github.com/farrashaykar/AnywhereMCP",
+       "official": false,
+       "kind": "repo",
+       "item_id": "07e1e10bc51f",
+       "meta": {
+        "stars": 104,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "virali",
+   "title": "Da provare: repo, skill e tool virali (idee per gli Shorts)",
+   "items": [
+    {
+     "id": "2026-12-27-02",
+     "subsection": "skill",
+     "subsection_label": "Skill e plugin per Claude",
+     "title": "LinkedIn Skills: 12 skill gratuite per scrivere post e commenti con Claude",
+     "summary": "Un pacchetto di 12 skill per Claude e Codex prepara bozze di post, commenti e risposte per LinkedIn, ripulisce i testi dal tono da AI e pianifica i contenuti. Ti mostra la bozza e aspetta il tuo ok prima di pubblicare.",
+     "key_points": [
+      "Cosa fa: scrive nella tua voce e propone un calendario di pubblicazione",
+      "Come si prova: /plugin marketplace add sergebulaev/linkedin-skills, poi /plugin install linkedin-skills@linkedin-skills",
+      "Costo: gratis (MIT); su claude.ai serve un piano a pagamento",
+      "7.390 stelle su GitHub, +71 nel Trending di oggi"
+     ],
+     "why": "Piace a chi vuole scrivere su LinkedIn senza programmare: utile per il tuo personal brand e per i clienti.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle, date e licenza verificate su GitHub; le funzioni sono dichiarate dall'autore, non provate.",
+     "importance": 1,
+     "short_hook": "12 skill gratis che ti scrivono i post LinkedIn con Claude.",
+     "primary_url": "https://github.com/sergebulaev/linkedin-skills",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "LinkedIn Skills",
+       "url": "https://github.com/sergebulaev/linkedin-skills",
+       "official": false,
+       "kind": "repo",
+       "item_id": "9d96f83e88c7",
+       "meta": {
+        "stars": 7390,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-27-03",
+     "subsection": "connettori",
+     "subsection_label": "Connettori e MCP",
+     "title": "Second Brain 4.2: una memoria condivisa tra Claude, ChatGPT e Cursor",
+     "summary": "Salvi un'informazione una volta e la ritrovi in Claude, ChatGPT e Cursor. Il servizio gira sul tuo account Cloudflare. Per ora lo descrive una sola fonte, la ricerca web sul repository del progetto.",
+     "key_points": [
+      "Cosa fa: ricorda le tue informazioni e le condivide tra assistenti AI diversi",
+      "Come si prova: scarica l'app Mac o Windows, scegli password, accedi a Cloudflare",
+      "Costo: open source; secondo il progetto basta il piano gratuito Cloudflare",
+      "Lancio 4.2: secondo su Product Hunt il 26/12 con 197 punti (ricerca web)"
+     ],
+     "why": "Chi usa più assistenti smette di rispiegare tutto: è un'idea concreta anche per il lavoro dei tuoi clienti.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle (1.013), date e licenza MIT verificate su GitHub; funzioni e piazzamento su Product Hunt non verificati.",
+     "importance": 1,
+     "short_hook": "Claude e ChatGPT ora possono ricordare le stesse cose.",
+     "primary_url": "https://github.com/rahilp/second-brain-cloudflare",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "Second Brain 4.2",
+       "url": "https://github.com/rahilp/second-brain-cloudflare",
+       "official": false,
+       "kind": "repo",
+       "item_id": "9ddf277247b8",
+       "meta": {
+        "stars": 1013,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-27-07",
+     "subsection": "repo",
+     "subsection_label": "Repo GitHub",
+     "title": "Horizon: un radar di notizie AI che ti prepara il riassunto quotidiano",
+     "summary": "Raccoglie notizie da RSS, Reddit, X, Hacker News e GitHub, toglie i doppioni e prepara ogni giorno un riassunto, in inglese o cinese. Si installa come skill e si configura chiedendolo a Claude Code o Codex.",
+     "key_points": [
+      "Cosa fa: segue le tue fonti e ti riassume le novità ogni giorno",
+      "Come si prova: npx skills add Thysrael/Horizon --skill horizon -g (Node 22.20+)",
+      "Costo: gratis (MIT); il modello AI può costare, serve chiave API o ChatGPT",
+      "Limite: i riassunti sono solo in inglese o cinese"
+     ],
+     "why": "A chi ti segue fa risparmiare tempo sulle notizie; per te è un confronto utile con il tuo report.",
+     "badge": "dal_repo",
+     "badge_note": "19.883 stelle, date e licenza verificate su GitHub; funzioni dichiarate dall'autore, non provate.",
+     "importance": 2,
+     "short_hook": "Questa repo legge le notizie per te, ogni giorno.",
+     "primary_url": "https://github.com/Thysrael/Horizon",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "Horizon",
+       "url": "https://github.com/Thysrael/Horizon",
+       "official": false,
+       "kind": "repo",
+       "item_id": "a83e895ba6f6",
+       "meta": {
+        "stars": 19883,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "collected": 26,
+  "stories": 15,
+  "discarded": 10,
+  "dropped_broken_links": [],
+  "source_errors": [
+   {
+    "source": "yt-riccardobellicontarini",
+    "section": "creators",
+    "new": 0,
+    "baseline": false,
+    "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/videos.xml?channel_id=UC1e1Xt2nsUy9lqP_R7ES5yA'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+    "secs": 0.4
+   }
+  ],
+  "window_hours": 26,
+  "model": "sonnet",
+  "checks": {
+   "links_tested": 15,
+   "links_ok": 12,
+   "links_unverifiable": 3,
+   "repos_verified": 9,
+   "badges": {
+    "da_verificare": 4,
+    "ufficiale": 3,
+    "dal_repo": 8
+   },
+   "write_attempts": 1
+  },
+  "claude": {
+   "selezione": {
+    "secs": 12.7,
+    "turns": 2,
+    "input_tokens": 15614,
+    "cache_read_tokens": 0,
+    "output_tokens": 1966,
+    "equivalent_api_usd": 0.08211199999999999
+   },
+   "scrittura": {
+    "secs": 34.5,
+    "turns": 2,
+    "input_tokens": 26336,
+    "cache_read_tokens": 0,
+    "output_tokens": 6054,
+    "equivalent_api_usd": 0.16588,
+    "attempts": 1
+   },
+   "scelte": {
+    "secs": 12.8,
+    "turns": 2,
+    "input_tokens": 16538,
+    "cache_read_tokens": 0,
+    "output_tokens": 1771,
+    "equivalent_api_usd": 0.08385799999999999
+   }
+  }
+ }
+}
