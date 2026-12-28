@@ -1,0 +1,450 @@
+{
+ "title": "Report automatico notizie e aggiornamenti AI",
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T05:34:44.106034+00:00",
+ "reading_minutes": 5,
+ "in_breve": [
+  "Claude Code sul web e Cowork: risolto il blocco del 27 dicembre, ma controlla i file delle sessioni cloud usate in quelle ore.",
+  "Agent-Reach, open source con oltre 127.000 stelle, fa leggere e cercare social e siti al tuo agente, senza costi API.",
+  "Riccardo Belli Contarini, dopo oltre 130 aziende: prima dell'agente su misura serve formare le persone."
+ ],
+ "picks": {
+  "linkedin": {
+   "item_id": "2026-12-28-03",
+   "score": 7,
+   "target": "Titolari di studi e PMI con 10-20 persone che vogliono usare l'AI",
+   "pain": "Vuoi alleggerire il lavoro ripetitivo, ma rischi di pagare strumenti o agenti prima di sapere quale processo ti mangia ore.",
+   "hook": "Belli Contarini, oltre 130 aziende dichiarate: prima degli agenti serve formazione.\nE tu sai quale lavoro ripetitivo ti costa più ore?",
+   "angle": "Prima di comprare un agente, domani scegli un lavoro ripetitivo e segna passaggi, tempo e chi lo fa. Poi forma le persone e valuta se ridisegnarlo o automatizzarlo in modo semplice, anche con poca AI.",
+   "why": "Parla di soldi e processi a chi non è tecnico, rientra nel pilastro «AI nelle PMI» e offre un'azione concreta. Voto frenato dalla fonte unica.",
+   "caveat": "È un solo post, senza conferme: attribuisci numeri e lezioni all'autore («dice», «secondo lui»). Prima di pubblicare rileggi l'originale e controlla il nome: la notizia dice Riccardo, il playbook cita Andrea Belli Contarini. Hook in variante A (notizia) dell'esperimento.",
+   "alternatives": [
+    {
+     "item_id": "2026-12-28-02",
+     "reason": "Ufficiale e facile da provare, ma va agganciata a un caso concreto del titolare.",
+     "title": "ElevenLabs Voice Design v4: crei una voce descrivendola"
+    },
+    {
+     "item_id": "2026-12-28-08",
+     "reason": "Caso chiamate con demo dentistica, ma sperimentale: non usabile su chiamate vere.",
+     "title": "Answr: agenti vocali che preparano le risposte prima della chiamata"
+    }
+   ],
+   "title": "AI in oltre 130 aziende: le 5 lezioni di Belli Contarini",
+   "badge": "da_verificare",
+   "section": "creators"
+  },
+  "short": {
+   "item_id": "2026-12-28-04",
+   "score": 7,
+   "hook": "Carichi un'immagine e l'AI crea una sezione web 3D.",
+   "why": "Risultato visivo immediato, skill gratuita da caricare in Claude, link facile da chiedere nei commenti. Da provare prima: progetto nuovo.",
+   "title": "Immersive Section: da un'immagine a una sezione web 3D",
+   "badge": "dal_repo",
+   "section": "virali"
+  }
+ },
+ "sections": [
+  {
+   "id": "claude",
+   "title": "Universo Claude",
+   "items": [
+    {
+     "id": "2026-12-28-01",
+     "subsection": "code",
+     "subsection_label": "Claude Code",
+     "title": "Claude Code sul web e Cowork: controlla i file dopo il blocco",
+     "summary": "Il 27 dicembre alcune sessioni di Claude Code sul web e Claude Cowork hanno smesso di rispondere per un problema del provider cloud. È risolto, ma alcuni file nelle sessioni cloud potrebbero mancare o essere danneggiati.",
+     "key_points": [
+      "Controlla l'uso tra 10:40 e 11:30 UTC (11:40–12:30 italiane).",
+      "Se i file sembrano mancanti o danneggiati, continua in una nuova sessione.",
+      "Non eliminare né archiviare la vecchia sessione."
+     ],
+     "why": "Se lavori con Claude Code nel cloud, verifica subito i progetti toccati prima di consegnare qualcosa a un cliente.",
+     "badge": "ufficiale",
+     "badge_note": "Avviso sulla pagina di stato di Claude, segnato come risolto.",
+     "importance": 1,
+     "primary_url": "https://status.claude.com/incidents/vvbkfxvwkx5m",
+     "sources": [
+      {
+       "name": "Status Claude",
+       "title": "Some Claude Code on the web and Claude Cowork sessions unresponsive",
+       "url": "https://status.claude.com/incidents/vvbkfxvwkx5m",
+       "official": true,
+       "kind": "incident",
+       "item_id": "6c187c91d47d",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "higgsfield",
+   "title": "Higgsfield",
+   "items": []
+  },
+  {
+   "id": "elevenlabs",
+   "title": "ElevenLabs",
+   "items": [
+    {
+     "id": "2026-12-28-02",
+     "subsection": "",
+     "subsection_label": "",
+     "title": "ElevenLabs Voice Design v4: crei una voce descrivendola",
+     "summary": "Con Voice Design v4 scrivi accento, carattere e modo di parlare e ottieni una nuova voce AI da salvare e usare nei video. Puoi anche modificare una voce esistente. È uscito il 16 dicembre.",
+     "key_points": [
+      "Si usa da «Design a voice», dopo la registrazione.",
+      "Scrivi la descrizione, premi «Generate voice», ascolta e salva.",
+      "Piano gratuito con 10.000 crediti al mese; a pagamento da 6 $."
+     ],
+     "why": "Puoi creare una voce riconoscibile per i video di un cliente o per i tuoi Short e agenti vocali.",
+     "badge": "ufficiale",
+     "badge_note": "Fonte il sito ElevenLabs, trovata con ricerca web; la classifica su Product Hunt è da verificare.",
+     "importance": 2,
+     "primary_url": "https://elevenlabs.io/voice-design",
+     "sources": [
+      {
+       "name": "elevenlabs.io (via Ricerca web)",
+       "title": "ElevenLabs Voice Design v4: inventi una voce descrivendola",
+       "url": "https://elevenlabs.io/voice-design",
+       "official": true,
+       "kind": "tool",
+       "item_id": "2092280d2bb6",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "creators",
+   "title": "Dai creator che seguo",
+   "items": [
+    {
+     "id": "2026-12-28-03",
+     "subsection": "Riccardo Belli Contarini",
+     "subsection_label": "Riccardo Belli Contarini",
+     "title": "AI in oltre 130 aziende: le 5 lezioni di Belli Contarini",
+     "summary": "Riccardo Belli Contarini dice di aver portato l'AI in più di 130 aziende italiane e riassume cosa ha imparato. Secondo lui prima degli agenti su misura serve formazione. È un suo post, senza altre conferme.",
+     "key_points": [
+      "Secondo lui 9 casi d'uso su 10 si fanno già con Claude.",
+      "Copilot da solo non basta; il ROI si misura mappando i processi.",
+      "Alcuni processi vanno ridisegnati da zero, non automatizzati.",
+      "I workflow migliori usano poca o niente AI: costano meno, sono prevedibili."
+     ],
+     "why": "È una traccia per l'offerta della tua agenzia: formazione, mappatura dei processi e poi automazioni semplici.",
+     "badge": "da_verificare",
+     "badge_note": "Unica fonte: il post LinkedIn del creator; numeri ed esperienze sono dichiarati da lui.",
+     "importance": 1,
+     "primary_url": "https://www.linkedin.com/posts/riccardobellicontarini_abbiamo-portato-lai-in-pi%C3%B9-di-130-aziende-activity-7542990198121467904-i-gG",
+     "sources": [
+      {
+       "name": "LinkedIn · Riccardo Belli Contarini",
+       "title": "Riccardo Belli Contarini: Abbiamo portato l'AI in più di 130 aziende italiane 🇮🇹 Ecco le 5 cose che abbiam…",
+       "url": "https://www.linkedin.com/posts/riccardobellicontarini_abbiamo-portato-lai-in-pi%C3%B9-di-130-aziende-activity-7542990198121467904-i-gG",
+       "official": false,
+       "kind": "post",
+       "item_id": "c1cfabc1010e",
+       "meta": {
+        "creator": "Riccardo Belli Contarini"
+       },
+       "link": "non_verificabile"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github",
+   "title": "GitHub: repo e skill per la mia agenzia",
+   "items": [
+    {
+     "id": "2026-12-28-08",
+     "subsection": "agenti",
+     "subsection_label": "Agenti AI e agenti vocali",
+     "title": "Answr: agenti vocali che preparano le risposte prima della chiamata",
+     "summary": "Answr è un progetto open source che prepara in anticipo le risposte di un agente vocale, così risponde velocemente, e interroga il modello dal vivo solo per gli imprevisti. È dichiarato sperimentale: non va usato su chiamate vere.",
+     "key_points": [
+      "Demo di uno studio dentistico nel browser, senza chiavi né account.",
+      "Versione completa con servizi a pagamento: Claude, Groq e Deepgram.",
+      "La compilazione dell'esempio spende al massimo 5 dollari.",
+      "Licenza MIT, 48 stelle; agente descritto in un file YAML."
+     ],
+     "why": "È un buon esempio per imparare come ridurre l'attesa negli agenti vocali che potresti vendere ai clienti.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle, date e licenza verificate su GitHub; le funzioni sono dichiarate dagli autori, non provate.",
+     "importance": 3,
+     "primary_url": "https://github.com/fonoster/answr",
+     "sources": [
+      {
+       "name": "GitHub",
+       "title": "fonoster/answr",
+       "url": "https://github.com/fonoster/answr",
+       "official": false,
+       "kind": "repo",
+       "item_id": "0e95887aadfb",
+       "meta": {
+        "stars": 48,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-28-09",
+     "subsection": "curatori",
+     "subsection_label": "Dai curatori (Hacker News, Simon Willison)",
+     "title": "Ronacher sugli agenti di programmazione: serve anche chi ne resta fuori",
+     "summary": "Simon Willison rilancia il bilancio di fine anno di Armin Ronacher sull'ingegneria con agenti AI. Willison condivide la preoccupazione che manchino al confronto proprio le persone con più esperienza, che hanno scelto di non partecipare.",
+     "key_points": [
+      "Per Ronacher l'impatto sulle community open source sarà doloroso.",
+      "Segnala il rischio di porte chiuse dietro le aziende arrivate per prime.",
+      "Vede anche aspetti coerenti con i valori del software libero."
+     ],
+     "why": "Ti dà uno spunto ragionato per un post sugli agenti AI e sul cambiamento del lavoro, senza hype.",
+     "badge": "da_verificare",
+     "badge_note": "Unica fonte: il blog di Simon Willison che cita Ronacher; sono opinioni.",
+     "importance": 3,
+     "primary_url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+     "sources": [
+      {
+       "name": "Simon Willison",
+       "title": "Endings and Beginnings",
+       "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+       "official": false,
+       "kind": "article",
+       "item_id": "c131aa7ec72d",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "virali",
+   "title": "Da provare: repo, skill e tool virali (idee per gli Shorts)",
+   "items": [
+    {
+     "id": "2026-12-28-05",
+     "subsection": "repo",
+     "subsection_label": "Repo GitHub",
+     "title": "Agent-Reach: il tuo agente legge social e web da un solo comando",
+     "summary": "Agent-Reach permette a un agente AI di leggere e cercare su Twitter, Reddit, YouTube, GitHub e altre piattaforme con un unico strumento da terminale, senza pagare API. È open source e si installa in locale.",
+     "key_points": [
+      "Cosa fa: ricerca e lettura su Twitter, Reddit, YouTube, Bilibili, XiaoHongShu.",
+      "Come si prova: installazione locale in Claude Code, Codex o Cursor, dal README.",
+      "Costo: nessuna tariffa API, licenza MIT; esiste anche una versione cloud.",
+      "127.286 stelle su GitHub; README principale in cinese, disponibile anche in inglese."
+     ],
+     "why": "Utile per ricerche di mercato e idee contenuto per i clienti; prima controlla i termini d'uso delle piattaforme.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle, date e licenza verificate su GitHub; le funzioni sono dichiarate dagli autori, non provate.",
+     "importance": 1,
+     "short_hook": "Dai gli occhi al tuo agente AI. Senza pagare API.",
+     "primary_url": "https://github.com/Panniantong/Agent-Reach",
+     "sources": [
+      {
+       "name": "GitHub Trending",
+       "title": "Panniantong/Agent-Reach",
+       "url": "https://github.com/Panniantong/Agent-Reach",
+       "official": false,
+       "kind": "repo",
+       "item_id": "de427e78f1c2",
+       "meta": {
+        "stars": 127286,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-28-04",
+     "subsection": "skill",
+     "subsection_label": "Skill e plugin per Claude",
+     "title": "Immersive Section: da un'immagine a una sezione web 3D",
+     "summary": "Carichi un'immagine di riferimento, descrivi cosa succede quando si scorre la pagina e l'AI crea una sezione di sito in 3D, in un unico file index.html. È una skill nuova, segnalata da una sola fonte.",
+     "key_points": [
+      "Cosa fa: trasforma immagine e descrizione in una sezione 3D a scorrimento.",
+      "Come si prova: allega SKILL.md in chat, oppure carica la skill in Claude.",
+      "Costo: gratis; serve un assistente AI, le Skills dipendono dal piano.",
+      "Limite: circa 320 stelle, segnale di popolarità ancora piccolo."
+     ],
+     "why": "Effetto visivo facile da mostrare in uno Short e da proporre a un cliente per il suo sito.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle e date verificate su GitHub; le funzioni sono dichiarate dall'autore, non ancora provate.",
+     "importance": 2,
+     "short_hook": "Da una foto a un sito 3D che si muove scorrendo.",
+     "primary_url": "https://github.com/DanteboIz420/immersive-section-skill",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "Immersive Section: da un'immagine a una sezione web 3D a scorrimento",
+       "url": "https://github.com/DanteboIz420/immersive-section-skill",
+       "official": false,
+       "kind": "repo",
+       "item_id": "588650a8678a",
+       "meta": {
+        "stars": 320,
+        "stars_verified": true,
+        "license": "NOASSERTION"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-28-06",
+     "subsection": "repo",
+     "subsection_label": "Repo GitHub",
+     "title": "Bungee: l'agente desktop che può annullare quello che ha fatto",
+     "summary": "Bungee è un agente open source per macOS e Linux: gli dici a voce o per iscritto il lavoro, lui clicca e scrive nelle tue app mentre guardi. Registra ogni passaggio e permette di tornare indietro.",
+     "key_points": [
+      "Cosa fa: esegue compiti nelle app, con modello locale o cloud.",
+      "Come si prova: pacchetto npm bungee-irci, Node 22 o successivo.",
+      "Costo: codice gratuito (Apache-2.0); i modelli cloud richiedono la tua chiave.",
+      "Limite: prima versione 1.0.0; richiede Mac Apple silicon o Linux X11."
+     ],
+     "why": "Il tasto «torna indietro» è un buon argomento per mostrare l'automazione a chi teme che l'AI combini guai.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle, date e licenza verificate su GitHub; test e funzioni (107 compiti su 118) sono dichiarati dall'autore.",
+     "importance": 2,
+     "short_hook": "Questa AI usa il tuo computer, e puoi annullare tutto.",
+     "primary_url": "https://github.com/sherwinvishesh/bungee",
+     "sources": [
+      {
+       "name": "GitHub",
+       "title": "sherwinvishesh/bungee",
+       "url": "https://github.com/sherwinvishesh/bungee",
+       "official": false,
+       "kind": "repo",
+       "item_id": "f8deb5f94337",
+       "meta": {
+        "stars": 228,
+        "stars_verified": true,
+        "license": "Apache-2.0"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-28-07",
+     "subsection": "skill",
+     "subsection_label": "Skill e plugin per Claude",
+     "title": "Iris: 17 skill per trasformare tabelle in grafici e infografiche",
+     "summary": "Iris è un pacchetto di skill che trasforma tabelle di dati in grafici e infografiche curate e controlla che i colori siano leggibili anche da chi è daltonico. Nasce per la ricerca scientifica.",
+     "key_points": [
+      "Cosa fa: crea figure e infografiche partendo dai tuoi dati.",
+      "Come si prova: in Claude Code «/plugin marketplace add JLSteenwyk/iris», poi installa.",
+      "Costo: gratis, licenza MIT; serve un assistente AI compatibile.",
+      "Limite: per i grafici in Python serve la versione 3.12 o successiva."
+     ],
+     "why": "Ti aiuta a fare report per i clienti e infografiche per caroselli partendo da numeri grezzi.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle, date e licenza verificate su GitHub; le funzioni sono dichiarate dall'autore, non provate.",
+     "importance": 3,
+     "short_hook": "Da una tabella noiosa a un'infografica curata, gratis.",
+     "primary_url": "https://github.com/JLSteenwyk/iris",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "Iris: dalle tabelle a grafici e infografiche curate",
+       "url": "https://github.com/JLSteenwyk/iris",
+       "official": false,
+       "kind": "repo",
+       "item_id": "4a06dae7d08f",
+       "meta": {
+        "stars": 294,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "collected": 28,
+  "stories": 9,
+  "discarded": 19,
+  "dropped_broken_links": [],
+  "source_errors": [
+   {
+    "source": "yt-giovannibeggiato",
+    "section": "creators",
+    "new": 0,
+    "baseline": false,
+    "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/videos.xml?channel_id=UCQbrJm-05Er6plcuNoVhuOw'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+    "secs": 0.5
+   },
+   {
+    "source": "yt-coco-satoru",
+    "section": "creators",
+    "new": 0,
+    "baseline": false,
+    "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/videos.xml?channel_id=UCcT3YpOH8BaU_LaFbmipGWg'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+    "secs": 0.3
+   },
+   {
+    "source": "yt-riccardobellicontarini",
+    "section": "creators",
+    "new": 0,
+    "baseline": false,
+    "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/videos.xml?channel_id=UC1e1Xt2nsUy9lqP_R7ES5yA'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+    "secs": 0.7
+   }
+  ],
+  "window_hours": 26,
+  "model": "sonnet",
+  "checks": {
+   "links_tested": 9,
+   "links_ok": 8,
+   "links_unverifiable": 1,
+   "repos_verified": 5,
+   "badges": {
+    "ufficiale": 2,
+    "da_verificare": 2,
+    "dal_repo": 5
+   },
+   "write_attempts": 1
+  },
+  "claude": {
+   "selezione": {
+    "secs": 8.9,
+    "turns": 2,
+    "input_tokens": 15076,
+    "cache_read_tokens": 0,
+    "output_tokens": 1328,
+    "equivalent_api_usd": 0.07358
+   },
+   "scrittura": {
+    "secs": 27.2,
+    "turns": 2,
+    "input_tokens": 17245,
+    "cache_read_tokens": 0,
+    "output_tokens": 4529,
+    "equivalent_api_usd": 0.114266,
+    "attempts": 1
+   },
+   "scelte": {
+    "secs": 11.9,
+    "turns": 2,
+    "input_tokens": 14951,
+    "cache_read_tokens": 0,
+    "output_tokens": 1628,
+    "equivalent_api_usd": 0.07608000000000001
+   }
+  }
+ }
+}
