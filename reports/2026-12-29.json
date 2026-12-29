@@ -1,0 +1,470 @@
+{
+ "title": "Report automatico notizie e aggiornamenti AI",
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29T03:49:39.704019+00:00",
+ "reading_minutes": 5,
+ "in_breve": [
+  "Anthropic ha rimosso da Claude Desktop un test antifrode che raccoglieva dati sul dispositivo: aggiorna l'app alla versione più recente.",
+  "I modelli Higgsfield Unlimited ora funzionano via MCP in Claude, Cowork e ChatGPT, ma non in Claude Code né nella CLI.",
+  "not-just-x è una nuova skill open source contro i testi \"da AI\": supporta inglese, indonesiano e cinese mandarino, non l'italiano."
+ ],
+ "picks": {
+  "linkedin": {
+   "item_id": "2026-12-29-07",
+   "score": 6,
+   "target": "Titolari di studi e agenzie di servizi che seguono clienti al telefono",
+   "pain": "Dopo la telefonata le promesse restano in testa o su un foglietto: le scadenze saltano e del lavoro fatto non finisce in fattura.",
+   "angle": "Le promesse fatte al telefono si perdono. Conjuro le trasforma in attività assegnate e voci in fattura, chiedendo conferma. Domani controlla l'ultima chiamata: ogni impegno ha un responsabile? Un sistema su misura può seguire lo stesso flusso.",
+   "hook": "Conjuro trasforma le chiamate coi clienti in attività e voci di fattura.\nTu dici «te lo mando domani», riattacchi: chi se lo segna?",
+   "why": "Tocca chiamate, cose dimenticate e fatturazione, problemi concreti per studi e freelance. Si aggancia al pilastro PMI, anche se manca un risultato misurato.",
+   "caveat": "Fonte unica non ufficiale. Prima di pubblicare controlla su conjuro.app funzioni, prezzo (da 15 $ ogni 4 settimane, 2 progetti, più crediti AI a consumo) e prova di 13 giorni. Provalo con una chiamata in italiano: il supporto alla lingua non è indicato. Verifica consenso alla registrazione e privacy. Non presentarlo come testato da te. Il post è in variante A (notizia in prima riga, scena nella seconda), da pubblicare tra le 9 e le 12 con un'immagine singola.",
+   "alternatives": [
+    {
+     "item_id": "2026-12-29-08",
+     "reason": "Caso concreto su tempo perso, ma promuove il lavoro di un altro e manca di numeri.",
+     "title": "Martes AI porta Claude Code nel team di One More Time Podcast"
+    },
+    {
+     "item_id": "2026-12-29-01",
+     "reason": "Fonte ufficiale e spunto su cosa chiedere sulla privacy, ma dolore meno sentito.",
+     "title": "Claude Desktop: Anthropic ritira il test antifrode che leggeva il dispositivo"
+    }
+   ],
+   "title": "Conjuro: dalla chiamata col cliente ad attività e fatture",
+   "badge": "da_verificare",
+   "section": "virali"
+  },
+  "short": {
+   "item_id": "2026-12-29-05",
+   "score": 8,
+   "hook": "Fai uno scarabocchio e diventa un filmino in plastilina.",
+   "why": "Il risultato si capisce subito, si prova gratis nel browser e il link invoglia a commentare.",
+   "title": "claymation: il tuo disegno diventa un filmino in plastilina",
+   "badge": "dal_repo",
+   "section": "virali"
+  }
+ },
+ "sections": [
+  {
+   "id": "claude",
+   "title": "Universo Claude",
+   "items": [
+    {
+     "id": "2026-12-29-01",
+     "subsection": "chat",
+     "subsection_label": "Chat (app claude.ai)",
+     "title": "Claude Desktop: Anthropic ritira il test antifrode che leggeva il dispositivo",
+     "summary": "Anthropic ha disattivato un test antifrode in Claude Desktop, attivo su meno del 10% degli account Free, Pro, Max e Ultra. Raccoglieva dati su hardware, sicurezza e rete, non chat o documenti. I dati verranno cancellati; aggiornando l'app si rimuove il codice.",
+     "key_points": [
+      "Test dal 15 al 27 dicembre; esclusi Team, Enterprise, API e Claude Code.",
+      "Versione stabile senza il codice: 20.3155.2; Linux con apt va aggiornato a mano.",
+      "Raccolti anche ID macchina e seriali (con hash), stato del disco, VPN o proxy.",
+      "Script indipendente su GitHub controlla i log locali: nessuna traccia non è prova."
+     ],
+     "why": "Aggiorna subito l'app e usa il caso per spiegare ai clienti cosa chiedere sulla privacy degli strumenti AI.",
+     "badge": "ufficiale",
+     "badge_note": "Confermato dalla pagina di supporto Anthropic. Per le date vale il dato ufficiale (15-27 dicembre); lo script indipendente indica versioni distribuite fino al 28.",
+     "importance": 1,
+     "primary_url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+     "sources": [
+      {
+       "name": "support.claude.com (via Hacker News)",
+       "title": "Removing a fraud prevention test from Claude",
+       "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+       "official": true,
+       "kind": "article",
+       "item_id": "fa266a017461",
+       "meta": {
+        "points": 124,
+        "comments": "https://news.ycombinator.com/item?id=51097445"
+       },
+       "link": "ok"
+      },
+      {
+       "name": "Hacker News",
+       "title": "Check if Claude Desktop's hidden device check ran on your computer",
+       "url": "https://github.com/LayoutXML/Umber-Finch-check",
+       "official": false,
+       "kind": "article",
+       "item_id": "f5ef877b18f3",
+       "meta": {
+        "points": 766,
+        "comments": "https://news.ycombinator.com/item?id=51093851",
+        "stars": 173,
+        "stars_verified": true,
+        "license": ""
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "higgsfield",
+   "title": "Higgsfield",
+   "items": [
+    {
+     "id": "2026-12-29-02",
+     "subsection": "",
+     "subsection_label": "",
+     "title": "Higgsfield Unlimited ora funziona via MCP in Claude e ChatGPT",
+     "summary": "Modelli Unlimited e generazioni gratuite di Higgsfield si usano ora anche via MCP in Claude, Cowork e ChatGPT, alle stesse condizioni del sito. Puoi scrivere lo script e provare le immagini nella stessa chat, a zero crediti se l'offerta copre modello e impostazioni.",
+     "key_points": [
+      "Connettore: https://mcp.higgsfield.ai/mcp, senza chiave API; Cowork richiede Claude a pagamento.",
+      "Non vale in Claude Code, Higgsfield CLI, Canvas o Supercomputer.",
+      "Fuori dall'offerta (es. 4K con piano 2K) si consumano crediti.",
+      "Chiedere di attendere l'approvazione non imposta un tetto di spesa."
+     ],
+     "why": "Puoi testare inquadrature per le ads dei clienti in chat; se generi immagini da CLI, lì l'Unlimited non vale.",
+     "badge": "ufficiale",
+     "badge_note": "Annuncio sul blog ufficiale di Higgsfield; la copertura dipende dalla tua offerta, da controllare nell'account.",
+     "importance": 1,
+     "primary_url": "https://higgsfield.ai/blog/higgsfield-unlimited-models-mcp",
+     "sources": [
+      {
+       "name": "Blog Higgsfield",
+       "title": "How to Use Higgsfield Unlimited Models Through MCP",
+       "url": "https://higgsfield.ai/blog/higgsfield-unlimited-models-mcp",
+       "official": true,
+       "kind": "article",
+       "item_id": "d511866fcc38",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "elevenlabs",
+   "title": "ElevenLabs",
+   "items": []
+  },
+  {
+   "id": "creators",
+   "title": "Dai creator che seguo",
+   "items": [
+    {
+     "id": "2026-12-29-03",
+     "subsection": "Nick Saraev",
+     "subsection_label": "Nick Saraev",
+     "title": "Nick Saraev: corso gratuito per il primo progetto AI da 2.000 dollari",
+     "summary": "Nick Saraev ha pubblicato un corso gratuito che, secondo lui, porta da zero a un primo progetto AI da 2.000 dollari in 30 giorni, anche senza aver mai costruito automazioni. È la promessa di un creator, non verificata.",
+     "key_points": [
+      "Cinque sezioni: lezioni base, errori, primi passi, miglioramenti, abitudini.",
+      "Include un caso studio: da 40.000 dollari di perdite a 18.000 di guadagni.",
+      "Per il primo cliente lui consiglia di partire dalla sezione 3."
+     ],
+     "why": "Puoi studiare come trovare il primo cliente dell'agenzia e osservare come Saraev costruisce la sua offerta gratuita.",
+     "badge": "da_verificare",
+     "badge_note": "Unica fonte: il post LinkedIn del creator. Tempi e guadagni sono sue affermazioni.",
+     "importance": 2,
+     "primary_url": "https://www.linkedin.com/posts/nick-saraev_i-created-a-free-course-that-takes-you-from-activity-7543322398599626752-zutP",
+     "sources": [
+      {
+       "name": "LinkedIn · Nick Saraev",
+       "title": "Nick Saraev: I created a free course that takes you from zero to your first $2,000 AI project…",
+       "url": "https://www.linkedin.com/posts/nick-saraev_i-created-a-free-course-that-takes-you-from-activity-7543322398599626752-zutP",
+       "official": false,
+       "kind": "post",
+       "item_id": "c442143a4876",
+       "meta": {
+        "creator": "Nick Saraev"
+       },
+       "link": "non_verificabile"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-29-08",
+     "subsection": "Martes AI",
+     "subsection_label": "Martes AI",
+     "title": "Martes AI porta Claude Code nel team di One More Time Podcast",
+     "summary": "Martes AI racconta di aver fatto due giornate di formazione su Claude Code al team del podcast di Luca Casadei, dopo un \"Agentic Audit\" per capire dove andava il tempo. Ognuno ha costruito un Second Brain collegato agli strumenti del team.",
+     "key_points": [
+      "Attività emerse: scouting ospiti, timecode ricopiati a mano, stati sparsi.",
+      "Le storie degli ospiti restano in mano al team, l'AI lavora attorno.",
+      "Il caso studio completo è annunciato a breve."
+     ],
+     "why": "Il percorso audit, formazione e Second Brain è un modello di offerta che puoi adattare ai tuoi clienti.",
+     "badge": "da_verificare",
+     "badge_note": "Unica fonte: il post LinkedIn di Martes AI, che racconta il proprio lavoro.",
+     "importance": 3,
+     "primary_url": "https://www.linkedin.com/posts/martes-ai_abbiamo-portato-lai-dentro-one-more-time-activity-7543277108253335553-nW2R",
+     "sources": [
+      {
+       "name": "LinkedIn · Martes AI",
+       "title": "Martes AI: Abbiamo portato l'AI dentro ONE MORE TIME PODCAST 🤝 One More Time è il podcast d…",
+       "url": "https://www.linkedin.com/posts/martes-ai_abbiamo-portato-lai-dentro-one-more-time-activity-7543277108253335553-nW2R",
+       "official": false,
+       "kind": "post",
+       "item_id": "5e829e52e243",
+       "meta": {
+        "creator": "Martes AI"
+       },
+       "link": "non_verificabile"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github",
+   "title": "GitHub: repo e skill per la mia agenzia",
+   "items": [
+    {
+     "id": "2026-12-29-04",
+     "subsection": "social",
+     "subsection_label": "Social e contenuti (IG, TikTok, FB, YouTube, LinkedIn)",
+     "title": "not-just-x: skill open source per togliere il tono \"da AI\" ai testi",
+     "summary": "Una nuova skill, anche plugin per Claude Code, individua le abitudini che fanno sembrare un testo scritto da una macchina, le spiega e riscrive mantenendo i fatti. Se manca un'informazione, lascia uno spazio da compilare invece di inventarla.",
+     "key_points": [
+      "637 stelle, licenza MIT, creata il 28 dicembre.",
+      "Lingue: inglese, indonesiano e mandarino (beta); l'italiano non è indicato.",
+      "File Markdown e piccoli script Node 20+, senza dipendenze."
+     ],
+     "why": "Studiane le regole per migliorare i tuoi prompt di post e caroselli, adattandole all'italiano.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle, date e licenza verificate su GitHub; l'efficacia è dichiarata dall'autore e non è stata provata.",
+     "importance": 2,
+     "primary_url": "https://github.com/farrashaykar/not-just-x",
+     "sources": [
+      {
+       "name": "GitHub",
+       "title": "farrashaykar/not-just-x",
+       "url": "https://github.com/farrashaykar/not-just-x",
+       "official": false,
+       "kind": "repo",
+       "item_id": "2d815ef9610d",
+       "meta": {
+        "stars": 637,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "virali",
+   "title": "Da provare: repo, skill e tool virali (idee per gli Shorts)",
+   "items": [
+    {
+     "id": "2026-12-29-05",
+     "subsection": "repo",
+     "subsection_label": "Repo GitHub",
+     "title": "claymation: il tuo disegno diventa un filmino in plastilina",
+     "summary": "Disegni qualcosa nel browser e ottieni una scena animata in stile plastilina da scaricare o condividere. Con Claude Code puoi anche descrivere la scena a parole: le forme le crea il codice, non un'AI video.",
+     "key_points": [
+      "Cosa fa: trasforma disegni o descrizioni in brevi animazioni in plastilina.",
+      "Come si prova: apri fournarin.github.io/claymation, disegna, scegli «Keep it», scarica.",
+      "Con Claude Code: «npx skills add fournarin/claymation», servono Node 22.20+ e ffmpeg.",
+      "Costo: gratis, licenza MIT; 1.122 stelle su GitHub."
+     ],
+     "why": "Effetto visivo immediato per Shorts e post: chi ti segue può provarlo anche dal telefono.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle e licenza verificate su GitHub; i 688 punti su Hacker News arrivano dalla ricerca web. Funzioni non provate.",
+     "importance": 2,
+     "short_hook": "Fai uno scarabocchio e diventa un cartone di plastilina. Gratis.",
+     "primary_url": "https://github.com/fournarin/claymation",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "claymation: dal tuo disegno a un filmino in plastilina",
+       "url": "https://github.com/fournarin/claymation",
+       "official": false,
+       "kind": "repo",
+       "item_id": "69b0e0a11ba7",
+       "meta": {
+        "stars": 1122,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-29-06",
+     "subsection": "repo",
+     "subsection_label": "Repo GitHub",
+     "title": "Stem Fission di Meta: separa voce e strumenti di una canzone",
+     "summary": "Meta ha un nuovo modello open source che divide un brano in voce, batteria, basso e altri strumenti, e può togliere il riverbero dalla voce isolata. Si usa da terminale: la ricerca non ha trovato una demo online.",
+     "key_points": [
+      "Cosa fa: da un file audio crea tracce separate, anche voce senza riverbero.",
+      "Come si prova: «uv tool install --python 3.12 git+https://github.com/facebookresearch/stem-fission».",
+      "Poi «stem-fission canzone.wav»; servono Python 3.11+, meglio una GPU.",
+      "Costo: gratis, licenza MIT; 122 stelle su GitHub."
+     ],
+     "why": "Utile per montaggi video e Shorts quando devi isolare una voce o ricavare una base.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle e licenza verificate su GitHub; funzioni non provate, i 78 punti Show HN vengono dalla ricerca web.",
+     "importance": 2,
+     "short_hook": "Togli la voce da qualsiasi canzone, gratis, sul tuo computer.",
+     "primary_url": "https://github.com/facebookresearch/stem-fission",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "Stem Fission (Meta): separa voce e strumenti di una canzone",
+       "url": "https://github.com/facebookresearch/stem-fission",
+       "official": false,
+       "kind": "repo",
+       "item_id": "ca444722a931",
+       "meta": {
+        "stars": 122,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-29-07",
+     "subsection": "connettori",
+     "subsection_label": "Connettori e MCP",
+     "title": "Conjuro: dalla chiamata col cliente ad attività e fatture",
+     "summary": "Conjuro registra le chiamate con i clienti, trasforma ogni promessa in un'attività con un responsabile e aggiunge il lavoro fatto alle fatture. Si collega a Claude e Codex tramite MCP e chiede conferma prima di modificare.",
+     "key_points": [
+      "Cosa fa: da chiamata registrata ad attività assegnate e voci in fattura.",
+      "Come si prova: su conjuro.app «Start your 13-day free trial», senza carta.",
+      "Costo: dopo la prova, da 15 $ ogni 4 settimane (2 progetti).",
+      "Limite: i crediti AI si pagano a consumo."
+     ],
+     "why": "È un flusso chiamata-attività-fattura che puoi usare nell'agenzia o replicare come automazione per un cliente.",
+     "badge": "da_verificare",
+     "badge_note": "Informazioni dalla ricerca web sul prodotto, non provate; i voti su Product Hunt (182) sono provvisori.",
+     "importance": 2,
+     "short_hook": "Finisci la call e le cose promesse diventano attività e fatture.",
+     "primary_url": "https://conjuro.app/",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "Conjuro: dalla chiamata col cliente ad attività e fatture",
+       "url": "https://conjuro.app/",
+       "official": false,
+       "kind": "tool",
+       "item_id": "260dd12c52ce",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-29-09",
+     "subsection": "app",
+     "subsection_label": "App e tool AI",
+     "title": "notclass: il tutor AI su lavagna che non dà subito la risposta",
+     "summary": "Parli o scrivi e l'AI disegna accanto a te su una lavagna condivisa, un passo alla volta, fermandosi prima della soluzione. Può lavorare anche sui tuoi PDF, come appunti o articoli.",
+     "key_points": [
+      "Cosa fa: guida il ragionamento disegnando, senza consegnarti la soluzione.",
+      "Come si prova: notclass.com da computer o tablet, «Open a board».",
+      "Costo: si inizia gratis senza carta; piani da 100 $ al mese."
+     ],
+     "why": "Interessa a studenti e genitori, e puoi usarlo tu per studiare concetti AI dai tuoi PDF.",
+     "badge": "da_verificare",
+     "badge_note": "Dati dalla ricerca web, prodotto non provato; 98 voti su Product Hunt in classifica provvisoria.",
+     "importance": 3,
+     "short_hook": "Questa AI si rifiuta di darti la risposta. Ed è meglio.",
+     "primary_url": "https://notclass.com/",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "notclass: il tutor AI su lavagna che non ti dà la risposta",
+       "url": "https://notclass.com/",
+       "official": false,
+       "kind": "tool",
+       "item_id": "185c4be8752c",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "collected": 21,
+  "stories": 9,
+  "discarded": 11,
+  "dropped_broken_links": [],
+  "source_errors": [
+   {
+    "source": "yt-giovannibeggiato",
+    "section": "creators",
+    "new": 0,
+    "baseline": false,
+    "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/videos.xml?channel_id=UCQbrJm-05Er6plcuNoVhuOw'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+    "secs": 0.4
+   },
+   {
+    "source": "yt-coco-satoru",
+    "section": "creators",
+    "new": 0,
+    "baseline": false,
+    "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/videos.xml?channel_id=UCcT3YpOH8BaU_LaFbmipGWg'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+    "secs": 0.3
+   },
+   {
+    "source": "yt-riccardobellicontarini",
+    "section": "creators",
+    "new": 0,
+    "baseline": false,
+    "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/videos.xml?channel_id=UC1e1Xt2nsUy9lqP_R7ES5yA'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+    "secs": 0.3
+   },
+   {
+    "source": "yt-nicksaraev",
+    "section": "creators",
+    "new": 0,
+    "baseline": false,
+    "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/videos.xml?channel_id=UCbo-KbSjJDG6JWQ_MTZ_rNA'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+    "secs": 0.3
+   }
+  ],
+  "window_hours": 26,
+  "model": "sonnet",
+  "checks": {
+   "links_tested": 10,
+   "links_ok": 8,
+   "links_unverifiable": 2,
+   "repos_verified": 4,
+   "badges": {
+    "ufficiale": 2,
+    "da_verificare": 4,
+    "dal_repo": 3
+   },
+   "write_attempts": 1
+  },
+  "claude": {
+   "selezione": {
+    "secs": 9.1,
+    "turns": 2,
+    "input_tokens": 14806,
+    "cache_read_tokens": 0,
+    "output_tokens": 1395,
+    "equivalent_api_usd": 0.07317
+   },
+   "scrittura": {
+    "secs": 27.4,
+    "turns": 2,
+    "input_tokens": 16850,
+    "cache_read_tokens": 0,
+    "output_tokens": 4722,
+    "equivalent_api_usd": 0.114616,
+    "attempts": 1
+   },
+   "scelte": {
+    "secs": 10.8,
+    "turns": 2,
+    "input_tokens": 15080,
+    "cache_read_tokens": 0,
+    "output_tokens": 1531,
+    "equivalent_api_usd": 0.075626
+   }
+  }
+ }
+}
