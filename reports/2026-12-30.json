@@ -1,0 +1,520 @@
+{
+ "title": "Report automatico notizie e aggiornamenti AI",
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30T05:34:56.290948+00:00",
+ "reading_minutes": 5,
+ "in_breve": [
+  "Secondo The Verge, Anthropic ha rimosso da Claude Desktop un modulo non dichiarato che raccoglieva dati sui dispositivi: aggiorna l'app.",
+  "raea permette a Claude Code o Codex di creare video e pubblicità sul tuo computer, gratis e senza account secondo gli autori.",
+  "Impeccable aggiunge al tuo agente comandi di design, revisione e controllo per evitare pagine web dall'aspetto generico."
+ ],
+ "picks": {
+  "linkedin": {
+   "item_id": "2026-12-30-06",
+   "score": 6,
+   "target": "Titolari di PMI con 10-20 persone che ricopiano dati a mano",
+   "pain": "Ore pagate ogni settimana per scrivere email simili, passare dati dai PDF al gestionale e copiare numeri in Excel.",
+   "angle": "Prima di comprare l'AI più potente, elenca domani le attività ripetitive e quante ore costano. Poi un sistema su misura può affidarle a modelli economici, lasciando quelli di frontiera alle decisioni che contano.",
+   "hook": "Email, PDF, Excel: per Riccardo Belli Contarini bastano modelli AI economici.\nE tu la sera ricopi ancora dati a mano?",
+   "why": "È l'unica di oggi che parla di ore e costi del lavoro ripetitivo, con esempi riconoscibili. Si aggancia al pilastro PMI, ma manca un caso misurato.",
+   "caveat": "È l'opinione di un solo creator. Verifica la fonte originale della frase del CEO di IBM (95% del lavoro, fino a 40 volte meno costoso) o non citarla. Non presentarla come risparmio garantito. Controlla dove vengono trattati i dati prima di proporre un modello per documenti aziendali. Hook in variante A (notizia) dell'esperimento. Pubblica tra le 9 e le 12 con immagine singola.",
+   "alternatives": [
+    {
+     "item_id": "2026-12-30-11",
+     "reason": "Spunto di posizionamento su cosa resta raro, ma opinione unita a pubblicità.",
+     "title": "Nick Saraev: stipendi in calo dove l'AI rende il lavoro meno raro"
+    },
+    {
+     "item_id": "2026-12-30-02",
+     "reason": "Varianti di annunci video: concreto per il marketing, però non ancora provato.",
+     "title": "raea: il tuo agente AI crea video e pubblicità sul tuo computer"
+    }
+   ],
+   "title": "Riccardo Belli Contarini: open source per il lavoro ripetitivo in azienda",
+   "badge": "da_verificare",
+   "section": "creators"
+  },
+  "short": {
+   "item_id": "2026-12-30-02",
+   "score": 7,
+   "hook": "Scrivi una frase e il tuo agente AI monta lo spot.",
+   "why": "Risultato visibile subito, gratis e senza account, con link da chiedere nei commenti. Serve però un agente già installato, che può costare: provalo prima.",
+   "title": "raea: il tuo agente AI crea video e pubblicità sul tuo computer",
+   "badge": "dal_repo",
+   "section": "virali"
+  }
+ },
+ "sections": [
+  {
+   "id": "claude",
+   "title": "Universo Claude",
+   "items": [
+    {
+     "id": "2026-12-30-01",
+     "subsection": "ecosistema",
+     "subsection_label": "Ecosistema a 360° — modelli, API, SDK, azienda",
+     "title": "Anthropic rimuove da Claude Desktop un modulo che analizzava i dispositivi",
+     "summary": "Secondo The Verge, Anthropic ha tolto il modulo non dichiarato \"Umber Finch\", che raccoglieva informazioni sui computer di alcuni utenti. L'azienda lo definisce un test antifrode, ora terminato, e dice che i dati raccolti sono in cancellazione. La fonte è una sola, non ufficiale.",
+     "key_points": [
+      "Test dal 15 al 27 dicembre su meno del 10% degli account.",
+      "Interessati account Free, Pro, Max e Ultra, secondo Anthropic.",
+      "Uno sviluppatore ha contato 153 query di sistema e 136 campi raccolti.",
+      "Aggiorna Claude Desktop per eliminare l'eventuale codice inattivo rimasto."
+     ],
+     "why": "Usi Claude ogni giorno: aggiorna l'app e preparati a rispondere ai clienti che chiedono cosa raccolgono gli strumenti AI.",
+     "badge": "da_verificare",
+     "badge_note": "Fonte unica: The Verge, segnalato su Hacker News. Cita una pagina di supporto Anthropic che non è tra le fonti lette.",
+     "importance": 1,
+     "primary_url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+     "sources": [
+      {
+       "name": "Hacker News",
+       "title": "Anthropic removes Claude feature that silently scanned your devices",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+       "official": false,
+       "kind": "article",
+       "item_id": "93bd9463b077",
+       "meta": {
+        "points": 641,
+        "comments": "https://news.ycombinator.com/item?id=51101985"
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "higgsfield",
+   "title": "Higgsfield",
+   "items": []
+  },
+  {
+   "id": "elevenlabs",
+   "title": "ElevenLabs",
+   "items": []
+  },
+  {
+   "id": "creators",
+   "title": "Dai creator che seguo",
+   "items": [
+    {
+     "id": "2026-12-30-06",
+     "subsection": "Riccardo Belli Contarini",
+     "subsection_label": "Riccardo Belli Contarini",
+     "title": "Riccardo Belli Contarini: open source per il lavoro ripetitivo in azienda",
+     "summary": "Secondo Riccardo, molte attività ripetitive si possono affidare a modelli open source economici come DeepSeek V4.1 Flash, lasciando i modelli di frontiera a codice, ricerca e decisioni strategiche. È l'opinione di un solo creator, da verificare.",
+     "key_points": [
+      "Cita il CEO di IBM: 95% del lavoro, fino a 40 volte meno costoso.",
+      "Esempi: email simili, dati dai PDF al gestionale, numeri da copiare in Excel.",
+      "La sua regola: modello di frontiera per il 20% di lavoro restante."
+     ],
+     "why": "È uno schema utile per proporre automazioni a un imprenditore: prima mappi le attività ripetitive, poi scegli il modello.",
+     "badge": "da_verificare",
+     "badge_note": "Solo il post del creator; le dichiarazioni attribuite ai CEO di IBM e CrowdStrike non sono verificate.",
+     "importance": 2,
+     "primary_url": "https://www.linkedin.com/posts/riccardobellicontarini_le-grandi-aziende-stanno-passando-a-unai-activity-7543624485220929536-yDyD",
+     "sources": [
+      {
+       "name": "LinkedIn · Riccardo Belli Contarini",
+       "title": "Riccardo Belli Contarini: Le grandi aziende stanno passando a un'AI open source più scarsa. E forse lo fan…",
+       "url": "https://www.linkedin.com/posts/riccardobellicontarini_le-grandi-aziende-stanno-passando-a-unai-activity-7543624485220929536-yDyD",
+       "official": false,
+       "kind": "post",
+       "item_id": "aafe0e380a23",
+       "meta": {
+        "creator": "Riccardo Belli Contarini"
+       },
+       "link": "non_verificabile"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-30-11",
+     "subsection": "Nick Saraev",
+     "subsection_label": "Nick Saraev",
+     "title": "Nick Saraev: stipendi in calo dove l'AI rende il lavoro meno raro",
+     "summary": "Secondo Nick Saraev, nei prossimi anni molti stipendi scenderanno perché gli agenti AI faranno parte del lavoro; conviene chiedersi cosa resterà difficile da trovare. È la sua opinione, unita a una promozione del corso Maker School.",
+     "key_points": [
+      "Esempio: i programmatori sono meno rari ora che l'AI scrive codice.",
+      "Promette il primo cliente in 90 giorni o rimborso: è pubblicità."
+     ],
+     "why": "La domanda \"cosa resta raro?\" ti aiuta a posizionare l'agenzia ed è uno spunto per un post.",
+     "badge": "da_verificare",
+     "badge_note": "Opinione di un solo creator, con link promozionale al suo programma.",
+     "importance": 3,
+     "primary_url": "https://www.linkedin.com/posts/nick-saraev_careers-that-still-pay-in-2028-activity-7543684757323202560-le7F",
+     "sources": [
+      {
+       "name": "LinkedIn · Nick Saraev",
+       "title": "Nick Saraev: Salaries are going to fall in a lot of careers over the next couple of years. Bu…",
+       "url": "https://www.linkedin.com/posts/nick-saraev_careers-that-still-pay-in-2028-activity-7543684757323202560-le7F",
+       "official": false,
+       "kind": "post",
+       "item_id": "40206871cd73",
+       "meta": {
+        "creator": "Nick Saraev"
+       },
+       "link": "non_verificabile"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github",
+   "title": "GitHub: repo e skill per la mia agenzia",
+   "items": [
+    {
+     "id": "2026-12-30-03",
+     "subsection": "design_web",
+     "subsection_label": "Design per siti e social",
+     "title": "Impeccable insegna il design al tuo agente di codice",
+     "summary": "Impeccable è un insieme di skill che aiuta l'agente a creare, migliorare e controllare interfacce web, evitando i soliti difetti dei siti generati dall'AI. Funziona con Claude Code, Codex, Copilot, Gemini CLI e altri, e rende soprattutto su pagine già esistenti.",
+     "key_points": [
+      "Installazione: `npx impeccable install`, poi `/impeccable init`; senza account.",
+      "Comandi `critique` e `audit` per usabilità, accessibilità, prestazioni e responsive.",
+      "63 regole automatiche segnalano i difetti, senza modello né chiave API.",
+      "133.217 stelle, licenza Apache-2.0."
+     ],
+     "why": "Per i siti dei clienti ti dà un controllo qualità ripetibile; il confronto prima e dopo è un buon contenuto.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle e licenza verificate su GitHub; le funzioni e il confronto visivo sono dichiarati dall'autore, non provati.",
+     "importance": 2,
+     "primary_url": "https://github.com/pbakaus/impeccable",
+     "sources": [
+      {
+       "name": "GitHub Trending",
+       "title": "pbakaus/impeccable",
+       "url": "https://github.com/pbakaus/impeccable",
+       "official": false,
+       "kind": "repo",
+       "item_id": "b3881fe4302c",
+       "meta": {
+        "stars": 133217,
+        "stars_verified": true,
+        "license": "Apache-2.0"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-30-04",
+     "subsection": "video",
+     "subsection_label": "Video editing e caroselli",
+     "title": "GFlow4AI: immagini e video con Google Flow pilotati dal tuo agente",
+     "summary": "È un'app Windows open source, in beta pubblica, che permette a Claude, ChatGPT, Cursor o altri agenti di generare immagini e video usando i tuoi account Google Flow. I risultati finiscono in una libreria sul tuo disco. Non è un prodotto ufficiale Google.",
+     "key_points": [
+      "Richiede Windows 10 o 11 e Google Chrome; agenti collegati via MCP o REST.",
+      "Non regala accesso né crediti Flow: usa il tuo account.",
+      "Google può limitare gli account che usano automazioni.",
+      "Installer non firmato; repo MIT creata il 29 dicembre, 2.080 stelle."
+     ],
+     "why": "Utile da studiare per automatizzare contenuti visivi, ma non usare l'account di un cliente: c'è rischio di limitazioni.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle, data e licenza verificate su GitHub; le funzioni sono dichiarate dall'autore, non provate.",
+     "importance": 2,
+     "primary_url": "https://github.com/andrew-babo/gflow4ai",
+     "sources": [
+      {
+       "name": "GitHub",
+       "title": "andrew-babo/gflow4ai",
+       "url": "https://github.com/andrew-babo/gflow4ai",
+       "official": false,
+       "kind": "repo",
+       "item_id": "de7690a9a5fd",
+       "meta": {
+        "stars": 2080,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-30-07",
+     "subsection": "claude",
+     "subsection_label": "Skill e tool per Claude",
+     "title": "Claudus, un editor desktop gratuito per Claude Code",
+     "summary": "Claudus è un'interfaccia grafica open source per Claude Code su Mac, Windows e Linux: mostra ogni passo, permette di controllare le modifiche e di seguire più agenti insieme. È un progetto indipendente, ancora in versione iniziale.",
+     "key_points": [
+      "Usa il Claude Code già installato; non è approvato da Anthropic.",
+      "Su Windows serve l'installazione nativa; l'installer non è ancora firmato.",
+      "310 stelle, licenza MIT."
+     ],
+     "why": "Può aiutarti a capire cosa fa l'agente e a mostrare il lavoro nei tuoi video, senza restare nel terminale.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle e licenza verificate su GitHub; le funzioni sono dichiarate dagli autori, non provate.",
+     "importance": 3,
+     "primary_url": "https://github.com/HHAKOBIAN/claudus",
+     "sources": [
+      {
+       "name": "GitHub",
+       "title": "HHAKOBIAN/claudus",
+       "url": "https://github.com/HHAKOBIAN/claudus",
+       "official": false,
+       "kind": "repo",
+       "item_id": "8e4bba935955",
+       "meta": {
+        "stars": 310,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-30-08",
+     "subsection": "agenti",
+     "subsection_label": "Agenti AI e agenti vocali",
+     "title": "RAGFlow in tendenza: motore open source per dare contesto agli agenti",
+     "summary": "RAGFlow, motore di ricerca sui documenti per modelli AI (RAG) che gli autori presentano come infrastruttura di contesto per agenti, è tra le repo in tendenza su GitHub, con 280 stelle in un giorno.",
+     "key_points": [
+      "96.813 stelle, licenza Apache-2.0, progetto nato a dicembre 2023.",
+      "Disponibile anche in versione cloud e come immagine Docker."
+     ],
+     "why": "Da studiare se un cliente vuole un assistente che risponda partendo dai documenti aziendali.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle e licenza verificate su GitHub; le funzioni sono descritte dagli autori, non provate.",
+     "importance": 3,
+     "primary_url": "https://github.com/infiniflow/ragflow",
+     "sources": [
+      {
+       "name": "GitHub Trending",
+       "title": "infiniflow/ragflow",
+       "url": "https://github.com/infiniflow/ragflow",
+       "official": false,
+       "kind": "repo",
+       "item_id": "376f3dbc24ae",
+       "meta": {
+        "stars": 96813,
+        "stars_verified": true,
+        "license": "Apache-2.0"
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "virali",
+   "title": "Da provare: repo, skill e tool virali (idee per gli Shorts)",
+   "items": [
+    {
+     "id": "2026-12-30-02",
+     "subsection": "repo",
+     "subsection_label": "Repo GitHub",
+     "title": "raea: il tuo agente AI crea video e pubblicità sul tuo computer",
+     "summary": "Descrivi cosa vuoi e Claude Code o Codex produce video, pubblicità, grafiche animate o piccoli giochi, renderizzati sul tuo computer. Puoi per esempio chiedere uno spot di 15 secondi con sottotitoli, in formato verticale e quadrato.",
+     "key_points": [
+      "Cosa fa: monta video, aggiunge sottotitoli e crea molte versioni di un annuncio.",
+      "Come si prova: Windows PowerShell, `irm https://raea.io/install.ps1 | iex`.",
+      "Costo: gratis e senza account; l'agente AI può costare a parte.",
+      "Limite: serve un agente già installato; su Mac solo Apple Silicon."
+     ],
+     "why": "Può far risparmiare tempo sulle varianti di annunci per un cliente, e mostra bene in video cosa fa un agente.",
+     "badge": "dal_repo",
+     "badge_note": "8.171 stelle e date verificate su GitHub; +295 oggi da GitHub Trending. Velocità e funzioni sono dichiarate dagli autori, non provate.",
+     "importance": 1,
+     "short_hook": "Descrivi uno spot e il tuo agente AI lo monta. Gratis.",
+     "primary_url": "https://github.com/shinyobjectz/raea",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "raea (Render Anything Engine)",
+       "url": "https://github.com/shinyobjectz/raea",
+       "official": false,
+       "kind": "repo",
+       "item_id": "7d66dc43dc34",
+       "meta": {
+        "stars": 8171,
+        "stars_verified": true,
+        "license": "NOASSERTION"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-30-05",
+     "subsection": "skill",
+     "subsection_label": "Skill e plugin per Claude",
+     "title": "Una skill fa creare a Claude brevi cartoni 2D con voce e labiale",
+     "summary": "Racconti un'idea e Claude prepara lo storyboard, propone il personaggio, anima i disegni e aggiunge voce, labiale e suoni. I disegni li fa lo strumento di immagini che scegli tu: non serve un modello video.",
+     "key_points": [
+      "Cosa fa: trasforma una frase in un cartone 2D di circa 15 secondi.",
+      "Come si prova: `/plugin marketplace add sanskarprajapati/claude-2D-animation`, poi `/plugin install 2d-animation@2d-animation`.",
+      "Costo: skill MIT, voce locale gratuita; le immagini possono essere a pagamento.",
+      "Limite: 30–45 immagini a clip; deboli movimenti ampi e ambienti dettagliati."
+     ],
+     "why": "Puoi creare mascotte animate per i contenuti di un cliente, e il risultato si presta bene a uno Short.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle, data e licenza verificate su GitHub. I voti 7,5–8 alle clip li hanno dati revisori AI, non persone.",
+     "importance": 2,
+     "short_hook": "Scrivi una frase e Claude ti fa un cartone animato.",
+     "primary_url": "https://github.com/sanskarprajapati/claude-2D-animation",
+     "sources": [
+      {
+       "name": "GitHub",
+       "title": "sanskarprajapati/claude-2D-animation",
+       "url": "https://github.com/sanskarprajapati/claude-2D-animation",
+       "official": false,
+       "kind": "repo",
+       "item_id": "b40e8debde2c",
+       "meta": {
+        "stars": 152,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-30-09",
+     "subsection": "app",
+     "subsection_label": "App e tool AI",
+     "title": "Nuko: motion design nel browser, pensato per l'AI",
+     "summary": "Su Product Hunt è comparso Nuko, descritto come uno strumento di motion design che funziona nel browser ed è adatto all'uso con l'AI; la fonte non dà altri dettagli.",
+     "key_points": [],
+     "why": "Da tenere d'occhio se cerchi modi rapidi per fare grafiche animate per i social dei clienti.",
+     "badge": "da_verificare",
+     "badge_note": "Solo la breve descrizione su Product Hunt; funzioni e prezzo non sono noti.",
+     "importance": 3,
+     "short_hook": "Animazioni nel browser, con l'aiuto dell'AI.",
+     "primary_url": "https://www.producthunt.com/products/nuko",
+     "sources": [
+      {
+       "name": "Product Hunt",
+       "title": "Nuko",
+       "url": "https://www.producthunt.com/products/nuko",
+       "official": false,
+       "kind": "article",
+       "item_id": "2dd6db0b2323",
+       "meta": {},
+       "link": "non_verificabile"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-30-10",
+     "subsection": "app",
+     "subsection_label": "App e tool AI",
+     "title": "Kanti TTS: una voce sintetica da 254 KB che gira nel browser",
+     "summary": "Kanti è una piccolissima voce artificiale open source che funziona sul tuo dispositivo, senza inviare il testo altrove. Scrivi una frase, la ascolti e scarichi l'audio. Parla solo inglese.",
+     "key_points": [
+      "Cosa fa: legge ad alta voce frasi in inglese, fino a 160 caratteri.",
+      "Come si prova: apri il sito, scrivi, ascolta e scarica il WAV.",
+      "Costo: gratis, codice e modello con licenza Apache 2.0.",
+      "Limite: solo inglese; qualità non ancora valutata con test di ascolto."
+     ],
+     "why": "Mostra che una voce AI può stare in pochissimo spazio e funzionare offline: buon tema per uno Short.",
+     "badge": "da_verificare",
+     "badge_note": "Fonte di fatto unica: il sito degli autori, via Show HN (216 punti) e ricerca web.",
+     "importance": 3,
+     "short_hook": "Questa voce AI pesa meno di una foto.",
+     "primary_url": "https://kantiai.com/",
+     "sources": [
+      {
+       "name": "Show HN",
+       "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+       "url": "https://kantiai.com/",
+       "official": false,
+       "kind": "article",
+       "item_id": "936b51ead967",
+       "meta": {
+        "points": 216,
+        "comments": "https://news.ycombinator.com/item?id=51104266"
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "collected": 26,
+  "stories": 11,
+  "discarded": 13,
+  "dropped_broken_links": [],
+  "source_errors": [
+   {
+    "source": "yt-giovannibeggiato",
+    "section": "creators",
+    "new": 0,
+    "baseline": false,
+    "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/videos.xml?channel_id=UCQbrJm-05Er6plcuNoVhuOw'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+    "secs": 0.3
+   },
+   {
+    "source": "yt-coco-satoru",
+    "section": "creators",
+    "new": 0,
+    "baseline": false,
+    "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/videos.xml?channel_id=UCcT3YpOH8BaU_LaFbmipGWg'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+    "secs": 0.3
+   },
+   {
+    "source": "yt-riccardobellicontarini",
+    "section": "creators",
+    "new": 0,
+    "baseline": false,
+    "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/videos.xml?channel_id=UC1e1Xt2nsUy9lqP_R7ES5yA'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+    "secs": 0.3
+   },
+   {
+    "source": "yt-nicksaraev",
+    "section": "creators",
+    "new": 0,
+    "baseline": false,
+    "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/videos.xml?channel_id=UCbo-KbSjJDG6JWQ_MTZ_rNA'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+    "secs": 0.3
+   }
+  ],
+  "window_hours": 28,
+  "model": "sonnet",
+  "checks": {
+   "links_tested": 11,
+   "links_ok": 8,
+   "links_unverifiable": 3,
+   "repos_verified": 6,
+   "badges": {
+    "da_verificare": 5,
+    "dal_repo": 6
+   },
+   "write_attempts": 1
+  },
+  "claude": {
+   "selezione": {
+    "secs": 9.7,
+    "turns": 2,
+    "input_tokens": 14881,
+    "cache_read_tokens": 0,
+    "output_tokens": 1435,
+    "equivalent_api_usd": 0.07387
+   },
+   "scrittura": {
+    "secs": 30.3,
+    "turns": 2,
+    "input_tokens": 21791,
+    "cache_read_tokens": 0,
+    "output_tokens": 5183,
+    "equivalent_api_usd": 0.13899,
+    "attempts": 1
+   },
+   "scelte": {
+    "secs": 11.5,
+    "turns": 2,
+    "input_tokens": 15613,
+    "cache_read_tokens": 0,
+    "output_tokens": 1686,
+    "equivalent_api_usd": 0.079308
+   }
+  }
+ }
+}
