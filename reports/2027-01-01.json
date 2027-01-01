@@ -1,0 +1,505 @@
+{
+ "title": "Report automatico notizie e aggiornamenti AI",
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T03:53:44.967710+00:00",
+ "reading_minutes": 5,
+ "in_breve": [
+  "Depositata il 30 dicembre una richiesta di class action contro Anthropic sulla privacy di Claude Desktop: per ora sono solo accuse.",
+  "Secondo Simon Willison, escono Grok 5 di SpaceX e River-1-Base, modello open weight da 2,66 trilioni di parametri.",
+  "Unsloth Creative Studio, app open source e gratuita, crea immagini, video, musica e voci direttamente sul tuo computer."
+ ],
+ "picks": {
+  "linkedin": {
+   "item_id": "2027-01-01-10",
+   "score": 6,
+   "target": "titolari di PMI con 10-20 persone che pagano abbonamenti AI",
+   "pain": "Paghi l'AI senza sapere quali lavori ripetitivi richiedono davvero il modello più potente e quali possono costare meno.",
+   "angle": "Parti dalla previsione, poi mostra il conto che manca: quali compiti ripeti, quale AI usi, quanto paghi. Domani fai l'elenco; un sistema su misura può smistare i compiti semplici su modelli open source.",
+   "hook": "Una previsione per il 2027: oltre metà dell'AI aziendale sarà open source.\nTu intanto paghi abbonamenti anche per riscrivere sempre le stesse email?",
+   "why": "È la notizia di oggi più legata a costi e lavoro ripetitivo, nel pilastro PMI. Voto contenuto: è una previsione, con una sola fonte.",
+   "caveat": "Presentala come previsione di Riccardo Belli Contarini, non come fatto. Prima di pubblicare verifica alla fonte i dati Databricks (dal 7% al 31%) e il taglio dei costi AT&T fino al 90%, e non prometterlo a una PMI. Hook in variante A (notizia) dell'esperimento in corso, che ha 0 post su 3.",
+   "alternatives": [
+    {
+     "item_id": "2027-01-01-01",
+     "reason": "Privacy: spunto per controllare i permessi delle app AI. Solo accuse, da verificare.",
+     "title": "Claude Desktop: depositata una richiesta di class action sulla privacy"
+    },
+    {
+     "item_id": "2027-01-01-04",
+     "reason": "Ritrovare fatture scansionate descrivendole è un caso concreto, ma ancora da provare.",
+     "title": "picgrep: cerca tra le foto del PC descrivendo cosa c'è dentro"
+    }
+   ],
+   "title": "Belli Contarini: nel 2027 oltre metà dell'AI aziendale sarà open source",
+   "badge": "da_verificare",
+   "section": "creators"
+  },
+  "short": {
+   "item_id": "2027-01-01-02",
+   "score": 7,
+   "hook": "Immagini, video e voci clonate gratis, direttamente sul tuo PC.",
+   "why": "Risultato visibile subito, gratis e confermato da più fonti. Limite da dire: download pesanti, e per i video serve un PC potente.",
+   "title": "Unsloth Creative Studio: immagini, video e voci creati sul tuo PC",
+   "badge": "confermata",
+   "section": "virali"
+  }
+ },
+ "sections": [
+  {
+   "id": "claude",
+   "title": "Universo Claude",
+   "items": [
+    {
+     "id": "2027-01-01-01",
+     "subsection": "ecosistema",
+     "subsection_label": "Ecosistema a 360° — modelli, API, SDK, azienda",
+     "title": "Claude Desktop: depositata una richiesta di class action sulla privacy",
+     "summary": "Il 30 dicembre 2026 è stata depositata negli Stati Uniti una causa contro Anthropic sulla privacy di Claude Desktop (Boswell v. Anthropic). Sono solo accuse: nessun giudice si è espresso e la class action non è certificata. La fonte è una sola.",
+     "key_points": [
+      "Tribunale federale del Distretto Nord della California, causa 3:26-cv-17205",
+      "Atto di 56 pagine",
+      "La fonte non riassume il contenuto specifico delle accuse",
+      "205 punti su Hacker News"
+     ],
+     "why": "Se proponi Claude Desktop a un cliente, segui il caso e controlla quali dati e permessi concede all'app.",
+     "badge": "da_verificare",
+     "badge_note": "Una sola fonte non ufficiale (annuncio sul sito hallattorneys.com, segnalato su Hacker News); le accuse non sono accertate.",
+     "importance": 1,
+     "primary_url": "https://www.hallattorneys.com/dockets/anthropic",
+     "sources": [
+      {
+       "name": "Hacker News",
+       "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
+       "url": "https://www.hallattorneys.com/dockets/anthropic",
+       "official": false,
+       "kind": "article",
+       "item_id": "543020926d3d",
+       "meta": {
+        "points": 205,
+        "comments": "https://news.ycombinator.com/item?id=51129158"
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "higgsfield",
+   "title": "Higgsfield",
+   "items": []
+  },
+  {
+   "id": "elevenlabs",
+   "title": "ElevenLabs",
+   "items": []
+  },
+  {
+   "id": "creators",
+   "title": "Dai creator che seguo",
+   "items": [
+    {
+     "id": "2027-01-01-10",
+     "subsection": "Riccardo Belli Contarini",
+     "subsection_label": "Riccardo Belli Contarini",
+     "title": "Belli Contarini: nel 2027 oltre metà dell'AI aziendale sarà open source",
+     "summary": "È una previsione di Riccardo Belli Contarini, non un fatto: secondo lui conviene usare modelli open source per il lavoro ripetitivo e quelli di frontiera per codice, ricerca e decisioni strategiche. Fonte unica.",
+     "key_points": [
+      "Cita Databricks: open source dal 7% a luglio al 31% a novembre",
+      "Secondo lui AT&T ha tagliato i costi AI fino al 90% instradando le richieste",
+      "Piccole aziende: abbonamenti per i compiti difficili, una macchina in ufficio per il resto"
+     ],
+     "why": "La divisione tra compiti semplici e difficili è un buon argomento per un post o una consulenza a una PMI.",
+     "badge": "da_verificare",
+     "badge_note": "Un solo creator; i dati Databricks e AT&T sono riportati da lui e non verificati qui.",
+     "importance": 3,
+     "primary_url": "https://www.linkedin.com/posts/riccardobellicontarini_previsione-numero-1-per-il-2027-pi%C3%B9-della-activity-7544439730260631552-ZYWi",
+     "sources": [
+      {
+       "name": "LinkedIn · Riccardo Belli Contarini",
+       "title": "Riccardo Belli Contarini: Previsione numero 1 per il 2027: più della metà dell'AI in azienda sarà open sou…",
+       "url": "https://www.linkedin.com/posts/riccardobellicontarini_previsione-numero-1-per-il-2027-pi%C3%B9-della-activity-7544439730260631552-ZYWi",
+       "official": false,
+       "kind": "post",
+       "item_id": "2fc50b4d5650",
+       "meta": {
+        "creator": "Riccardo Belli Contarini"
+       },
+       "link": "non_verificabile"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github",
+   "title": "GitHub: repo e skill per la mia agenzia",
+   "items": [
+    {
+     "id": "2027-01-01-03",
+     "subsection": "curatori",
+     "subsection_label": "Dai curatori (Hacker News, Simon Willison)",
+     "title": "Grok 5 e River-1-Base: due nuovi modelli a fine 2026",
+     "summary": "Secondo Simon Willison, SpaceX ha annunciato Grok 5 e la nuova River ha pubblicato River-1-Base, modello a pesi aperti. Per te cambia il quadro delle alternative: Grok 5 si avvicina ai migliori, River si può scaricare. Fonte unica.",
+     "key_points": [
+      "Grok 5: 1,8 trilioni di parametri; per Artificial Analysis vale 60, come Gemini 4 Neon",
+      "Grok 5 resta appena dietro i migliori modelli di OpenAI e Anthropic",
+      "River-1-Base: 2,66 trilioni di parametri (52,8 miliardi attivi), contesto 1M",
+      "River pesa 5,32 TB; i modelli derivati devono avere «River» nel nome"
+     ],
+     "why": "Ti aiuta ad aggiornare il confronto tra modelli da spiegare ai clienti e ci puoi fare un post di fine anno.",
+     "badge": "da_verificare",
+     "badge_note": "Una sola fonte (Simon Willison) che riporta gli annunci; i benchmark interni di SpaceX non sono verificati in modo indipendente.",
+     "importance": 1,
+     "primary_url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+     "sources": [
+      {
+       "name": "Simon Willison",
+       "title": "Grok 5 and River-1-Base",
+       "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+       "official": false,
+       "kind": "article",
+       "item_id": "3c8da843a2a4",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2027-01-01-05",
+     "subsection": "design_web",
+     "subsection_label": "Design per siti e social",
+     "title": "Unslop Dashboard: una skill per Claude che rifà il design delle dashboard",
+     "summary": "Yasir Noori ha pubblicato una skill che trasforma una dashboard generata con l'AI in una dall'aspetto curato, seguendo le regole di un suo progetto Figma. Le dai codice, uno screenshot o un frame Figma. È dichiarata dall'autore, non provata.",
+     "key_points": [
+      "Sistema in ordine spazi, colori, icone, caratteri e grafici",
+      "Si installa copiando la cartella in ~/.claude/skills o caricandola nell'app Claude",
+      "Adatta a dashboard e pannelli di amministrazione, non a pagine marketing",
+      "Gratis, licenza MIT, 354 stelle; mantiene il colore del tuo brand"
+     ],
+     "why": "Puoi usarla subito in Claude Code per rendere presentabili i gestionali e i pannelli dei clienti.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle e licenza verificate su GitHub; i risultati prima/dopo sono mostrati dall'autore, non provati.",
+     "importance": 2,
+     "primary_url": "https://github.com/yasirnoori/unslop-dashboard",
+     "sources": [
+      {
+       "name": "GitHub",
+       "title": "yasirnoori/unslop-dashboard",
+       "url": "https://github.com/yasirnoori/unslop-dashboard",
+       "official": false,
+       "kind": "repo",
+       "item_id": "e6f33e53171e",
+       "meta": {
+        "stars": 354,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2027-01-01-06",
+     "subsection": "claude",
+     "subsection_label": "Skill e tool per Claude",
+     "title": "Una lista di 138 server MCP remoti, controllati ogni settimana",
+     "summary": "Il repo awesome-remote-mcp-servers raccoglie server MCP ospitati dai fornitori: aggiungi l'indirizzo al tuo client AI, fai l'accesso se richiesto e non installi nulla. Per ciascuno indica endpoint, tipo di accesso e gestore.",
+     "key_points": [
+      "138 server, 45 senza bisogno di accesso",
+      "Il 28 dicembre 105 endpoint rispondevano come previsto",
+      "Categorie: codice, documentazione, design, vendite, pagamenti, marketing e altre",
+      "Licenza CC0-1.0, 216 stelle"
+     ],
+     "why": "È un catalogo pratico per collegare Claude agli strumenti che un cliente usa già, senza installazioni.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle e licenza verificate su GitHub; conteggi e controlli settimanali sono dichiarati dall'autore.",
+     "importance": 2,
+     "primary_url": "https://github.com/NHTanvir/awesome-remote-mcp-servers",
+     "sources": [
+      {
+       "name": "GitHub",
+       "title": "NHTanvir/awesome-remote-mcp-servers",
+       "url": "https://github.com/NHTanvir/awesome-remote-mcp-servers",
+       "official": false,
+       "kind": "repo",
+       "item_id": "319343712964",
+       "meta": {
+        "stars": 216,
+        "stars_verified": true,
+        "license": "CC0-1.0"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2027-01-01-07",
+     "subsection": "agenti",
+     "subsection_label": "Agenti AI e agenti vocali",
+     "title": "DeerFlow di ByteDance: agente open source per compiti lunghi",
+     "summary": "DeerFlow è una struttura open source che coordina sotto-agenti, memoria, ambienti isolati e skill per ricercare, programmare e creare, con lavori da minuti a ore. La versione 2.0 è riscritta da zero. È oggi in tendenza su GitHub.",
+     "key_points": [
+      "88.359 stelle, licenza MIT, 376 stelle oggi",
+      "Richiede Python 3.12+ e Node.js 22+",
+      "Si può affidare l'installazione a Claude Code o a un altro agente di codice"
+     ],
+     "why": "Ti mostra come è costruito un agente a lungo termine, utile da studiare prima di proporne uno a un cliente.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle e licenza verificate su GitHub; le capacità sono dichiarate dal progetto.",
+     "importance": 3,
+     "primary_url": "https://github.com/bytedance/deer-flow",
+     "sources": [
+      {
+       "name": "GitHub Trending",
+       "title": "bytedance/deer-flow",
+       "url": "https://github.com/bytedance/deer-flow",
+       "official": false,
+       "kind": "repo",
+       "item_id": "4d3cff465db5",
+       "meta": {
+        "stars": 88359,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2027-01-01-08",
+     "subsection": "agenti",
+     "subsection_label": "Agenti AI e agenti vocali",
+     "title": "MiniCPM-o 5.5: modello aperto che ascolta, guarda e parla mentre agisce",
+     "summary": "OpenBMB ha rilasciato MiniCPM-o 5.5, che elabora video e audio dal vivo mentre parla, ragiona e usa strumenti. In pratica continua a conversare anche mentre esegue un'azione. Il progetto lo presenta come il primo al mondo di questo tipo.",
+     "key_points": [
+      "Pesi e guide di installazione pubblicati il 29 dicembre 2026",
+      "Architettura 35B-A3B MoE; repo con licenza Apache-2.0",
+      "Disponibili anche API e prova dal vivo sulla piattaforma ufficiale"
+     ],
+     "why": "Interessa i tuoi futuri agenti vocali: provalo dal vivo e confrontalo con le soluzioni a pagamento.",
+     "badge": "dal_repo",
+     "badge_note": "Una sola fonte (il README del progetto); stelle e licenza verificate su GitHub, prestazioni non provate.",
+     "importance": 3,
+     "primary_url": "https://github.com/OpenBMB/MiniCPM-o",
+     "sources": [
+      {
+       "name": "GitHub Trending",
+       "title": "OpenBMB/MiniCPM-o",
+       "url": "https://github.com/OpenBMB/MiniCPM-o",
+       "official": false,
+       "kind": "repo",
+       "item_id": "3b9c6df58592",
+       "meta": {
+        "stars": 28097,
+        "stars_verified": true,
+        "license": "Apache-2.0"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2027-01-01-09",
+     "subsection": "automazioni",
+     "subsection_label": "Automazioni e routine cloud",
+     "title": "Hatchet: motore open source per agenti e processi in background",
+     "summary": "Hatchet gestisce code di lavoro, agenti AI e flussi che devono riprendere dopo un errore, con nuovi tentativi automatici, monitoraggio e avvisi. Si usa in cloud o sul proprio server.",
+     "key_points": [
+      "SDK per Python, TypeScript, Go e Ruby",
+      "Per l'uso in locale servono Docker e MacOS, Linux o WSL",
+      "Usa Postgres per la persistenza; licenza MIT, 8.805 stelle"
+     ],
+     "why": "Può servirti quando un'automazione per un cliente deve essere affidabile e non perdere passaggi.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle e licenza verificate su GitHub; le funzioni sono descritte dal progetto.",
+     "importance": 3,
+     "primary_url": "https://github.com/hatchet-dev/hatchet",
+     "sources": [
+      {
+       "name": "GitHub Trending",
+       "title": "hatchet-dev/hatchet",
+       "url": "https://github.com/hatchet-dev/hatchet",
+       "official": false,
+       "kind": "repo",
+       "item_id": "97c3f2d8b0ea",
+       "meta": {
+        "stars": 8805,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "virali",
+   "title": "Da provare: repo, skill e tool virali (idee per gli Shorts)",
+   "items": [
+    {
+     "id": "2027-01-01-02",
+     "subsection": "app",
+     "subsection_label": "App e tool AI",
+     "title": "Unsloth Creative Studio: immagini, video e voci creati sul tuo PC",
+     "summary": "Un'app open source che crea e modifica immagini, video, musica e voci, anche clonate, direttamente sul computer. In pratica puoi produrre contenuti in locale; velocità e modelli utilizzabili dipendono dalla potenza del PC.",
+     "key_points": [
+      "Cosa fa: genera e modifica immagini, video, audio e voci clonate in locale",
+      "Come si prova: scarica l'app Unsloth, apri Images, Video o Audio, scarica un modello",
+      "Costo: gratis, open source (repo Apache-2.0, 86.279 stelle)",
+      "Limiti: download pesanti; video solo con PC potente, non su Mac Intel"
+     ],
+     "why": "A chi ti segue piace creare contenuti senza abbonamenti; tu puoi provarla per i materiali social dei clienti.",
+     "badge": "confermata",
+     "badge_note": "Presente su Product Hunt e nella ricerca web sul repo; stelle e licenza verificate su GitHub, funzioni non ancora provate. La clonazione vocale richiede il consenso della persona.",
+     "importance": 1,
+     "short_hook": "Crea video, musica e voci sul tuo PC. Gratis.",
+     "primary_url": "https://github.com/unslothai/unsloth",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "Unsloth Creative Studio",
+       "url": "https://github.com/unslothai/unsloth",
+       "official": false,
+       "kind": "repo",
+       "item_id": "8f1be69c2327",
+       "meta": {
+        "stars": 86279,
+        "stars_verified": true,
+        "license": "Apache-2.0"
+       },
+       "link": "ok"
+      },
+      {
+       "name": "Product Hunt",
+       "title": "Unsloth Creative Studio",
+       "url": "https://www.producthunt.com/products/unsloth",
+       "official": false,
+       "kind": "article",
+       "item_id": "d4480e33be89",
+       "meta": {},
+       "link": "non_verificabile"
+      }
+     ]
+    },
+    {
+     "id": "2027-01-01-04",
+     "subsection": "repo",
+     "subsection_label": "Repo GitHub",
+     "title": "picgrep: cerca tra le foto del PC descrivendo cosa c'è dentro",
+     "summary": "Trova le foto sul tuo computer in base a oggetti, testo scritto nell'immagine o concetti, per esempio «due gatti sul divano, senza cani». Funziona in locale, non modifica i file e si collega anche a Claude Code.",
+     "key_points": [
+      "Cosa fa: cerca per oggetti, testo letto nell'immagine, concetti e foto simili",
+      "Come si prova: installa dal README, poi «picgrep setup --with-clip» per i concetti",
+      "Costo: gratis (MIT, 322 stelle); 209 punti su Show HN",
+      "Limiti: i rilevatori sbagliano; alcuni modelli vietano l'uso commerciale"
+     ],
+     "why": "Utile a chi ha archivi pieni di foto; per un cliente può ritrovare fatture scansionate o scatti di un evento.",
+     "badge": "dal_repo",
+     "badge_note": "Tutte le fonti vengono dallo stesso autore. Stelle e licenza verificate su GitHub; le funzioni sono dichiarate e non provate.",
+     "importance": 2,
+     "short_hook": "Scrivi «gatto sul divano» e il PC trova la foto.",
+     "primary_url": "https://github.com/sunmodza/picgrep",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "picgrep",
+       "url": "https://github.com/sunmodza/picgrep",
+       "official": false,
+       "kind": "repo",
+       "item_id": "7449d4221d01",
+       "meta": {
+        "stars": 322,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "collected": 26,
+  "stories": 10,
+  "discarded": 13,
+  "dropped_broken_links": [],
+  "source_errors": [
+   {
+    "source": "yt-giovannibeggiato",
+    "section": "creators",
+    "new": 0,
+    "baseline": false,
+    "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/videos.xml?channel_id=UCQbrJm-05Er6plcuNoVhuOw'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+    "secs": 0.7
+   },
+   {
+    "source": "yt-coco-satoru",
+    "section": "creators",
+    "new": 0,
+    "baseline": false,
+    "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/videos.xml?channel_id=UCcT3YpOH8BaU_LaFbmipGWg'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+    "secs": 0.9
+   },
+   {
+    "source": "yt-riccardobellicontarini",
+    "section": "creators",
+    "new": 0,
+    "baseline": false,
+    "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/videos.xml?channel_id=UC1e1Xt2nsUy9lqP_R7ES5yA'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+    "secs": 0.9
+   },
+   {
+    "source": "yt-nicksaraev",
+    "section": "creators",
+    "new": 0,
+    "baseline": false,
+    "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/videos.xml?channel_id=UCbo-KbSjJDG6JWQ_MTZ_rNA'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+    "secs": 0.9
+   }
+  ],
+  "window_hours": 26,
+  "model": "sonnet",
+  "checks": {
+   "links_tested": 11,
+   "links_ok": 9,
+   "links_unverifiable": 2,
+   "repos_verified": 7,
+   "badges": {
+    "da_verificare": 3,
+    "dal_repo": 6,
+    "confermata": 1
+   },
+   "write_attempts": 1
+  },
+  "claude": {
+   "selezione": {
+    "secs": 11.3,
+    "turns": 2,
+    "input_tokens": 14796,
+    "cache_read_tokens": 0,
+    "output_tokens": 1697,
+    "equivalent_api_usd": 0.07615
+   },
+   "scrittura": {
+    "secs": 31.2,
+    "turns": 2,
+    "input_tokens": 23446,
+    "cache_read_tokens": 0,
+    "output_tokens": 5303,
+    "equivalent_api_usd": 0.14681,
+    "attempts": 1
+   },
+   "scelte": {
+    "secs": 13.6,
+    "turns": 2,
+    "input_tokens": 15352,
+    "cache_read_tokens": 0,
+    "output_tokens": 1974,
+    "equivalent_api_usd": 0.08114400000000001
+   }
+  }
+ }
+}
