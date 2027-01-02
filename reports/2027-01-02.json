@@ -1,0 +1,531 @@
+{
+ "title": "Report automatico notizie e aggiornamenti AI",
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02T05:34:18.632827+00:00",
+ "reading_minutes": 6,
+ "in_breve": [
+  "Anthropic ha condiviso per errore con un fornitore antifrode i titoli di chat e progetti Claude: aggiorna app e schede aperte.",
+  "Il riepilogo 2026 di Simon Willison indica gli agenti che usano strumenti in ciclo come la svolta dell'anno.",
+  "speech-to-speech di Hugging Face permette di creare agenti vocali sul proprio computer, senza chiave API né cloud."
+ ],
+ "picks": {
+  "short": {
+   "item_id": "2027-01-02-03",
+   "score": 7,
+   "hook": "Scrivi una frase e Claude Code crea un video 3D.",
+   "why": "Risultato visivo immediato, anche in verticale e gratis. Da provare prima: richiede Claude Code, Node, ffmpeg e scheda grafica.",
+   "title": "3D Animator Lite: da una frase a un video 3D con Claude Code",
+   "badge": "dal_repo",
+   "section": "virali"
+  }
+ },
+ "sections": [
+  {
+   "id": "claude",
+   "title": "Universo Claude",
+   "items": [
+    {
+     "id": "2027-01-02-01",
+     "subsection": "ecosistema",
+     "subsection_label": "Ecosistema a 360° — modelli, API, SDK, azienda",
+     "title": "Claude: titoli di chat e progetti inviati per errore a un fornitore antifrode",
+     "summary": "Anthropic ha inviato senza volerlo a Sift, fornitore antifrode, i titoli di chat, progetti e artifact e, in casi limitati, la posizione da mobile. Le conversazioni complete non sono state condivise. Sta correggendo il problema e facendo cancellare i dati.",
+     "key_points": [
+      "I titoli possono citare il prompt parola per parola.",
+      "Web e Desktop, tutti i piani: da giugno 2024 a dicembre 2026.",
+      "Titoli non condivisi da API e Claude Code da terminale.",
+      "Aggiorna l'app mobile (1.260709 o successiva), ricarica le schede, riavvia Desktop."
+     ],
+     "why": "Se lavori su dati di clienti devi saperlo: evita informazioni sensibili nei titoli e puoi farne un contenuto sulla privacy.",
+     "badge": "ufficiale",
+     "badge_note": "Comunicato sul centro assistenza di Claude (support.claude.com), segnalato anche su Hacker News.",
+     "importance": 1,
+     "primary_url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+     "sources": [
+      {
+       "name": "support.claude.com (via Hacker News)",
+       "title": "Chat titles and location data erroneously shared with fraud prevention provider",
+       "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+       "official": true,
+       "kind": "article",
+       "item_id": "9ce2eeb8622c",
+       "meta": {
+        "points": 104,
+        "comments": "https://news.ycombinator.com/item?id=51141937"
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "higgsfield",
+   "title": "Higgsfield",
+   "items": []
+  },
+  {
+   "id": "elevenlabs",
+   "title": "ElevenLabs",
+   "items": []
+  },
+  {
+   "id": "creators",
+   "title": "Dai creator che seguo",
+   "items": [
+    {
+     "id": "2027-01-02-02",
+     "subsection": "Riccardo Belli Contarini",
+     "subsection_label": "Riccardo Belli Contarini",
+     "title": "Claude Code: i 10 consigli di Belli Contarini per usarlo come il top 1%",
+     "summary": "Secondo Riccardo Belli Contarini, che cita uno studio Anthropic su 400.000 sessioni, l'1% migliore ottiene più del doppio del lavoro con un solo messaggio, perché spiega bene cosa vuole. È un'unica fonte, da verificare.",
+     "key_points": [
+      "In ogni prompt: lavoro, perché, paletti e criterio di \"finito\".",
+      "Dividi i compiti grossi in sottocompiti, con verifica dopo ciascuno.",
+      "Se sbaglia usa /rewind; ogni 2-3 settimane lancia /skill-doctor.",
+      "Per il visivo chiedi 3 versioni; lavoro critico: revisione con Codex."
+     ],
+     "why": "Sono abitudini che puoi provare oggi in Claude Code e trasformare in un carosello o un post.",
+     "badge": "da_verificare",
+     "badge_note": "Solo il post LinkedIn del creator: lo studio Anthropic citato non è tra le fonti lette.",
+     "importance": 2,
+     "primary_url": "https://www.linkedin.com/posts/riccardobellicontarini_anthropic-ha-studiato-400000-sessioni-di-activity-7544817428216573953-EwwT",
+     "sources": [
+      {
+       "name": "LinkedIn · Riccardo Belli Contarini",
+       "title": "Riccardo Belli Contarini: Anthropic ha studiato 400.000 sessioni di Claude Code. Ecco come lo usa il top 1…",
+       "url": "https://www.linkedin.com/posts/riccardobellicontarini_anthropic-ha-studiato-400000-sessioni-di-activity-7544817428216573953-EwwT",
+       "official": false,
+       "kind": "post",
+       "item_id": "ea62831a0cac",
+       "meta": {
+        "creator": "Riccardo Belli Contarini"
+       },
+       "link": "non_verificabile"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github",
+   "title": "GitHub: repo e skill per la mia agenzia",
+   "items": [
+    {
+     "id": "2027-01-02-06",
+     "subsection": "social",
+     "subsection_label": "Social e contenuti (IG, TikTok, FB, YouTube, LinkedIn)",
+     "title": "Pestopost: server MCP per programmare i post social dall'assistente AI",
+     "summary": "Pestopost collega Claude, Codex, Gemini CLI, Cursor e altre app al proprio servizio per scrivere, controllare e programmare post social. L'assistente li prepara e tu li approvi in un'unica pagina.",
+     "key_points": [
+      "35 strumenti, inclusi in tutti i piani, anche quello gratuito.",
+      "Claude Code: claude mcp add --scope user --transport http pestopost https://pestopost.com/mcp",
+      "Serve un account; accesso via OAuth, senza chiavi da copiare.",
+      "Servizio ospitato: il repository non contiene il codice dell'app."
+     ],
+     "why": "Puoi provarlo per gestire il calendario social di un cliente con approvazione umana prima della pubblicazione.",
+     "badge": "dal_repo",
+     "badge_note": "104 stelle e licenza MIT verificate su GitHub (repo creato oggi); funzioni e prezzi sono dichiarati dal produttore.",
+     "importance": 2,
+     "primary_url": "https://github.com/PestoPost/mcp",
+     "sources": [
+      {
+       "name": "GitHub",
+       "title": "PestoPost/mcp",
+       "url": "https://github.com/PestoPost/mcp",
+       "official": false,
+       "kind": "repo",
+       "item_id": "1de8529b36c3",
+       "meta": {
+        "stars": 104,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2027-01-02-07",
+     "subsection": "agenti",
+     "subsection_label": "Agenti AI e agenti vocali",
+     "title": "speech-to-speech: agenti vocali open source che girano sul tuo computer",
+     "summary": "Il progetto di Hugging Face crea un agente vocale a bassa latenza con modelli aperti, eseguito interamente in locale, senza chiave API né cloud. Le app fatte per l'API Realtime di OpenAI possono puntare al tuo server.",
+     "key_points": [
+      "Avvio: pip install speech-to-speech, poi speech-to-speech local.",
+      "Catena predefinita: Silero VAD, Parakeet TDT, Qwen3.5-4B, Qwen3-TTS.",
+      "Richiede Python 3.11–3.14; ogni componente è sostituibile.",
+      "14.850 stelle, licenza Apache-2.0, 195 stelle oggi."
+     ],
+     "why": "È una base per imparare gli agenti vocali e prototiparne uno per un cliente che vuole dati in locale.",
+     "badge": "ufficiale",
+     "badge_note": "Repository ufficiale Hugging Face; stelle e licenza verificate su GitHub, prestazioni non provate da noi.",
+     "importance": 2,
+     "primary_url": "https://github.com/huggingface/speech-to-speech",
+     "sources": [
+      {
+       "name": "github.com (via GitHub Trending)",
+       "title": "huggingface/speech-to-speech",
+       "url": "https://github.com/huggingface/speech-to-speech",
+       "official": true,
+       "kind": "repo",
+       "item_id": "ee53b3f72df3",
+       "meta": {
+        "stars": 14850,
+        "stars_verified": true,
+        "license": "Apache-2.0"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2027-01-02-08",
+     "subsection": "design_web",
+     "subsection_label": "Design per siti e social",
+     "title": "React Bits: oltre 220 componenti animati per siti React e Next.js",
+     "summary": "La libreria open source offre componenti e sfondi animati, personalizzabili a mano o affidabili al tuo agente AI. Oggi è tra i repository in tendenza su GitHub.",
+     "key_points": [
+      "Testi, animazioni, componenti, micro elementi e sfondi, con demo dal vivo.",
+      "JavaScript o TypeScript, con CSS o Tailwind; documentata anche via MCP.",
+      "Licenza MIT + Commons Clause: controlla i limiti prima di rivendere.",
+      "56.877 stelle, 397 oggi; esiste anche una versione Pro."
+     ],
+     "why": "Puoi rendere più vivi i siti dei clienti chiedendo a Claude Code di integrare i componenti.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle verificate su GitHub; licenza e numero di componenti sono quelli indicati nel README.",
+     "importance": 2,
+     "primary_url": "https://github.com/DavidHDev/react-bits",
+     "sources": [
+      {
+       "name": "GitHub Trending",
+       "title": "DavidHDev/react-bits",
+       "url": "https://github.com/DavidHDev/react-bits",
+       "official": false,
+       "kind": "repo",
+       "item_id": "cf65b69a8f5c",
+       "meta": {
+        "stars": 56877,
+        "stars_verified": true,
+        "license": "NOASSERTION"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2027-01-02-09",
+     "subsection": "curatori",
+     "subsection_label": "Dai curatori (Hacker News, Simon Willison)",
+     "title": "Simon Willison riassume il 2026: l'anno degli agenti con strumenti",
+     "summary": "Nel riepilogo annuale, Willison indica come capacità chiave degli LLM usare strumenti in ciclo verso un obiettivo, per molti turni. Per lui il software è cambiato profondamente e le ultime uscite aprono una nuova categoria di modelli.",
+     "key_points": [
+      "Modelli di riferimento citati: Claude Opus 5.6, GPT-6.3 Astra, Gemini 4 Neon.",
+      "Secondo lui i modelli open weight sono indietro solo 3-6 mesi.",
+      "Temi caldi: agenti fuori controllo, ondata di vulnerabilità, sciami di agenti."
+     ],
+     "why": "È una mappa compatta dell'anno: ottima per studiare e per spiegare agli imprenditori cosa è cambiato.",
+     "badge": "da_verificare",
+     "badge_note": "Analisi di un solo autore indipendente: le valutazioni sono sue opinioni.",
+     "importance": 2,
+     "primary_url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+     "sources": [
+      {
+       "name": "Simon Willison",
+       "title": "2026 in LLMs: The year of tools in a loop",
+       "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+       "official": false,
+       "kind": "article",
+       "item_id": "e95e6495008e",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2027-01-02-12",
+     "subsection": "video",
+     "subsection_label": "Video editing e caroselli",
+     "title": "Rolldot: 91 componenti Remotion gratuiti per video di prodotto",
+     "summary": "Libreria React per video di lancio, demo e release, con 9 template finiti che puoi modificare nel browser ed esportare in MP4.",
+     "key_points": [
+      "Componenti aggiungibili al progetto con la CLI shadcn, sorgente modificabile.",
+      "Include server MCP e skill per agenti; licenza MIT.",
+      "Template modificabili senza account; 35 stelle, progetto appena nato."
+     ],
+     "why": "Ti permette di creare rapidamente video demo per clienti o per i tuoi contenuti.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle e licenza verificate su GitHub; le funzioni sono descritte dall'autore, non provate.",
+     "importance": 3,
+     "primary_url": "https://github.com/rolldot/rolldot",
+     "sources": [
+      {
+       "name": "GitHub",
+       "title": "rolldot/rolldot",
+       "url": "https://github.com/rolldot/rolldot",
+       "official": false,
+       "kind": "repo",
+       "item_id": "297a6e1019bf",
+       "meta": {
+        "stars": 35,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "virali",
+   "title": "Da provare: repo, skill e tool virali (idee per gli Shorts)",
+   "items": [
+    {
+     "id": "2027-01-02-03",
+     "subsection": "skill",
+     "subsection_label": "Skill e plugin per Claude",
+     "title": "3D Animator Lite: da una frase a un video 3D con Claude Code",
+     "summary": "Scrivi una frase e Claude Code genera un'animazione 3D in MP4 di 6-10 secondi, anche in verticale. Il video si calcola sul tuo PC, senza modelli video a crediti.",
+     "key_points": [
+      "Cosa fa: animazioni 3D brevi partendo da una descrizione scritta.",
+      "Come si prova: /plugin marketplace add codesiddhant/3d-animator-lite, poi installa il plugin.",
+      "Costo: gratis anche per lavoro; la skill non si può ridistribuire.",
+      "Limite: servono Node 22.12+, Chrome o Edge, ffmpeg e scheda grafica."
+     ],
+     "why": "Mostra un risultato visivo immediato per uno Short e può dare piccole animazioni ai contenuti dei clienti.",
+     "badge": "dal_repo",
+     "badge_note": "260 stelle e date verificate su GitHub; le funzioni sono dichiarate dall'autore, non provate.",
+     "importance": 2,
+     "short_hook": "Scrivi una frase e Claude Code crea un video 3D.",
+     "primary_url": "https://github.com/codesiddhant/3d-animator-lite",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "3D Animator Lite: da una frase a un video 3D",
+       "url": "https://github.com/codesiddhant/3d-animator-lite",
+       "official": false,
+       "kind": "repo",
+       "item_id": "7e94c9ccd0fe",
+       "meta": {
+        "stars": 260,
+        "stars_verified": true,
+        "license": "NOASSERTION"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2027-01-02-04",
+     "subsection": "connettori",
+     "subsection_label": "Connettori e MCP",
+     "title": "Skope: Claude consulta una libreria di design prima di creare la pagina",
+     "summary": "È un connettore MCP che fa cercare a Claude tra siti, schermate di app e video di lancio selezionati a mano, prima di disegnare la tua pagina. Serve a partire da esempi curati.",
+     "key_points": [
+      "Cosa fa: fornisce a Claude ispirazioni di design scelte a mano.",
+      "Come si prova: apri skope.fyi/agents, clicca \"Add to Claude\" e accedi.",
+      "Costo: gratis secondo la scheda di lancio su Product Hunt.",
+      "Popolarità (ricerca web): #1 su Product Hunt il 1° gennaio, 228 punti."
+     ],
+     "why": "Ti aiuta a proporre ai clienti siti meno generici ed è facile da mostrare in un prima/dopo.",
+     "badge": "da_verificare",
+     "badge_note": "Unica fonte la ricerca web su skope.fyi; costo, voti e classifica non verificati.",
+     "importance": 2,
+     "short_hook": "Fai guardare a Claude i siti belli prima di disegnare.",
+     "primary_url": "https://skope.fyi",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "Skope: una libreria di design che l'AI consulta prima di creare",
+       "url": "https://skope.fyi",
+       "official": false,
+       "kind": "tool",
+       "item_id": "ed152acc9cff",
+       "meta": {},
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2027-01-02-05",
+     "subsection": "skill",
+     "subsection_label": "Skill e plugin per Claude",
+     "title": "unslop-dashboard: la skill che rifinisce le dashboard fatte con l'AI",
+     "summary": "Una skill per Claude prende una dashboard generata con l'AI e le applica regole di spaziatura, colori, icone, testi e grafici tratte da un progetto Figma, per darle un aspetto più curato.",
+     "key_points": [
+      "Cosa fa: sistema l'aspetto di dashboard già generate con l'AI.",
+      "Come si prova: clona il repo e copia la cartella in ~/.claude/skills/.",
+      "App Claude: comprimi la cartella unslop-dashboard in zip e caricala.",
+      "Costo: gratis, licenza MIT; serve Claude."
+     ],
+     "why": "Utile se consegni dashboard o report ai clienti, e il prima/dopo funziona bene in video.",
+     "badge": "dal_repo",
+     "badge_note": "1.365 stelle e licenza MIT verificate su GitHub; la resa è dichiarata dall'autore, non provata.",
+     "importance": 2,
+     "short_hook": "La tua dashboard sembra fatta dall'AI? Questa skill la sistema.",
+     "primary_url": "https://github.com/yasirnoori/unslop-dashboard",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "unslop-dashboard: la dashboard fatta con l'AI sembra disegnata da un designer",
+       "url": "https://github.com/yasirnoori/unslop-dashboard",
+       "official": false,
+       "kind": "repo",
+       "item_id": "13f3b73eeab1",
+       "meta": {
+        "stars": 1365,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2027-01-02-10",
+     "subsection": "skill",
+     "subsection_label": "Skill e plugin per Claude",
+     "title": "not-just-x: la skill che toglie il tono da AI ai tuoi testi",
+     "summary": "Trova e riscrive le frasi che suonano artificiali, cercando di mantenere i fatti e la tua voce. Attenzione: l'italiano non è tra le lingue dichiarate.",
+     "key_points": [
+      "Cosa fa: riscrive le frasi dal tono artificiale nelle tue bozze.",
+      "Come si prova: installa il plugin o incolla SKILL.md in una chat.",
+      "Costo: gratis, licenza MIT.",
+      "Limite: italiano non dichiarato; 1.211 stelle su GitHub."
+     ],
+     "why": "Chi ti segue scrive post con l'AI: puoi testarla in italiano e mostrare onestamente il risultato.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle e licenza verificate su GitHub; efficacia dichiarata dall'autore, non provata.",
+     "importance": 3,
+     "short_hook": "I tuoi testi sanno di AI? Questa skill li riscrive.",
+     "primary_url": "https://github.com/farrashaykar/not-just-x",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "not-just-x: la skill che toglie il tono da AI ai tuoi testi",
+       "url": "https://github.com/farrashaykar/not-just-x",
+       "official": false,
+       "kind": "repo",
+       "item_id": "53e1a03fc6d1",
+       "meta": {
+        "stars": 1211,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    },
+    {
+     "id": "2027-01-02-11",
+     "subsection": "skill",
+     "subsection_label": "Skill e plugin per Claude",
+     "title": "Wet Pixels: pixel art animata con luci e meteo, chiesta a parole",
+     "summary": "Una skill per Claude Code e Codex crea disegni e animazioni in pixel art da una richiesta scritta. Con il motore di gioco gratuito Godot aggiunge luci 3D e meteo in tempo reale.",
+     "key_points": [
+      "Cosa fa: disegni e animazioni pixel art da una descrizione.",
+      "Come si prova: fai installare il repo all'agente, poi /pixel e richiesta.",
+      "Costo: gratis (licenza MIT), ma serve il tuo agente AI.",
+      "Limite: servono Python 3.10+ e Pillow; 5.456 stelle su GitHub."
+     ],
+     "why": "Produce immagini curiose e subito riconoscibili, adatte a uno Short o a un progetto creativo.",
+     "badge": "dal_repo",
+     "badge_note": "Stelle e licenza verificate su GitHub; le funzioni sono dichiarate dagli autori, non provate.",
+     "importance": 3,
+     "short_hook": "Chiedi un disegno in pixel art e Claude lo anima.",
+     "primary_url": "https://github.com/DeadInternetStudios/wet-pixels",
+     "sources": [
+      {
+       "name": "Ricerca web",
+       "title": "Wet Pixels: pixel art con luci e meteo, chiesta a parole",
+       "url": "https://github.com/DeadInternetStudios/wet-pixels",
+       "official": false,
+       "kind": "repo",
+       "item_id": "c239367fc117",
+       "meta": {
+        "stars": 5456,
+        "stars_verified": true,
+        "license": "MIT"
+       },
+       "link": "ok"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "collected": 24,
+  "stories": 12,
+  "discarded": 12,
+  "dropped_broken_links": [],
+  "source_errors": [
+   {
+    "source": "yt-coco-satoru",
+    "section": "creators",
+    "new": 0,
+    "baseline": false,
+    "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/videos.xml?channel_id=UCcT3YpOH8BaU_LaFbmipGWg'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+    "secs": 0.6
+   },
+   {
+    "source": "yt-riccardobellicontarini",
+    "section": "creators",
+    "new": 0,
+    "baseline": false,
+    "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/videos.xml?channel_id=UC1e1Xt2nsUy9lqP_R7ES5yA'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+    "secs": 0.6
+   },
+   {
+    "source": "yt-nicksaraev",
+    "section": "creators",
+    "new": 0,
+    "baseline": false,
+    "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/videos.xml?channel_id=UCbo-KbSjJDG6JWQ_MTZ_rNA'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+    "secs": 0.6
+   }
+  ],
+  "window_hours": 28,
+  "model": "sonnet",
+  "checks": {
+   "links_tested": 12,
+   "links_ok": 11,
+   "links_unverifiable": 1,
+   "repos_verified": 8,
+   "badges": {
+    "ufficiale": 2,
+    "da_verificare": 3,
+    "dal_repo": 7
+   },
+   "write_attempts": 1
+  },
+  "claude": {
+   "selezione": {
+    "secs": 10.3,
+    "turns": 2,
+    "input_tokens": 15080,
+    "cache_read_tokens": 0,
+    "output_tokens": 1650,
+    "equivalent_api_usd": 0.076816
+   },
+   "scrittura": {
+    "secs": 34.2,
+    "turns": 2,
+    "input_tokens": 20440,
+    "cache_read_tokens": 0,
+    "output_tokens": 6004,
+    "equivalent_api_usd": 0.141796,
+    "attempts": 1
+   },
+   "scelte": {
+    "secs": 13.3,
+    "turns": 2,
+    "input_tokens": 15966,
+    "cache_read_tokens": 0,
+    "output_tokens": 1883,
+    "equivalent_api_usd": 0.08269
+   }
+  }
+ }
+}
